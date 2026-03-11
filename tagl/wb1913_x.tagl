@@ -1,0 +1,755 @@
+%% _ignore_duplicates 1;
+%% _context OPTED;
+
+-*** letter X ***-
+
+>> OPTED:X contained_in OPTED represents letter = "X"
+
+>> "OPTED:X:0" defined_in OPTED:X
+represents word = "X"
+_has definition = "X, the twenty-fourth letter of the English alphabet, has three sounds; a compound nonvocal sound (that of ks), as in wax; a compound vocal sound (that of gz), as in example; and, at the beginning of a word, a simple vocal sound (that of z), as in xanthic.  See Guide to Pronunciation, // 217, 270, 271."
+
+>> "OPTED:Xanthamide:0" defined_in OPTED:X
+represents word = "Xanthamide"
+categorized_as part_of_speech = "n."
+_has definition = "An amido derivative of xanthic acid obtained as a white crystalline substance, C2H5O.CS.NH2;"
+_has example = "called also xanthogen amide"
+
+>> "OPTED:Xanthate:0" defined_in OPTED:X
+represents word = "Xanthate"
+categorized_as part_of_speech = "n."
+_has definition = "A salt of xanthic; a xanthogenate."
+
+>> "OPTED:Xanthelasma:0" defined_in OPTED:X
+represents word = "Xanthelasma"
+categorized_as part_of_speech = "n."
+_has definition = "See Xanthoma."
+
+>> "OPTED:Xanthian:0" defined_in OPTED:X
+represents word = "Xanthian"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to Xanthus, an ancient town on Asia Minor;"
+_has example = "applied especially to certain marbles found near that place, and now in the British Museum"
+
+>> "OPTED:Xanthic:0" defined_in OPTED:X
+represents word = "Xanthic"
+categorized_as part_of_speech = "a."
+_has definition = "Tending toward a yellow color, or to one of those colors, green being excepted, in which yellow is a constituent, as scarlet, orange, etc."
+
+>> "OPTED:Xanthic:1" defined_in OPTED:X
+represents word = "Xanthic"
+categorized_as part_of_speech = "a."
+_has definition = "Possessing, imparting, or producing a yellow color; as, xanthic acid."
+
+>> "OPTED:Xanthic:2" defined_in OPTED:X
+represents word = "Xanthic"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to xanthic acid, or its compounds; xanthogenic."
+
+>> "OPTED:Xanthic:3" defined_in OPTED:X
+represents word = "Xanthic"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to xanthin."
+
+>> "OPTED:Xanthide:0" defined_in OPTED:X
+represents word = "Xanthide"
+categorized_as part_of_speech = "n."
+_has definition = "A compound or derivative of xanthogen."
+
+>> "OPTED:Xanthidia:0" defined_in OPTED:X
+represents word = "Xanthidia"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Xanthidium"
+
+>> "OPTED:Xanthidium:0" defined_in OPTED:X
+represents word = "Xanthidium"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of minute unicellular algae of the desmids. These algae have a rounded shape and are armed with glochidiate or branched aculei. Several species occur in ditches, and others are found fossil in flint or hornstone."
+
+>> "OPTED:Xanthin:0" defined_in OPTED:X
+represents word = "Xanthin"
+categorized_as part_of_speech = "n."
+_has definition = "A crystalline nitrogenous body closely related to both uric acid and hypoxanthin, present in muscle tissue, and occasionally found in the urine and in some urinary calculi. It is also present in guano. So called from the yellow color of certain of its salts (nitrates)."
+
+>> "OPTED:Xanthin:1" defined_in OPTED:X
+represents word = "Xanthin"
+categorized_as part_of_speech = "n."
+_has definition = "A yellow insoluble coloring matter extracted from yellow flowers; specifically, the coloring matter of madder."
+
+>> "OPTED:Xanthin:2" defined_in OPTED:X
+represents word = "Xanthin"
+categorized_as part_of_speech = "n."
+_has definition = "One of the gaseous or volatile decomposition products of the xanthates, and probably identical with carbon disulphide."
+
+>> "OPTED:Xanthinine:0" defined_in OPTED:X
+represents word = "Xanthinine"
+categorized_as part_of_speech = "n."
+_has definition = "A complex nitrogenous substance related to urea and uric acid, produced as a white powder;"
+_has example = "so called because it forms yellow salts, and because its solution forms a blue fluorescence like quinine"
+
+>> "OPTED:Xanthium:0" defined_in OPTED:X
+represents word = "Xanthium"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of composite plants in which the scales of the involucre are united so as to form a kind of bur; cocklebur; clotbur."
+
+>> "OPTED:Xantho-:0" defined_in OPTED:X
+represents word = "Xantho-"
+_has definition = "A combining form from Gr. xanqo`s yellow; as in xanthocobaltic salts. Used also adjectively in chemistry."
+
+>> "OPTED:Xanthocarpous:0" defined_in OPTED:X
+represents word = "Xanthocarpous"
+categorized_as part_of_speech = "a."
+_has definition = "Having yellow fruit."
+
+>> "OPTED:Xanthochroi:0" defined_in OPTED:X
+represents word = "Xanthochroi"
+categorized_as part_of_speech = "n. pl."
+_has definition = "A division of the Caucasian races, comprising the lighter-colored members."
+
+>> "OPTED:Xanthochroic:0" defined_in OPTED:X
+represents word = "Xanthochroic"
+categorized_as part_of_speech = "a."
+_has definition = "Having a yellowish or fair complexion; of or pertaining to the Xanthochroi."
+
+>> "OPTED:Xanthodontous:0" defined_in OPTED:X
+represents word = "Xanthodontous"
+categorized_as part_of_speech = "a."
+_has definition = "Having yellow teeth."
+
+>> "OPTED:Xanthogen:0" defined_in OPTED:X
+represents word = "Xanthogen"
+categorized_as part_of_speech = "n."
+_has definition = "The hypothetical radical supposed to be characteristic of xanthic acid."
+
+>> "OPTED:Xanthogen:1" defined_in OPTED:X
+represents word = "Xanthogen"
+categorized_as part_of_speech = "n."
+_has definition = "Persulphocyanogen."
+
+>> "OPTED:Xanthogenate:0" defined_in OPTED:X
+represents word = "Xanthogenate"
+categorized_as part_of_speech = "n."
+_has definition = "A salt of xanthic acid."
+
+>> "OPTED:Xanthogenic:0" defined_in OPTED:X
+represents word = "Xanthogenic"
+categorized_as part_of_speech = "a."
+_has definition = "Producing a yellow color or compound; xanthic.  See Xanthic acid, under Xanthic."
+
+>> "OPTED:Xanthoma:0" defined_in OPTED:X
+represents word = "Xanthoma"
+categorized_as part_of_speech = "n."
+_has definition = "A skin disease marked by the development or irregular yellowish patches upon the skin, especially upon the eyelids;"
+_has example = "called also xanthelasma"
+
+>> "OPTED:Xanthophane:0" defined_in OPTED:X
+represents word = "Xanthophane"
+categorized_as part_of_speech = "n."
+_has definition = "The yellow pigment present in the inner segments of the retina in animals.  See Chromophane."
+
+>> "OPTED:Xanthophyll:0" defined_in OPTED:X
+represents word = "Xanthophyll"
+categorized_as part_of_speech = "n."
+_has definition = "A yellow coloring matter found in yellow autumn leaves, and also produced artificially from chlorophyll;"
+_has example = "formerly called also phylloxanthin"
+
+>> "OPTED:Xanthopous:0" defined_in OPTED:X
+represents word = "Xanthopous"
+categorized_as part_of_speech = "a."
+_has definition = "Having a yellow stipe, or stem."
+
+>> "OPTED:Xanthoproteic:0" defined_in OPTED:X
+represents word = "Xanthoproteic"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or derived from, xanthoprotein; showing the characters of xanthoprotein; as, xanthoproteic acid; the xanthoproteic reaction for albumin."
+
+>> "OPTED:Xanthoprotein:0" defined_in OPTED:X
+represents word = "Xanthoprotein"
+categorized_as part_of_speech = "n."
+_has definition = "A yellow acid substance formed by the action of hot nitric acid on albuminous or proteid matter. It is changed to a deep orange-yellow color by the addition of ammonia."
+
+>> "OPTED:Xanthopuccine:0" defined_in OPTED:X
+represents word = "Xanthopuccine"
+categorized_as part_of_speech = "n."
+_has definition = "One of three alkaloids found in the root of the yellow puccoon (Hydrastis Canadensis). It is a yellow crystalline substance, and resembles berberine."
+
+>> "OPTED:Xanthorhamnin:0" defined_in OPTED:X
+represents word = "Xanthorhamnin"
+categorized_as part_of_speech = "n."
+_has definition = "A glucoside extracted from Persian berries as a yellow crystalline powder, used as a dyestuff."
+
+>> "OPTED:Xanthorhiza:0" defined_in OPTED:X
+represents word = "Xanthorhiza"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of shrubby ranunculaceous plants of North America, including only the species Xanthorhiza apiifolia, which has roots of a deep yellow color; yellowroot. The bark is intensely bitter, and is sometimes used as a tonic."
+
+>> "OPTED:Xanthorhoea:0" defined_in OPTED:X
+represents word = "Xanthorhoea"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of endogenous plants, native to Australia, having a thick, sometimes arborescent, stem, and long grasslike leaves.  See Grass tree."
+
+>> "OPTED:Xanthose:0" defined_in OPTED:X
+represents word = "Xanthose"
+categorized_as part_of_speech = "n."
+_has definition = "An orange-yellow substance found in pigment spots of certain crabs."
+
+>> "OPTED:Xanthosis:0" defined_in OPTED:X
+represents word = "Xanthosis"
+categorized_as part_of_speech = "n."
+_has definition = "The yellow discoloration often observed in cancerous tumors."
+
+>> "OPTED:Xanthospermous:0" defined_in OPTED:X
+represents word = "Xanthospermous"
+categorized_as part_of_speech = "a."
+_has definition = "Having yellow seeds."
+
+>> "OPTED:Xanthous:0" defined_in OPTED:X
+represents word = "Xanthous"
+categorized_as part_of_speech = "a."
+_has definition = "Yellow; specifically (Ethnol.), of or pertaining to those races of man which have yellowish, red, auburn, or brown hair."
+
+>> "OPTED:Xanthoxylene:0" defined_in OPTED:X
+represents word = "Xanthoxylene"
+categorized_as part_of_speech = "n."
+_has definition = "A liquid hydrocarbon of the terpene series extracted from the seeds of a Japanese prickly ash (Xanthoxylum pipertium) as an aromatic oil."
+
+>> "OPTED:Xanthoxylum:0" defined_in OPTED:X
+represents word = "Xanthoxylum"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of prickly shrubs or small trees, the bark and rots of which are of a deep yellow color; prickly ash."
+
+>> "OPTED:Xebec:0" defined_in OPTED:X
+represents word = "Xebec"
+categorized_as part_of_speech = "n."
+_has definition = "A small three-masted vessel, with projecting bow stern and convex decks, used in the Mediterranean for transporting merchandise, etc. It carries large square sails, or both. Xebecs were formerly armed and used by corsairs."
+
+>> "OPTED:Xeme:0" defined_in OPTED:X
+represents word = "Xeme"
+categorized_as part_of_speech = "n."
+_has definition = "An Arctic fork-tailed gull (Xema Sabinii)."
+
+>> "OPTED:Xenelasia:0" defined_in OPTED:X
+represents word = "Xenelasia"
+categorized_as part_of_speech = "n."
+_has definition = "A Spartan institution which prohibited strangers from residing in Sparta without permission, its object probably being to preserve the national simplicity of manners."
+
+>> "OPTED:Xenia:0" defined_in OPTED:X
+represents word = "Xenia"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Xenium"
+
+>> "OPTED:Xenium:0" defined_in OPTED:X
+represents word = "Xenium"
+categorized_as part_of_speech = "n."
+_has definition = "A present given to a guest or stranger, or to a foreign ambassador."
+
+>> "OPTED:Xenodochium:0" defined_in OPTED:X
+represents word = "Xenodochium"
+categorized_as part_of_speech = "n."
+_has definition = "A house for the reception of strangers."
+
+>> "OPTED:Xenodochium:1" defined_in OPTED:X
+represents word = "Xenodochium"
+categorized_as part_of_speech = "n."
+_has definition = "In the Middle Ages, a room in a monastery for the reception and entertainment of strangers and pilgrims, and for the relief of paupers. [Called also Xenodocheion.]"
+
+>> "OPTED:Xenodochy:0" defined_in OPTED:X
+represents word = "Xenodochy"
+categorized_as part_of_speech = "n."
+_has definition = "Reception of strangers; hospitality."
+
+>> "OPTED:Xenogamy:0" defined_in OPTED:X
+represents word = "Xenogamy"
+categorized_as part_of_speech = "n."
+_has definition = "Cross fertilization."
+
+>> "OPTED:Xenogenesis:0" defined_in OPTED:X
+represents word = "Xenogenesis"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Heterogenesis."
+
+>> "OPTED:Xenogenesis:1" defined_in OPTED:X
+represents word = "Xenogenesis"
+categorized_as part_of_speech = "n."
+_has definition = "The fancied production of an organism of one kind by an organism of another."
+
+>> "OPTED:Xenogenetic:0" defined_in OPTED:X
+represents word = "Xenogenetic"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to xenogenesis; as, the xenogenetic origin of microzymes."
+
+>> "OPTED:Xenomania:0" defined_in OPTED:X
+represents word = "Xenomania"
+categorized_as part_of_speech = "n."
+_has definition = "A mania for, or an inordinate attachment to, foreign customs, institutions, manners, fashions, etc."
+
+>> "OPTED:Xenomi:0" defined_in OPTED:X
+represents word = "Xenomi"
+categorized_as part_of_speech = "n. pl."
+_has definition = "A suborder of soft-rayed fresh-water fishes of which the blackfish of Alaska (Dallia pectoralis) is the type."
+
+>> "OPTED:Xenopterygii:0" defined_in OPTED:X
+represents word = "Xenopterygii"
+categorized_as part_of_speech = "n. pl."
+_has definition = "A suborder of fishes including Gobiesox and allied genera. These fishes have soft-rayed fins, and a ventral sucker supported in front by the pectoral fins. They are destitute of scales."
+
+>> "OPTED:Xenotime:0" defined_in OPTED:X
+represents word = "Xenotime"
+categorized_as part_of_speech = "n."
+_has definition = "A native phosphate of yttrium occurring in yellowish-brown tetragonal crystals."
+
+>> "OPTED:Xenurine:0" defined_in OPTED:X
+represents word = "Xenurine"
+categorized_as part_of_speech = "n."
+_has definition = "A cabassou."
+
+>> "OPTED:Xenyl:0" defined_in OPTED:X
+represents word = "Xenyl"
+categorized_as part_of_speech = "n."
+_has definition = "The radical characteristic of xenylic compounds."
+
+>> "OPTED:Xenylic:0" defined_in OPTED:X
+represents word = "Xenylic"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, derived from, designating, certain amido compounds obtained by reducing certain nitro derivatives of diphenyl."
+
+>> "OPTED:Xeraphim:0" defined_in OPTED:X
+represents word = "Xeraphim"
+categorized_as part_of_speech = "n."
+_has definition = "An old money of account in Bombay, equal to three fifths of a rupee."
+
+>> "OPTED:Xeres:0" defined_in OPTED:X
+represents word = "Xeres"
+categorized_as part_of_speech = "n."
+_has definition = "Sherry.  See Sherry."
+
+>> "OPTED:Xerif:0" defined_in OPTED:X
+represents word = "Xerif"
+categorized_as part_of_speech = "n."
+_has definition = "A shereef."
+
+>> "OPTED:Xeriff:0" defined_in OPTED:X
+represents word = "Xeriff"
+categorized_as part_of_speech = "n."
+_has definition = "A gold coin formerly current in Egypt and Turkey, of the value of about  9s. 6d., or about $2.30;"
+_has example = "also, in Morocco, a ducat"
+
+>> "OPTED:Xeroderma:0" defined_in OPTED:X
+represents word = "Xeroderma"
+categorized_as part_of_speech = "n."
+_has definition = "Ichthyosis."
+
+>> "OPTED:Xeroderma:1" defined_in OPTED:X
+represents word = "Xeroderma"
+categorized_as part_of_speech = "n."
+_has definition = "A skin disease characterized by the presence of numerous small pigmented spots resembling freckles, with which are subsequently mingled spots of atrophied skin."
+
+>> "OPTED:Xeronate:0" defined_in OPTED:X
+represents word = "Xeronate"
+categorized_as part_of_speech = "n."
+_has definition = "A salt of xeronic acid."
+
+>> "OPTED:Xeronic:0" defined_in OPTED:X
+represents word = "Xeronic"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or designating, an acid, C8H12O4, related to fumaric acid, and obtained from citraconic acid as an oily substance having a bittersweet taste;"
+_has example = "so called from its tendency to form its anhydride"
+
+>> "OPTED:Xerophagy:0" defined_in OPTED:X
+represents word = "Xerophagy"
+categorized_as part_of_speech = "n."
+_has definition = "Among the primitive Christians, the living on a diet of dry food in Lent and on other fasts."
+
+>> "OPTED:Xerophilous:0" defined_in OPTED:X
+represents word = "Xerophilous"
+categorized_as part_of_speech = "a."
+_has definition = "Drought-loving; able withstand the absence or lack of moisture."
+
+>> "OPTED:Xerophthalmia:0" defined_in OPTED:X
+represents word = "Xerophthalmia"
+categorized_as part_of_speech = "n."
+_has definition = "An abnormal dryness of the eyeball produced usually by long-continued inflammation and subsequent atrophy of the conjunctiva."
+
+>> "OPTED:Xerophthalmy:0" defined_in OPTED:X
+represents word = "Xerophthalmy"
+categorized_as part_of_speech = "n."
+_has definition = "Xerophthalmia."
+
+>> "OPTED:Xiphias:0" defined_in OPTED:X
+represents word = "Xiphias"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of fishes comprising the common swordfish."
+
+>> "OPTED:Xiphias:1" defined_in OPTED:X
+represents word = "Xiphias"
+categorized_as part_of_speech = "n."
+_has definition = "The constellation Dorado."
+
+>> "OPTED:Xiphias:2" defined_in OPTED:X
+represents word = "Xiphias"
+categorized_as part_of_speech = "n."
+_has definition = "A comet shaped like a sword"
+
+>> "OPTED:Xiphidium:0" defined_in OPTED:X
+represents word = "Xiphidium"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of plants of the order Haemodraceae, having two-ranked, sword-shaped leaves."
+
+>> "OPTED:Xiphioid:0" defined_in OPTED:X
+represents word = "Xiphioid"
+categorized_as part_of_speech = "a."
+_has definition = "Of, pertaining to, or resembling, a cetacean of the genus Xiphius or family Xiphiidae."
+
+>> "OPTED:Xiphiplastra:0" defined_in OPTED:X
+represents word = "Xiphiplastra"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Xiphiplastron"
+
+>> "OPTED:Xiphiplastron:0" defined_in OPTED:X
+represents word = "Xiphiplastron"
+categorized_as part_of_speech = "n."
+_has definition = "The posterior, or fourth, lateral plate in the plastron of turtles;"
+_has example = "called also xiphisternum"
+
+>> "OPTED:Xiphisterna:0" defined_in OPTED:X
+represents word = "Xiphisterna"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Xiphisternum"
+
+>> "OPTED:Xiphisternum:0" defined_in OPTED:X
+represents word = "Xiphisternum"
+categorized_as part_of_speech = "n."
+_has definition = "The posterior segment, or extremity, of the sternum;"
+_has example = "sometimes called metasternum, ensiform cartilage, ensiform process, or xiphoid process"
+
+>> "OPTED:Xiphisternum:1" defined_in OPTED:X
+represents word = "Xiphisternum"
+categorized_as part_of_speech = "n."
+_has definition = "The xiphiplastron."
+
+>> "OPTED:Xiphius:0" defined_in OPTED:X
+represents word = "Xiphius"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of cetaceans having a long, pointed, bony beak, usually two tusklike teeth in the lower jaw, but no teeth in the upper jaw."
+
+>> "OPTED:Xiphodon:0" defined_in OPTED:X
+represents word = "Xiphodon"
+categorized_as part_of_speech = "n."
+_has definition = "An extinct genus of artiodactylous mammals found in the European Tertiary formations. It had slender legs, didactylous feet, and small canine teeth."
+
+>> "OPTED:Xiphoid:0" defined_in OPTED:X
+represents word = "Xiphoid"
+categorized_as part_of_speech = "a."
+_has definition = "Like a sword; ensiform."
+
+>> "OPTED:Xiphoid:1" defined_in OPTED:X
+represents word = "Xiphoid"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the xiphoid process; xiphoidian."
+
+>> "OPTED:Xiphoidian:0" defined_in OPTED:X
+represents word = "Xiphoidian"
+categorized_as part_of_speech = "a."
+_has definition = "Xiphoid."
+
+>> "OPTED:Xiphophyllous:0" defined_in OPTED:X
+represents word = "Xiphophyllous"
+categorized_as part_of_speech = "a."
+_has definition = "Having sword-shaped leaves."
+
+>> "OPTED:Xiphosura:0" defined_in OPTED:X
+represents word = "Xiphosura"
+categorized_as part_of_speech = "n. pl."
+_has definition = "See Xiphura."
+
+>> "OPTED:Xiphura:0" defined_in OPTED:X
+represents word = "Xiphura"
+categorized_as part_of_speech = "n. pl."
+_has definition = "Same as Limuloidea. Called also Xiphosura."
+
+>> "OPTED:Xylamide:0" defined_in OPTED:X
+represents word = "Xylamide"
+categorized_as part_of_speech = "n."
+_has definition = "An acid amide derivative of xylic acid, obtained as a white crystalline substance."
+
+>> "OPTED:Xylanthrax:0" defined_in OPTED:X
+represents word = "Xylanthrax"
+categorized_as part_of_speech = "n."
+_has definition = "Wood coal, or charcoal;"
+_has example = "so called in distinction from mineral coal"
+
+>> "OPTED:Xylate:0" defined_in OPTED:X
+represents word = "Xylate"
+categorized_as part_of_speech = "n."
+_has definition = "A salt of xylic acid."
+
+>> "OPTED:Xylem:0" defined_in OPTED:X
+represents word = "Xylem"
+categorized_as part_of_speech = "n."
+_has definition = "That portion of a fibrovascular bundle which has developed, or will develop, into wood cells;"
+_has example = "distinguished from phloem"
+
+>> "OPTED:Xylene:0" defined_in OPTED:X
+represents word = "Xylene"
+categorized_as part_of_speech = "n."
+_has definition = "Any of a group of three metameric hydrocarbons of the aromatic series, found in coal and wood tar, and so named because found in crude wood spirit. They are colorless, oily, inflammable liquids, C6H4.(CH3)2, being dimethyl benzenes, and are called respectively orthoxylene, metaxylene, and paraxylene. Called also xylol."
+
+>> "OPTED:Xylenol:0" defined_in OPTED:X
+represents word = "Xylenol"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of six metameric phenol derivatives of xylene, obtained as crystalline substances, (CH3)2.C6H3.OH."
+
+>> "OPTED:Xyletic:0" defined_in OPTED:X
+represents word = "Xyletic"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or designating, a complex acid related to mesitylenic acid, obtained as a white crystalline substance by the action of sodium and carbon dioxide on crude xylenol."
+
+>> "OPTED:Xylic:0" defined_in OPTED:X
+represents word = "Xylic"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, derived from, or related to, xylene; specifically, designating any one of several metameric acids produced by the partial oxidation of mesitylene and pseudo-cumene."
+
+>> "OPTED:Xylidic:0" defined_in OPTED:X
+represents word = "Xylidic"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or designating, either one of two distinct acids which are derived from xylic acid and related compounds, and are metameric with uvitic acid."
+
+>> "OPTED:Xylidine:0" defined_in OPTED:X
+represents word = "Xylidine"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of six metameric hydrocarbons, (CH3)2.C6H3.NH2, resembling aniline, and related to xylene. They are liquids, or easily fusible crystalline substances, of which three are derived from metaxylene, two from orthoxylene, and one from paraxylene. They are called the amido xylenes."
+
+>> "OPTED:Xylindein:0" defined_in OPTED:X
+represents word = "Xylindein"
+categorized_as part_of_speech = "n."
+_has definition = "A green or blue pigment produced by Peziza in certain kinds of decayed wood, as the beech, oak, birch, etc., and extracted as an amorphous powder resembling indigo."
+
+>> "OPTED:Xylite:0" defined_in OPTED:X
+represents word = "Xylite"
+categorized_as part_of_speech = "n."
+_has definition = "A liquid hydrocarbon found in crude wood spirits."
+
+>> "OPTED:Xylitone:0" defined_in OPTED:X
+represents word = "Xylitone"
+categorized_as part_of_speech = "n."
+_has definition = "A yellow oil having a geraniumlike odor, produced as a side product in making phorone;"
+_has example = "called also xylite oil"
+
+>> "OPTED:Xylo-:0" defined_in OPTED:X
+represents word = "Xylo-"
+_has definition = "A combining form from Gr. xy`lon wood; as in xylogen, xylograph."
+
+>> "OPTED:Xylobalsamum:0" defined_in OPTED:X
+represents word = "Xylobalsamum"
+categorized_as part_of_speech = "n."
+_has definition = "The dried twigs of a Syrian tree (Balsamodendron Gileadense)."
+
+>> "OPTED:Xylocarpous:0" defined_in OPTED:X
+represents word = "Xylocarpous"
+categorized_as part_of_speech = "a."
+_has definition = "Bearing fruit which becomes hard or woody."
+
+>> "OPTED:Xylocopa:0" defined_in OPTED:X
+represents word = "Xylocopa"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of hymenopterous insects including the carpenter.  See Carpenter bee, under Carpenter."
+
+>> "OPTED:Xylogen:0" defined_in OPTED:X
+represents word = "Xylogen"
+categorized_as part_of_speech = "n."
+_has definition = "Nascent wood; wood cells in a forming state."
+
+>> "OPTED:Xylogen:1" defined_in OPTED:X
+represents word = "Xylogen"
+categorized_as part_of_speech = "n."
+_has definition = "Lignin."
+
+>> "OPTED:Xylograph:0" defined_in OPTED:X
+represents word = "Xylograph"
+categorized_as part_of_speech = "n."
+_has definition = "An engraving on wood, or the impression from such an engraving; a print by xylography."
+
+>> "OPTED:Xylographer:0" defined_in OPTED:X
+represents word = "Xylographer"
+categorized_as part_of_speech = "n."
+_has definition = "One who practices xylography."
+
+>> "OPTED:Xylographic:0" defined_in OPTED:X
+represents word = "Xylographic"
+categorized_as part_of_speech = "a."
+_has definition = "Alt. of Xylographical"
+
+>> "OPTED:Xylographical:0" defined_in OPTED:X
+represents word = "Xylographical"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to xylography, or wood engraving."
+
+>> "OPTED:Xylography:0" defined_in OPTED:X
+represents word = "Xylography"
+categorized_as part_of_speech = "n."
+_has definition = "The art of engraving on wood."
+
+>> "OPTED:Xylography:1" defined_in OPTED:X
+represents word = "Xylography"
+categorized_as part_of_speech = "n."
+_has definition = "The art of making prints from the natural grain of wood."
+
+>> "OPTED:Xylography:2" defined_in OPTED:X
+represents word = "Xylography"
+categorized_as part_of_speech = "n."
+_has definition = "A method pf printing in colors upon wood for purposes of house decoration."
+
+>> "OPTED:Xyloid:0" defined_in OPTED:X
+represents word = "Xyloid"
+categorized_as part_of_speech = "a."
+_has definition = "Resembling wood; having the nature of wood."
+
+>> "OPTED:Xyloidin:0" defined_in OPTED:X
+represents word = "Xyloidin"
+categorized_as part_of_speech = "n."
+_has definition = "A substance resembling pyroxylin, obtained by the action of nitric acid on starch;"
+_has example = "called also nitramidin"
+
+>> "OPTED:Xylol:0" defined_in OPTED:X
+represents word = "Xylol"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Xylene."
+
+>> "OPTED:Xylonite:0" defined_in OPTED:X
+represents word = "Xylonite"
+categorized_as part_of_speech = "n."
+_has definition = "See Zylonite."
+
+>> "OPTED:Xylophaga:0" defined_in OPTED:X
+represents word = "Xylophaga"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of marine bivalves which bore holes in wood. They are allied to Pholas."
+
+>> "OPTED:Xylophagan:0" defined_in OPTED:X
+represents word = "Xylophagan"
+categorized_as part_of_speech = "n."
+_has definition = "One of a tribe of beetles whose larvae bore or live in wood."
+
+>> "OPTED:Xylophagan:1" defined_in OPTED:X
+represents word = "Xylophagan"
+categorized_as part_of_speech = "n."
+_has definition = "Any species of Xylophaga."
+
+>> "OPTED:Xylophagan:2" defined_in OPTED:X
+represents word = "Xylophagan"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of the Xylophagides."
+
+>> "OPTED:Xylophagides:0" defined_in OPTED:X
+represents word = "Xylophagides"
+categorized_as part_of_speech = "n. pl."
+_has definition = "A tribe or family of dipterous flies whose larvae live in decayed wood. Some of the tropical species are very large."
+
+>> "OPTED:Xylophagous:0" defined_in OPTED:X
+represents word = "Xylophagous"
+categorized_as part_of_speech = "a."
+_has definition = "Eating, boring in, or destroying, wood;"
+_has example = "said especially of certain insect larvae, crustaceans, and mollusks"
+
+>> "OPTED:Xylophagous:1" defined_in OPTED:X
+represents word = "Xylophagous"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the genus Xylophaga."
+
+>> "OPTED:Xylophilan:0" defined_in OPTED:X
+represents word = "Xylophilan"
+categorized_as part_of_speech = "n."
+_has definition = "One of a tribe of beetles (Xylophili) whose larvae live on decayed wood."
+
+>> "OPTED:Xylophilous:0" defined_in OPTED:X
+represents word = "Xylophilous"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the xylophilans."
+
+>> "OPTED:Xylophone:0" defined_in OPTED:X
+represents word = "Xylophone"
+categorized_as part_of_speech = "n."
+_has definition = "An instrument common among the Russians, Poles, and Tartars, consisting of a series of strips of wood or glass graduated in length to the musical scale, resting on belts of straw, and struck with two small hammers. Called in Germany strohfiedel, or straw fiddle."
+
+>> "OPTED:Xylophone:1" defined_in OPTED:X
+represents word = "Xylophone"
+categorized_as part_of_speech = "n."
+_has definition = "An instrument to determine the vibrative properties of different kinds of wood."
+
+>> "OPTED:Xyloplastic:0" defined_in OPTED:X
+represents word = "Xyloplastic"
+categorized_as part_of_speech = "a."
+_has definition = "Formed of wood pulp by molds; relating to casts made of wood pulp in molds."
+
+>> "OPTED:Xylopyrography:0" defined_in OPTED:X
+represents word = "Xylopyrography"
+categorized_as part_of_speech = "n."
+_has definition = "The art or practice of burning pictures on wood with a hot iron;"
+_has example = "called also poker painting.  See Poker picture, under Poker"
+
+>> "OPTED:Xyloquinone:0" defined_in OPTED:X
+represents word = "Xyloquinone"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of a group of quinone compounds obtained respectively by the oxidation of certain xylidine compounds. In general they are yellow crystalline substances."
+
+>> "OPTED:Xylorcin:0" defined_in OPTED:X
+represents word = "Xylorcin"
+categorized_as part_of_speech = "n."
+_has definition = "A derivative of xylene obtained as a white crystalline substance which on exposure in the air becomes red;"
+_has example = "called also betaorcin"
+
+>> "OPTED:Xylostein:0" defined_in OPTED:X
+represents word = "Xylostein"
+categorized_as part_of_speech = "n."
+_has definition = "A glucoside found in the poisonous berries of a species of honeysuckle (Lonicera xylosteum), and extracted as a bitter, white, crystalline substance."
+
+>> "OPTED:Xylotile:0" defined_in OPTED:X
+represents word = "Xylotile"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Parkesine."
+
+>> "OPTED:Xylotrya:0" defined_in OPTED:X
+represents word = "Xylotrya"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of marine bivalves closely allied to Teredo, and equally destructive to timber. One species (Xylotrya fimbriata) is very common on the Atlantic coast of the United States."
+
+>> "OPTED:Xylyl:0" defined_in OPTED:X
+represents word = "Xylyl"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of three metameric radicals which are characteristic respectively of the three xylenes."
+
+>> "OPTED:Xylylene:0" defined_in OPTED:X
+represents word = "Xylylene"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of three metameric radicals, CH2.C6H4.CH2, derived respectively from the three xylenes. Often used adjectively; as, xylylene alcohol."
+
+>> "OPTED:Xyridaceous:0" defined_in OPTED:X
+represents word = "Xyridaceous"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to a natural order (Xyrideae) of endogenous plants, of which Xyris is the type."
+
+>> "OPTED:Xyris:0" defined_in OPTED:X
+represents word = "Xyris"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of endogenous herbs with grassy leaves and small yellow flowers in short, scaly-bracted spikes; yellow-eyed grass. There are about seventeen species in the Atlantic United States."
+
+>> "OPTED:Xyst:0" defined_in OPTED:X
+represents word = "Xyst"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Xystus"
+
+>> "OPTED:Xystus:0" defined_in OPTED:X
+represents word = "Xystus"
+categorized_as part_of_speech = "n."
+_has definition = "A long and open portico, for athletic exercises, as wrestling, running, etc., for use in winter or in stormy weather."
+
+>> "OPTED:Xystarch:0" defined_in OPTED:X
+represents word = "Xystarch"
+categorized_as part_of_speech = "n."
+_has definition = "An office/ having the superintendence of the xyst."
+
+>> "OPTED:Xyster:0" defined_in OPTED:X
+represents word = "Xyster"
+categorized_as part_of_speech = "n."
+_has definition = "An instrument for scraping bones."
+

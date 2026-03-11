@@ -1,0 +1,2099 @@
+%% _ignore_duplicates 1;
+%% _context OPTED;
+
+-*** letter Z ***-
+
+>> OPTED:Z contained_in OPTED represents letter = "Z"
+
+>> "OPTED:Z:0" defined_in OPTED:Z
+represents word = "Z"
+_has definition = "Z, the twenty-sixth and last letter of the English alphabet, is a vocal consonant. It is taken from the Latin letter Z, which came from the Greek alphabet, this having it from a Semitic source. The ultimate origin is probably Egyptian. Etymologically, it is most closely related to s, y, and j; as in glass, glaze; E. yoke, Gr. /, L. yugum; E. zealous, jealous.  See Guide to Pronunciation, // 273, 274."
+
+>> "OPTED:Za:0" defined_in OPTED:Z
+represents word = "Za"
+categorized_as part_of_speech = "n."
+_has definition = "An old solfeggio name for B flat; the seventh harmonic, as heard in the or aeolian string;"
+_has example = "so called by Tartini. It was long considered a false, but is the true note of the chord of the flat seventh"
+
+>> "OPTED:Zabaism:0" defined_in OPTED:Z
+represents word = "Zabaism"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zabism"
+
+>> "OPTED:Zabism:0" defined_in OPTED:Z
+represents word = "Zabism"
+categorized_as part_of_speech = "n."
+_has definition = "See Sabianism."
+
+>> "OPTED:Zabian:0" defined_in OPTED:Z
+represents word = "Zabian"
+categorized_as part_of_speech = "a. & n."
+_has definition = "See Sabian."
+
+>> "OPTED:Zacco:0" defined_in OPTED:Z
+represents word = "Zacco"
+categorized_as part_of_speech = "n."
+_has definition = "See Zocco."
+
+>> "OPTED:Zachun:0" defined_in OPTED:Z
+represents word = "Zachun"
+categorized_as part_of_speech = "n."
+_has definition = "An oil pressed by the Arabs from the fruit of a small thorny tree (Balanites Aegyptiaca), and sold to piligrims for a healing ointment."
+
+>> "OPTED:Zaerthe:0" defined_in OPTED:Z
+represents word = "Zaerthe"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Z/rthe."
+
+>> "OPTED:Zaffer:0" defined_in OPTED:Z
+represents word = "Zaffer"
+categorized_as part_of_speech = "n."
+_has definition = "A pigment obtained, usually by roasting cobalt glance with sand or quartz, as a dark earthy powder. It consists of crude cobalt oxide, or of an impure cobalt arseniate. It is used in porcelain painting, and in enameling pottery, to produce a blue color, and is often confounded with smalt, from which, however, it is distinct, as it contains no potash. The name is often loosely applied to mixtures of zaffer proper with silica, or oxides of iron, manganese, etc."
+
+>> "OPTED:Zaim:0" defined_in OPTED:Z
+represents word = "Zaim"
+categorized_as part_of_speech = "n."
+_has definition = "A Turkish chief who supports a mounted militia bearing the same name."
+
+>> "OPTED:Zaimet:0" defined_in OPTED:Z
+represents word = "Zaimet"
+categorized_as part_of_speech = "n."
+_has definition = "A district from which a Zaim draws his revenue."
+
+>> "OPTED:Zain:0" defined_in OPTED:Z
+represents word = "Zain"
+categorized_as part_of_speech = "n."
+_has definition = "A horse of a dark color, neither gray nor white, and having no spots."
+
+>> "OPTED:Zalambdodont:0" defined_in OPTED:Z
+represents word = "Zalambdodont"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to a tribe (Zalambdodonta) of Insectivora in which the molar teeth have but one V-shaped ridge."
+
+>> "OPTED:Zalambdodont:1" defined_in OPTED:Z
+represents word = "Zalambdodont"
+categorized_as part_of_speech = "n."
+_has definition = "One of the Zalambdodonta. The tenrec, solenodon, and golden moles are examples."
+
+>> "OPTED:Zamang:0" defined_in OPTED:Z
+represents word = "Zamang"
+categorized_as part_of_speech = "n."
+_has definition = "An immense leguminous tree (Pithecolobium Saman) of Venezuela. Its branches form a hemispherical mass, often one hundred and eighty feet across. The sweet pulpy pods are used commonly for feeding cattle. Also called rain tree."
+
+>> "OPTED:Zambos:0" defined_in OPTED:Z
+represents word = "Zambos"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zambo"
+
+>> "OPTED:Zambo:0" defined_in OPTED:Z
+represents word = "Zambo"
+categorized_as part_of_speech = "n."
+_has definition = "The child of a mulatto and a negro; also, the child of an Indian and a negro; colloquially or humorously, a negro; a sambo."
+
+>> "OPTED:Zamia:0" defined_in OPTED:Z
+represents word = "Zamia"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of cycadaceous plants, having the appearance of low palms, but with exogenous wood.  See Coontie, and Illust. of Strobile."
+
+>> "OPTED:Zamindar:0" defined_in OPTED:Z
+represents word = "Zamindar"
+categorized_as part_of_speech = "n."
+_has definition = "A landowner; also, a collector of land revenue; now, usually, a kind of feudatory recognized as an actual proprietor so long as he pays to the government a certain fixed revenue."
+
+>> "OPTED:Zamindary:0" defined_in OPTED:Z
+represents word = "Zamindary"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zamindari"
+
+>> "OPTED:Zamindari:0" defined_in OPTED:Z
+represents word = "Zamindari"
+categorized_as part_of_speech = "n."
+_has definition = "The jurisdiction of a zamindar; the land possessed by a zamindar."
+
+>> "OPTED:Zamite:0" defined_in OPTED:Z
+represents word = "Zamite"
+categorized_as part_of_speech = "n."
+_has definition = "A fossil cycad of the genus Zamia."
+
+>> "OPTED:Zamouse:0" defined_in OPTED:Z
+represents word = "Zamouse"
+categorized_as part_of_speech = "n."
+_has definition = "A West African buffalo (Bubalus brachyceros) having short horns depressed at the base, and large ears fringed internally with three rows of long hairs. It is destitute of a dewlap. Called also short-horned buffalo, and bush cow."
+
+>> "OPTED:Zampogna:0" defined_in OPTED:Z
+represents word = "Zampogna"
+categorized_as part_of_speech = "n."
+_has definition = "A sort of bagpipe formerly in use among Italian peasants. It is now almost obsolete."
+
+>> "OPTED:Zander:0" defined_in OPTED:Z
+represents word = "Zander"
+categorized_as part_of_speech = "n."
+_has definition = "A European pike perch (Stizostedion lucioperca) allied to the wall-eye;"
+_has example = "called also sandari, sander, sannat, schill, and zant"
+
+>> "OPTED:Zandmole:0" defined_in OPTED:Z
+represents word = "Zandmole"
+categorized_as part_of_speech = "n."
+_has definition = "The sand mole."
+
+>> "OPTED:Zante:0" defined_in OPTED:Z
+represents word = "Zante"
+categorized_as part_of_speech = "n."
+_has definition = "See Zantewood."
+
+>> "OPTED:Zante_currant:0" defined_in OPTED:Z
+represents word = "Zante_currant"
+_has definition = "A kind of seedless grape or raisin;"
+_has example = "so called from Zante, one of the Ionian Islands"
+
+>> "OPTED:Zantewood:0" defined_in OPTED:Z
+represents word = "Zantewood"
+categorized_as part_of_speech = "n."
+_has definition = "A yellow dyewood; fustet;"
+_has example = "called also zante, and zante fustic.  See Fustet, and the Note under Fustic"
+
+>> "OPTED:Zantewood:1" defined_in OPTED:Z
+represents word = "Zantewood"
+categorized_as part_of_speech = "n."
+_has definition = "Satinwood (Chloroxylon Swietenia)."
+
+>> "OPTED:Zantiot:0" defined_in OPTED:Z
+represents word = "Zantiot"
+categorized_as part_of_speech = "n."
+_has definition = "A native or inhabitant of Zante, one of the Ionian Islands."
+
+>> "OPTED:Zanies:0" defined_in OPTED:Z
+represents word = "Zanies"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zany"
+
+>> "OPTED:Zany:0" defined_in OPTED:Z
+represents word = "Zany"
+categorized_as part_of_speech = "n."
+_has definition = "A merry-andrew; a buffoon."
+
+>> "OPTED:Zany:1" defined_in OPTED:Z
+represents word = "Zany"
+categorized_as part_of_speech = "v. t."
+_has definition = "To mimic."
+
+>> "OPTED:Zanyism:0" defined_in OPTED:Z
+represents word = "Zanyism"
+categorized_as part_of_speech = "n."
+_has definition = "State or character of a zany; buffoonery."
+
+>> "OPTED:Zaphara:0" defined_in OPTED:Z
+represents word = "Zaphara"
+categorized_as part_of_speech = "n."
+_has definition = "Zaffer."
+
+>> "OPTED:Zaphrentis:0" defined_in OPTED:Z
+represents word = "Zaphrentis"
+categorized_as part_of_speech = "n."
+_has definition = "An extinct genus of cyathophylloid corals common in the Paleozoic formations. It is cup-shaped with numerous septa, and with a deep pit in one side of the cup."
+
+>> "OPTED:Zapotilla:0" defined_in OPTED:Z
+represents word = "Zapotilla"
+categorized_as part_of_speech = "n."
+_has definition = "See Sapodilla."
+
+>> "OPTED:Zaptiah:0" defined_in OPTED:Z
+represents word = "Zaptiah"
+categorized_as part_of_speech = "n."
+_has definition = "A Turkish policeman."
+
+>> "OPTED:Zarathustrian:0" defined_in OPTED:Z
+represents word = "Zarathustrian"
+categorized_as part_of_speech = "a."
+_has definition = "Alt. of Zarathustric"
+
+>> "OPTED:Zarathustric:0" defined_in OPTED:Z
+represents word = "Zarathustric"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to Zarathustra, or Zoroaster; Zoroastrian."
+
+>> "OPTED:Zarathustrism:0" defined_in OPTED:Z
+represents word = "Zarathustrism"
+categorized_as part_of_speech = "n."
+_has definition = "See Zoroastrianism."
+
+>> "OPTED:Zaratite:0" defined_in OPTED:Z
+represents word = "Zaratite"
+categorized_as part_of_speech = "n."
+_has definition = "A hydrous carbonate of nickel occurring as an emerald-green incrustation on chromite;"
+_has example = "called also emerald nickel"
+
+>> "OPTED:Zareba:0" defined_in OPTED:Z
+represents word = "Zareba"
+categorized_as part_of_speech = "n."
+_has definition = "An improvised stockade; especially, one made of thorn bushes, etc."
+
+>> "OPTED:Zarnich:0" defined_in OPTED:Z
+represents word = "Zarnich"
+categorized_as part_of_speech = "n."
+_has definition = "Native sulphide of arsenic, including sandarach, or realgar, and orpiment."
+
+>> "OPTED:Zarthe:0" defined_in OPTED:Z
+represents word = "Zarthe"
+categorized_as part_of_speech = "n."
+_has definition = "A European bream (Abramis vimba)."
+
+>> "OPTED:Zati:0" defined_in OPTED:Z
+represents word = "Zati"
+categorized_as part_of_speech = "n."
+_has definition = "A species of macaque (Macacus pileatus) native of India and Ceylon. It has a crown of long erect hair, and tuft of radiating hairs on the back of the head. Called also capped macaque."
+
+>> "OPTED:Zauschneria:0" defined_in OPTED:Z
+represents word = "Zauschneria"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of flowering plants.  Zauschneria Californica is a suffrutescent perennial, with showy red flowers much resembling those of the garden fuchsia."
+
+>> "OPTED:Zax:0" defined_in OPTED:Z
+represents word = "Zax"
+categorized_as part_of_speech = "n."
+_has definition = "A tool for trimming and puncturing roofing slates."
+
+>> "OPTED:Zayat:0" defined_in OPTED:Z
+represents word = "Zayat"
+categorized_as part_of_speech = "n."
+_has definition = "A public shed, or portico, for travelers, worshipers, etc."
+
+>> "OPTED:Zea:0" defined_in OPTED:Z
+represents word = "Zea"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of large grasses of which the Indian corn (Zea Mays) is the only species known. Its origin is not yet ascertained.  See Maize."
+
+>> "OPTED:Zeal:0" defined_in OPTED:Z
+represents word = "Zeal"
+categorized_as part_of_speech = "n."
+_has definition = "Passionate ardor in the pursuit of anything; eagerness in favor of a person or cause; ardent and active interest; engagedness; enthusiasm; fervor."
+
+>> "OPTED:Zeal:1" defined_in OPTED:Z
+represents word = "Zeal"
+categorized_as part_of_speech = "n."
+_has definition = "A zealot."
+
+>> "OPTED:Zeal:2" defined_in OPTED:Z
+represents word = "Zeal"
+categorized_as part_of_speech = "v. i."
+_has definition = "To be zealous."
+
+>> "OPTED:Zealant:0" defined_in OPTED:Z
+represents word = "Zealant"
+categorized_as part_of_speech = "n."
+_has definition = "One who is zealous; a zealot; an enthusiast."
+
+>> "OPTED:Zealed:0" defined_in OPTED:Z
+represents word = "Zealed"
+categorized_as part_of_speech = "a."
+_has definition = "Full of zeal; characterized by zeal."
+
+>> "OPTED:Zealful:0" defined_in OPTED:Z
+represents word = "Zealful"
+categorized_as part_of_speech = "a."
+_has definition = "Full of zeal."
+
+>> "OPTED:Zealless:0" defined_in OPTED:Z
+represents word = "Zealless"
+categorized_as part_of_speech = "a."
+_has definition = "Wanting zeal."
+
+>> "OPTED:Zealot:0" defined_in OPTED:Z
+represents word = "Zealot"
+categorized_as part_of_speech = "n."
+_has definition = "One who is zealous; one who engages warmly in any cause, and pursues his object with earnestness and ardor; especially, one who is overzealous, or carried away by his zeal; one absorbed in devotion to anything; an enthusiast; a fanatical partisan."
+
+>> "OPTED:Zealotical:0" defined_in OPTED:Z
+represents word = "Zealotical"
+categorized_as part_of_speech = "a."
+_has definition = "Like, or suitable to, a zealot; ardently zealous."
+
+>> "OPTED:Zealotism:0" defined_in OPTED:Z
+represents word = "Zealotism"
+categorized_as part_of_speech = "n."
+_has definition = "The character or conduct of a zealot; zealotry."
+
+>> "OPTED:Zealotist:0" defined_in OPTED:Z
+represents word = "Zealotist"
+categorized_as part_of_speech = "n."
+_has definition = "A zealot."
+
+>> "OPTED:Zealotry:0" defined_in OPTED:Z
+represents word = "Zealotry"
+categorized_as part_of_speech = "n."
+_has definition = "The character and behavior of a zealot; excess of zeal; fanatical devotion to a cause."
+
+>> "OPTED:Zealous:0" defined_in OPTED:Z
+represents word = "Zealous"
+categorized_as part_of_speech = "a."
+_has definition = "Filled with, or characterized by, zeal; warmly engaged, or ardent, in behalf of an object."
+
+>> "OPTED:Zealous:1" defined_in OPTED:Z
+represents word = "Zealous"
+categorized_as part_of_speech = "a."
+_has definition = "Filled with religious zeal."
+
+>> "OPTED:Zebec:0" defined_in OPTED:Z
+represents word = "Zebec"
+categorized_as part_of_speech = "n."
+_has definition = "See Xebec."
+
+>> "OPTED:Zebra:0" defined_in OPTED:Z
+represents word = "Zebra"
+categorized_as part_of_speech = "n."
+_has definition = "Either one of two species of South African wild horses remarkable for having the body white or yellowish white, and conspicuously marked with dark brown or brackish bands."
+
+>> "OPTED:Zebrawood:0" defined_in OPTED:Z
+represents word = "Zebrawood"
+categorized_as part_of_speech = "n."
+_has definition = "A kind of cabinet wood having beautiful black, brown, and whitish stripes, the timber of a tropical American tree (Connarus Guianensis)."
+
+>> "OPTED:Zebrawood:1" defined_in OPTED:Z
+represents word = "Zebrawood"
+categorized_as part_of_speech = "n."
+_has definition = "The wood of a small West Indian myrtaceous tree (Eugenia fragrans)."
+
+>> "OPTED:Zebrawood:2" defined_in OPTED:Z
+represents word = "Zebrawood"
+categorized_as part_of_speech = "n."
+_has definition = "The wood of an East Indian tree of the genus Guettarda."
+
+>> "OPTED:Zebrine:0" defined_in OPTED:Z
+represents word = "Zebrine"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or resembling, the zebra."
+
+>> "OPTED:Zebu:0" defined_in OPTED:Z
+represents word = "Zebu"
+categorized_as part_of_speech = "n."
+_has definition = "A bovine mammal (Ros Indicus) extensively domesticated in India, China, the East Indies, and East Africa. It usually has short horns, large pendulous ears, slender legs, a large dewlap, and a large, prominent hump over the shoulders; but these characters vary in different domestic breeds, which range in size from that of the common ox to that of a large mastiff."
+
+>> "OPTED:Zebub:0" defined_in OPTED:Z
+represents word = "Zebub"
+categorized_as part_of_speech = "n."
+_has definition = "A large noxious fly of Abyssinia, which like the tsetse fly, is destructive to cattle."
+
+>> "OPTED:Zechin:0" defined_in OPTED:Z
+represents word = "Zechin"
+categorized_as part_of_speech = "n."
+_has definition = "See Sequin."
+
+>> "OPTED:Zechstein:0" defined_in OPTED:Z
+represents word = "Zechstein"
+categorized_as part_of_speech = "n."
+_has definition = "The upper division of the Permian (Dyas) of Europe. The prevailing rock is a magnesian limestone."
+
+>> "OPTED:Zed:0" defined_in OPTED:Z
+represents word = "Zed"
+categorized_as part_of_speech = "n."
+_has definition = "The letter Z;"
+_has example = "called also zee, and formerly izzard"
+
+>> "OPTED:Zedoary:0" defined_in OPTED:Z
+represents word = "Zedoary"
+categorized_as part_of_speech = "n."
+_has definition = "A medicinal substance obtained in the East Indies, having a fragrant smell, and a warm, bitter, aromatic taste. It is used in medicine as a stimulant."
+
+>> "OPTED:Zeekoe:0" defined_in OPTED:Z
+represents word = "Zeekoe"
+categorized_as part_of_speech = "n."
+_has definition = "A hippopotamus."
+
+>> "OPTED:Zehner:0" defined_in OPTED:Z
+represents word = "Zehner"
+categorized_as part_of_speech = "n."
+_has definition = "An Austrian silver coin equal to ten kreutzers, or about five cents."
+
+>> "OPTED:Zein:0" defined_in OPTED:Z
+represents word = "Zein"
+categorized_as part_of_speech = "n."
+_has definition = "A nitrogenous substance of the nature of gluten, obtained from the seeds of Indian corn (Zea) as a soft, yellowish, amorphous substance."
+
+>> "OPTED:Zemindar:0" defined_in OPTED:Z
+represents word = "Zemindar"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Zamindar."
+
+>> "OPTED:Zemindary:0" defined_in OPTED:Z
+represents word = "Zemindary"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zemindari"
+
+>> "OPTED:Zemindari:0" defined_in OPTED:Z
+represents word = "Zemindari"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Zamindary."
+
+>> "OPTED:Zemni:0" defined_in OPTED:Z
+represents word = "Zemni"
+categorized_as part_of_speech = "n."
+_has definition = "The blind mole rat (Spalax typhlus), native of Eastern Europe and Asia. Its eyes and ears are rudimentary, and its fur is soft and brownish, more or less tinged with gray. It constructs extensive burrows."
+
+>> "OPTED:Zenana:0" defined_in OPTED:Z
+represents word = "Zenana"
+categorized_as part_of_speech = "n."
+_has definition = "The part of a dwelling appropriated to women."
+
+>> "OPTED:Zend:0" defined_in OPTED:Z
+represents word = "Zend"
+categorized_as part_of_speech = "n."
+_has definition = "Properly, the translation and exposition in the Huzv/resh, or literary Pehlevi, language, of the Avesta, the Zoroastrian sacred writings; as commonly used, the language (an ancient Persian dialect) in which the Avesta is written."
+
+>> "OPTED:Zend-Avesta:0" defined_in OPTED:Z
+represents word = "Zend-Avesta"
+categorized_as part_of_speech = "n."
+_has definition = "The sacred writings of the ancient Persian religion, attributed to Zoroaster, but chiefly of a later date."
+
+>> "OPTED:Zendik:0" defined_in OPTED:Z
+represents word = "Zendik"
+categorized_as part_of_speech = "n."
+_has definition = "An atheist or unbeliever;"
+_has example = "name given in the East to those charged with disbelief of any revealed religion, or accused of magical heresies"
+
+>> "OPTED:Zenick:0" defined_in OPTED:Z
+represents word = "Zenick"
+categorized_as part_of_speech = "n."
+_has definition = "A South African burrowing mammal (Suricata tetradactyla), allied to the civets. It is grayish brown, with yellowish transverse stripes on the back. Called also suricat."
+
+>> "OPTED:Zenik:0" defined_in OPTED:Z
+represents word = "Zenik"
+categorized_as part_of_speech = "n."
+_has definition = "See Zenick."
+
+>> "OPTED:Zenith:0" defined_in OPTED:Z
+represents word = "Zenith"
+categorized_as part_of_speech = "n."
+_has definition = "That point in the visible celestial hemisphere which is vertical to the spectator; the point of the heavens directly overhead;"
+_has example = "opposed to nadir"
+
+>> "OPTED:Zenith:1" defined_in OPTED:Z
+represents word = "Zenith"
+categorized_as part_of_speech = "n."
+_has definition = "hence, figuratively, the point of culmination; the greatest height; the height of success or prosperity."
+
+>> "OPTED:Zenithal:0" defined_in OPTED:Z
+represents word = "Zenithal"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the zenith."
+
+>> "OPTED:Zeolite:0" defined_in OPTED:Z
+represents word = "Zeolite"
+categorized_as part_of_speech = "n."
+_has definition = "A term now used to designate any one of a family of minerals, hydrous silicates of alumina, with lime, soda, potash, or rarely baryta. Here are included natrolite, stilbite, analcime, chabazite, thomsonite, heulandite, and others. These species occur of secondary origin in the cavities of amygdaloid, basalt, and lava, also, less frequently, in granite and gneiss. So called because many of these species intumesce before the blowpipe."
+
+>> "OPTED:Zeolitic:0" defined_in OPTED:Z
+represents word = "Zeolitic"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to a zeolite; consisting of, or resembling, a zeolite."
+
+>> "OPTED:Zeolitiform:0" defined_in OPTED:Z
+represents word = "Zeolitiform"
+categorized_as part_of_speech = "a."
+_has definition = "Having the form of a zeolite."
+
+>> "OPTED:Zephyr:0" defined_in OPTED:Z
+represents word = "Zephyr"
+categorized_as part_of_speech = "n."
+_has definition = "The west wind; poetically, any soft, gentle breeze."
+
+>> "OPTED:Zephyrus:0" defined_in OPTED:Z
+represents word = "Zephyrus"
+categorized_as part_of_speech = "n."
+_has definition = "The west wind, or zephyr;"
+_has example = "usually personified, and made the most mild and gentle of all the sylvan deities"
+
+>> "OPTED:Zequin:0" defined_in OPTED:Z
+represents word = "Zequin"
+categorized_as part_of_speech = "n."
+_has definition = "See Sequin."
+
+>> "OPTED:Zerda:0" defined_in OPTED:Z
+represents word = "Zerda"
+categorized_as part_of_speech = "n."
+_has definition = "The fennec."
+
+>> "OPTED:Zeriba:0" defined_in OPTED:Z
+represents word = "Zeriba"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Zareba."
+
+>> "OPTED:Zeros:0" defined_in OPTED:Z
+represents word = "Zeros"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zero"
+
+>> "OPTED:Zeroes:0" defined_in OPTED:Z
+represents word = "Zeroes"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zero"
+
+>> "OPTED:Zero:0" defined_in OPTED:Z
+represents word = "Zero"
+categorized_as part_of_speech = "n."
+_has definition = "A cipher; nothing; naught."
+
+>> "OPTED:Zero:1" defined_in OPTED:Z
+represents word = "Zero"
+categorized_as part_of_speech = "n."
+_has definition = "The point from which the graduation of a scale, as of a thermometer, commences."
+
+>> "OPTED:Zero:2" defined_in OPTED:Z
+represents word = "Zero"
+categorized_as part_of_speech = "n."
+_has definition = "Fig.: The lowest point; the point of exhaustion; as, his patience had nearly reached zero."
+
+>> "OPTED:Zest:0" defined_in OPTED:Z
+represents word = "Zest"
+categorized_as part_of_speech = "n."
+_has definition = "A piece of orange or lemon peel, or the aromatic oil which may be squeezed from such peel, used to give flavor to liquor, etc."
+
+>> "OPTED:Zest:1" defined_in OPTED:Z
+represents word = "Zest"
+categorized_as part_of_speech = "n."
+_has definition = "Hence, something that gives or enhances a pleasant taste, or the taste itself; an appetizer; also, keen enjoyment; relish; gusto."
+
+>> "OPTED:Zest:2" defined_in OPTED:Z
+represents word = "Zest"
+categorized_as part_of_speech = "n."
+_has definition = "The woody, thick skin inclosing the kernel of a walnut."
+
+>> "OPTED:Zested:0" defined_in OPTED:Z
+represents word = "Zested"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Zest"
+
+>> "OPTED:Zesting:0" defined_in OPTED:Z
+represents word = "Zesting"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Zest"
+
+>> "OPTED:Zest:3" defined_in OPTED:Z
+represents word = "Zest"
+categorized_as part_of_speech = "v. t."
+_has definition = "To cut into thin slips, as the peel of an orange, lemon, etc.; to squeeze, as peel, over the surface of anything."
+
+>> "OPTED:Zest:4" defined_in OPTED:Z
+represents word = "Zest"
+categorized_as part_of_speech = "v. t."
+_has definition = "To give a relish or flavor to; to heighten the taste or relish of; as, to zest wine."
+
+>> "OPTED:Zeta:0" defined_in OPTED:Z
+represents word = "Zeta"
+categorized_as part_of_speech = "n."
+_has definition = "A Greek letter  corresponding to our z."
+
+>> "OPTED:Zetetic:0" defined_in OPTED:Z
+represents word = "Zetetic"
+categorized_as part_of_speech = "a."
+_has definition = "Seeking; proceeding by inquiry."
+
+>> "OPTED:Zetetic:1" defined_in OPTED:Z
+represents word = "Zetetic"
+categorized_as part_of_speech = "n."
+_has definition = "A seeker;"
+_has example = "a name adopted by some of the Pyrrhonists"
+
+>> "OPTED:Zetetics:0" defined_in OPTED:Z
+represents word = "Zetetics"
+categorized_as part_of_speech = "a."
+_has definition = "A branch of algebra which relates to the direct search for unknown quantities."
+
+>> "OPTED:Zeuglodon:0" defined_in OPTED:Z
+represents word = "Zeuglodon"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of extinct Eocene whales, remains of which have been found in the Gulf States. The species had very long and slender bodies and broad serrated teeth.  See Phocodontia."
+
+>> "OPTED:Zeuglodont:0" defined_in OPTED:Z
+represents word = "Zeuglodont"
+_has definition = "Any species of Zeuglodonta."
+
+>> "OPTED:Zeuglodonta:0" defined_in OPTED:Z
+represents word = "Zeuglodonta"
+categorized_as part_of_speech = "n. pl."
+_has definition = "Same as Phocodontia."
+
+>> "OPTED:Zeugma:0" defined_in OPTED:Z
+represents word = "Zeugma"
+categorized_as part_of_speech = "n."
+_has definition = "A figure by which an adjective or verb, which agrees with a nearer word, is, by way of supplement, referred also to another more remote; as, \"hic illius arma, hic currus fuit;\" where fuit, which agrees directly with currus, is referred also to arma."
+
+>> "OPTED:Zeugmatic:0" defined_in OPTED:Z
+represents word = "Zeugmatic"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to zeugma; characterized by zeugma."
+
+>> "OPTED:Zeugobranchiata:0" defined_in OPTED:Z
+represents word = "Zeugobranchiata"
+categorized_as part_of_speech = "n. pl."
+_has definition = "Same as Zygobranchia."
+
+>> "OPTED:Zeus:0" defined_in OPTED:Z
+represents word = "Zeus"
+categorized_as part_of_speech = "n."
+_has definition = "The chief deity of the Greeks, and ruler of the upper world (cf. Hades). He was identified with Jupiter."
+
+>> "OPTED:Zeuzerian:0" defined_in OPTED:Z
+represents word = "Zeuzerian"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of a group of bombycid moths of which the genus Zeuzera is the type. Some of these moths are of large size. The goat moth is an example."
+
+>> "OPTED:Zeylanite:0" defined_in OPTED:Z
+represents word = "Zeylanite"
+categorized_as part_of_speech = "n."
+_has definition = "See Ceylanite."
+
+>> "OPTED:Zibet:0" defined_in OPTED:Z
+represents word = "Zibet"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zibeth"
+
+>> "OPTED:Zibeth:0" defined_in OPTED:Z
+represents word = "Zibeth"
+categorized_as part_of_speech = "n."
+_has definition = "A carnivorous mammal (Viverra zibetha) closely allied to the civet, from which it differs in having the spots on the body less distinct, the throat whiter, and the black rings on the tail more numerous."
+
+>> "OPTED:Ziega:0" defined_in OPTED:Z
+represents word = "Ziega"
+categorized_as part_of_speech = "n."
+_has definition = "Curd produced from milk by adding acetic acid, after rennet has ceased to cause coagulation."
+
+>> "OPTED:Zietrisikite:0" defined_in OPTED:Z
+represents word = "Zietrisikite"
+categorized_as part_of_speech = "n."
+_has definition = "A mineral wax, vert similar to ozocerite. It is found at Zietrisika, Moldavia, whence its name."
+
+>> "OPTED:Zif:0" defined_in OPTED:Z
+represents word = "Zif"
+categorized_as part_of_speech = "n."
+_has definition = "The second month of the Jewish ecclesiastical year, corresponding to our May."
+
+>> "OPTED:Zigger:0" defined_in OPTED:Z
+represents word = "Zigger"
+categorized_as part_of_speech = "v. i."
+_has definition = "Alt. of Zighyr"
+
+>> "OPTED:Zighyr:0" defined_in OPTED:Z
+represents word = "Zighyr"
+categorized_as part_of_speech = "v. i."
+_has definition = "Same as Sicker."
+
+>> "OPTED:Zigzag:0" defined_in OPTED:Z
+represents word = "Zigzag"
+categorized_as part_of_speech = "n."
+_has definition = "Something that has short turns or angles."
+
+>> "OPTED:Zigzag:1" defined_in OPTED:Z
+represents word = "Zigzag"
+categorized_as part_of_speech = "n."
+_has definition = "A molding running in a zigzag line; a chevron, or series of chevrons.  See Illust. of Chevron, 3."
+
+>> "OPTED:Zigzag:2" defined_in OPTED:Z
+represents word = "Zigzag"
+categorized_as part_of_speech = "n."
+_has definition = "See Boyau."
+
+>> "OPTED:Zigzag:3" defined_in OPTED:Z
+represents word = "Zigzag"
+categorized_as part_of_speech = "a."
+_has definition = "Having short, sharp turns; running this way and that in an onward course."
+
+>> "OPTED:Zigzagged:0" defined_in OPTED:Z
+represents word = "Zigzagged"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Zigzag"
+
+>> "OPTED:Zigzagging:0" defined_in OPTED:Z
+represents word = "Zigzagging"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Zigzag"
+
+>> "OPTED:Zigzag:4" defined_in OPTED:Z
+represents word = "Zigzag"
+categorized_as part_of_speech = "v. t."
+_has definition = "To form with short turns."
+
+>> "OPTED:Zigzag:5" defined_in OPTED:Z
+represents word = "Zigzag"
+categorized_as part_of_speech = "v. i."
+_has definition = "To move in a zigzag manner; also, to have a zigzag shape."
+
+>> "OPTED:Zigzaggery:0" defined_in OPTED:Z
+represents word = "Zigzaggery"
+categorized_as part_of_speech = "n."
+_has definition = "The quality or state of being zigzag; crookedness."
+
+>> "OPTED:Zigzaggy:0" defined_in OPTED:Z
+represents word = "Zigzaggy"
+categorized_as part_of_speech = "a."
+_has definition = "Having sharp turns."
+
+>> "OPTED:Zilla:0" defined_in OPTED:Z
+represents word = "Zilla"
+categorized_as part_of_speech = "n."
+_has definition = "A low, thorny, suffrutescent, crucifeous plant (Zilla myagroides) found in the deserts of Egypt. Its leaves are boiled in water, and eaten, by the Arabs."
+
+>> "OPTED:Zillah:0" defined_in OPTED:Z
+represents word = "Zillah"
+categorized_as part_of_speech = "n."
+_has definition = "A district or local division, as of a province."
+
+>> "OPTED:Zimb:0" defined_in OPTED:Z
+represents word = "Zimb"
+categorized_as part_of_speech = "n."
+_has definition = "A large, venomous, two-winged fly, native of Abyssinia. It is allied to the tsetse fly, and, like the latter, is destructive to cattle."
+
+>> "OPTED:Ziment-water:0" defined_in OPTED:Z
+represents word = "Ziment-water"
+categorized_as part_of_speech = "n."
+_has definition = "A kind of water found in copper mines; water impregnated with copper."
+
+>> "OPTED:Zinc:0" defined_in OPTED:Z
+represents word = "Zinc"
+categorized_as part_of_speech = "n."
+_has definition = "An abundant element of the magnesium-cadmium group, extracted principally from the minerals zinc blende, smithsonite, calamine, and franklinite, as an easily fusible bluish white metal, which is malleable, especially when heated. It is not easily oxidized in moist air, and hence is used for sheeting, coating galvanized iron, etc. It is used in making brass, britannia, and other alloys, and is also largely consumed in electric batteries. Symbol Zn. Atomic weight 64.9."
+
+>> "OPTED:Zincked:0" defined_in OPTED:Z
+represents word = "Zincked"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Zinc"
+
+>> "OPTED:Zinced:0" defined_in OPTED:Z
+represents word = "Zinced"
+_has definition = "of Zinc"
+
+>> "OPTED:Zincking:0" defined_in OPTED:Z
+represents word = "Zincking"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Zinc"
+
+>> "OPTED:Zincing:0" defined_in OPTED:Z
+represents word = "Zincing"
+_has definition = "of Zinc"
+
+>> "OPTED:Zinc:1" defined_in OPTED:Z
+represents word = "Zinc"
+categorized_as part_of_speech = "v. t."
+_has definition = "To coat with zinc; to galvanize."
+
+>> "OPTED:Zincane:0" defined_in OPTED:Z
+represents word = "Zincane"
+categorized_as part_of_speech = "n."
+_has definition = "Zinc chloride."
+
+>> "OPTED:Zincic:0" defined_in OPTED:Z
+represents word = "Zincic"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, containing, or resembling, zinc; zincous."
+
+>> "OPTED:Zincide:0" defined_in OPTED:Z
+represents word = "Zincide"
+categorized_as part_of_speech = "n."
+_has definition = "A binary compound of zinc."
+
+>> "OPTED:Zinciferous:0" defined_in OPTED:Z
+represents word = "Zinciferous"
+categorized_as part_of_speech = "a."
+_has definition = "Containing or affording zinc."
+
+>> "OPTED:Zincification:0" defined_in OPTED:Z
+represents word = "Zincification"
+categorized_as part_of_speech = "n."
+_has definition = "The act or process of applying zinc; the condition of being zincified, or covered with zinc; galvanization."
+
+>> "OPTED:Zincify:0" defined_in OPTED:Z
+represents word = "Zincify"
+categorized_as part_of_speech = "v. t."
+_has definition = "To coat or impregnate with zinc."
+
+>> "OPTED:Zincite:0" defined_in OPTED:Z
+represents word = "Zincite"
+categorized_as part_of_speech = "n."
+_has definition = "Native zinc oxide; a brittle, translucent mineral, of an orange-red color;"
+_has example = "called also red zinc ore, and red oxide of zinc"
+
+>> "OPTED:Zincking:1" defined_in OPTED:Z
+represents word = "Zincking"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zincing"
+
+>> "OPTED:Zincing:1" defined_in OPTED:Z
+represents word = "Zincing"
+categorized_as part_of_speech = "n."
+_has definition = "The act or process of applying zinc; galvanization."
+
+>> "OPTED:Zincky:0" defined_in OPTED:Z
+represents word = "Zincky"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to zinc, or having its appearance."
+
+>> "OPTED:Zinco-:0" defined_in OPTED:Z
+represents word = "Zinco-"
+_has definition = "A combining form from zinc; in chemistry, designating zinc as an element of certain double compounds. Also used adjectively."
+
+>> "OPTED:Zincode:0" defined_in OPTED:Z
+represents word = "Zincode"
+categorized_as part_of_speech = "n."
+_has definition = "The positive electrode of an electrolytic cell; anode."
+
+>> "OPTED:Zincographer:0" defined_in OPTED:Z
+represents word = "Zincographer"
+categorized_as part_of_speech = "n."
+_has definition = "An engraver on zinc."
+
+>> "OPTED:Zincongraphic:0" defined_in OPTED:Z
+represents word = "Zincongraphic"
+categorized_as part_of_speech = "a."
+_has definition = "Alt. of Zincongraphical"
+
+>> "OPTED:Zincongraphical:0" defined_in OPTED:Z
+represents word = "Zincongraphical"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to zincography; as, zincographic processes."
+
+>> "OPTED:Zincography:0" defined_in OPTED:Z
+represents word = "Zincography"
+categorized_as part_of_speech = "n."
+_has definition = "The art or process of engraving or etching on zinc, in which the design is left in relief in the style of a wood cut, the rest of the ground being eaten away by acid."
+
+>> "OPTED:Zincoid:0" defined_in OPTED:Z
+represents word = "Zincoid"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or resembling, zinc;"
+_has example = "said of the electricity of the zincous plate in connection with a copper plate in a voltaic circle; also, designating the positive pole"
+
+>> "OPTED:Zinco-polar:0" defined_in OPTED:Z
+represents word = "Zinco-polar"
+categorized_as part_of_speech = "a."
+_has definition = "Electrically polarized like the surface of the zinc presented to the acid in a battery, which has zincous affinity."
+
+>> "OPTED:Zincous:0" defined_in OPTED:Z
+represents word = "Zincous"
+categorized_as part_of_speech = "a."
+_has definition = "Of, pertaining to, or containing, zinc; zincic; as, zincous salts."
+
+>> "OPTED:Zincous:1" defined_in OPTED:Z
+represents word = "Zincous"
+categorized_as part_of_speech = "a."
+_has definition = "Hence, formerly, basic, basylous, as opposed to chlorous."
+
+>> "OPTED:Zincous:2" defined_in OPTED:Z
+represents word = "Zincous"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the positive pole of a galvanic battery; electro-positive."
+
+>> "OPTED:Zingari:0" defined_in OPTED:Z
+represents word = "Zingari"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zingaro"
+
+>> "OPTED:Zingaro:0" defined_in OPTED:Z
+represents word = "Zingaro"
+categorized_as part_of_speech = "n."
+_has definition = "A gypsy."
+
+>> "OPTED:Zingel:0" defined_in OPTED:Z
+represents word = "Zingel"
+categorized_as part_of_speech = "n."
+_has definition = "A small, edible, freshwater European perch (Aspro zingel), having a round, elongated body and prominent snout."
+
+>> "OPTED:Zingiberaceous:0" defined_in OPTED:Z
+represents word = "Zingiberaceous"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to ginger, or to a tribe (Zingibereae) of endogenous plants of the order Scitamineae.  See Scitamineous."
+
+>> "OPTED:Zink:0" defined_in OPTED:Z
+represents word = "Zink"
+categorized_as part_of_speech = "n."
+_has definition = "See Zinc."
+
+>> "OPTED:Zinkenite:0" defined_in OPTED:Z
+represents word = "Zinkenite"
+categorized_as part_of_speech = "n."
+_has definition = "A steel-gray metallic mineral, a sulphide of antimony and lead."
+
+>> "OPTED:Zinky:0" defined_in OPTED:Z
+represents word = "Zinky"
+categorized_as part_of_speech = "a."
+_has definition = "See Zincky."
+
+>> "OPTED:Zinnia:0" defined_in OPTED:Z
+represents word = "Zinnia"
+categorized_as part_of_speech = "n."
+_has definition = "Any plant of the composite genus Zinnia, Mexican herbs with opposite leaves and large gay-colored blossoms. Zinnia elegans is the commonest species in cultivation."
+
+>> "OPTED:Zinnwaldite:0" defined_in OPTED:Z
+represents word = "Zinnwaldite"
+categorized_as part_of_speech = "n."
+_has definition = "A kind of mica containing lithium, often associated with tin ore."
+
+>> "OPTED:Zinsang:0" defined_in OPTED:Z
+represents word = "Zinsang"
+categorized_as part_of_speech = "n."
+_has definition = "The delundung."
+
+>> "OPTED:Zinziberaceous:0" defined_in OPTED:Z
+represents word = "Zinziberaceous"
+categorized_as part_of_speech = "a."
+_has definition = "Same as Zingiberaceous."
+
+>> "OPTED:Zion:0" defined_in OPTED:Z
+represents word = "Zion"
+categorized_as part_of_speech = "n."
+_has definition = "A hill in Jerusalem, which, after the capture of that city by the Israelites, became the royal residence of David and his successors."
+
+>> "OPTED:Zion:1" defined_in OPTED:Z
+represents word = "Zion"
+categorized_as part_of_speech = "n."
+_has definition = "Hence, the theocracy, or church of God."
+
+>> "OPTED:Zion:2" defined_in OPTED:Z
+represents word = "Zion"
+categorized_as part_of_speech = "n."
+_has definition = "The heavenly Jerusalem; heaven."
+
+>> "OPTED:Ziphioid:0" defined_in OPTED:Z
+represents word = "Ziphioid"
+categorized_as part_of_speech = "n."
+_has definition = "See Xiphioid."
+
+>> "OPTED:Zirco-:0" defined_in OPTED:Z
+represents word = "Zirco-"
+_has definition = "A combining form (also used adjectively) designating zirconium as an element of certain double compounds; zircono-; as in zircofluoric acid, sodium zircofluoride."
+
+>> "OPTED:Zircofluoride:0" defined_in OPTED:Z
+represents word = "Zircofluoride"
+categorized_as part_of_speech = "n."
+_has definition = "A double fluoride of zirconium and hydrogen, or some other positive element or radical; as, zircofluoride of sodium."
+
+>> "OPTED:Zircon:0" defined_in OPTED:Z
+represents word = "Zircon"
+categorized_as part_of_speech = "n."
+_has definition = "A mineral occurring in tetragonal crystals, usually of a brown or gray color. It consists of silica and zirconia.  A red variety, used as a gem, is called hyacinth. Colorless, pale-yellow or smoky-brown varieties from Ceylon are called jargon."
+
+>> "OPTED:Zircona:0" defined_in OPTED:Z
+represents word = "Zircona"
+categorized_as part_of_speech = "n."
+_has definition = "Zirconia."
+
+>> "OPTED:Zirconate:0" defined_in OPTED:Z
+represents word = "Zirconate"
+categorized_as part_of_speech = "n."
+_has definition = "A salt of zirconic acid."
+
+>> "OPTED:Zirconia:0" defined_in OPTED:Z
+represents word = "Zirconia"
+categorized_as part_of_speech = "n."
+_has definition = "The oxide of zirconium, obtained as a white powder, and possessing both acid and basic properties. On account of its infusibility, and brilliant luminosity when incandescent, it is used as an ingredient of sticks for the Drummomd light."
+
+>> "OPTED:Zirconic:0" defined_in OPTED:Z
+represents word = "Zirconic"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, containing, or resembling, zirconium; as, zirconic oxide; zirconic compounds."
+
+>> "OPTED:Zirconium:0" defined_in OPTED:Z
+represents word = "Zirconium"
+categorized_as part_of_speech = "n."
+_has definition = "A rare element of the carbon-silicon group, intermediate between the metals and nonmetals, obtained from the mineral zircon as a dark sooty powder, or as a gray metallic crystalline substance. Symbol Zr. Atomic weight, 90.4."
+
+>> "OPTED:Zircono:0" defined_in OPTED:Z
+represents word = "Zircono"
+_has definition = "See Zirco-."
+
+>> "OPTED:Zirconoid:0" defined_in OPTED:Z
+represents word = "Zirconoid"
+categorized_as part_of_speech = "n."
+_has definition = "A double eight-sided pyramid, a form common with tetragonal crystals;"
+_has example = "so called because this form often occurs in crystals of zircon"
+
+>> "OPTED:Zither:0" defined_in OPTED:Z
+represents word = "Zither"
+categorized_as part_of_speech = "n."
+_has definition = "An instrument of music used in Austria and Germany. It has from thirty to forty wires strung across a shallow sounding-board, which lies horizontally on a table before the performer, who uses both hands in playing on it. [Not to be confounded with the old lute-shaped cittern, or cithern.]"
+
+>> "OPTED:Zittern:0" defined_in OPTED:Z
+represents word = "Zittern"
+categorized_as part_of_speech = "n."
+_has definition = "See Cittern."
+
+>> "OPTED:Zizania:0" defined_in OPTED:Z
+represents word = "Zizania"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of grasses including Indian rice.  See Indian rice, under Rice."
+
+>> "OPTED:Zizel:0" defined_in OPTED:Z
+represents word = "Zizel"
+categorized_as part_of_speech = "n."
+_has definition = "The suslik."
+
+>> "OPTED:Zoanthacea:0" defined_in OPTED:Z
+represents word = "Zoanthacea"
+categorized_as part_of_speech = "n. pl."
+_has definition = "A suborder of Actinaria, including Zoanthus and allied genera, which are permanently attached by their bases."
+
+>> "OPTED:Zoantharia:0" defined_in OPTED:Z
+represents word = "Zoantharia"
+categorized_as part_of_speech = "n. pl."
+_has definition = "Same as Anthozoa."
+
+>> "OPTED:Zoantharian:0" defined_in OPTED:Z
+represents word = "Zoantharian"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the Zoantharia."
+
+>> "OPTED:Zoantharian:1" defined_in OPTED:Z
+represents word = "Zoantharian"
+categorized_as part_of_speech = "n."
+_has definition = "One of the Anthozoa."
+
+>> "OPTED:Zoanthodeme:0" defined_in OPTED:Z
+represents word = "Zoanthodeme"
+categorized_as part_of_speech = "n."
+_has definition = "The zooids of a compound anthozoan, collectively."
+
+>> "OPTED:Zoanthoid:0" defined_in OPTED:Z
+represents word = "Zoanthoid"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the Zoanthacea."
+
+>> "OPTED:Zoanthropy:0" defined_in OPTED:Z
+represents word = "Zoanthropy"
+categorized_as part_of_speech = "n."
+_has definition = "A kind of monomania in which the patient believes himself transformed into one of the lower animals."
+
+>> "OPTED:Zoanthus:0" defined_in OPTED:Z
+represents word = "Zoanthus"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of Actinaria, including numerous species, found mostly in tropical seas. The zooids or polyps resemble small, elongated actinias united together at their bases by fleshy stolons, and thus forming extensive groups. The tentacles are small and bright colored."
+
+>> "OPTED:Zobo:0" defined_in OPTED:Z
+represents word = "Zobo"
+categorized_as part_of_speech = "n."
+_has definition = "A kind of domestic cattle reared in Asia for its flesh and milk. It is supposed to be a hybrid between the zebu and the yak."
+
+>> "OPTED:Zocle:0" defined_in OPTED:Z
+represents word = "Zocle"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Socle."
+
+>> "OPTED:Zocco:0" defined_in OPTED:Z
+represents word = "Zocco"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zoccolo"
+
+>> "OPTED:Zoccolo:0" defined_in OPTED:Z
+represents word = "Zoccolo"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Socle."
+
+>> "OPTED:Zodiac:0" defined_in OPTED:Z
+represents word = "Zodiac"
+categorized_as part_of_speech = "n."
+_has definition = "An imaginary belt in the heavens, 16° or 18° broad, in the middle of which is the ecliptic, or sun's path. It comprises the twelve constellations, which one constituted, and from which were named, the twelve signs of the zodiac."
+
+>> "OPTED:Zodiac:1" defined_in OPTED:Z
+represents word = "Zodiac"
+categorized_as part_of_speech = "n."
+_has definition = "A figure representing the signs, symbols, and constellations of the zodiac."
+
+>> "OPTED:Zodiac:2" defined_in OPTED:Z
+represents word = "Zodiac"
+categorized_as part_of_speech = "n."
+_has definition = "A girdle; a belt."
+
+>> "OPTED:Zodiacal:0" defined_in OPTED:Z
+represents word = "Zodiacal"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the zodiac; situated within the zodiac; as, the zodiacal planets."
+
+>> "OPTED:Zoea:0" defined_in OPTED:Z
+represents word = "Zoea"
+categorized_as part_of_speech = "n."
+_has definition = "A peculiar larval stage of certain decapod Crustacea, especially of crabs and certain Anomura."
+
+>> "OPTED:Zoetrope:0" defined_in OPTED:Z
+represents word = "Zoetrope"
+categorized_as part_of_speech = "n."
+_has definition = "An optical toy, in which figures made to revolve on the inside of a cylinder, and viewed through slits in its circumference, appear like a single figure passing through a series of natural motions as if animated or mechanically moved."
+
+>> "OPTED:Zohar:0" defined_in OPTED:Z
+represents word = "Zohar"
+categorized_as part_of_speech = "n."
+_has definition = "A Jewish cabalistic book attributed by tradition to Rabbi Simon ben Yochi, who lived about the end of the 1st century, a. d.  Modern critics believe it to be a compilation of the 13th century."
+
+>> "OPTED:Zoic:0" defined_in OPTED:Z
+represents word = "Zoic"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to animals, or animal life."
+
+>> "OPTED:Zoide:0" defined_in OPTED:Z
+represents word = "Zoide"
+categorized_as part_of_speech = "n."
+_has definition = "See Meride."
+
+>> "OPTED:Zoilean:0" defined_in OPTED:Z
+represents word = "Zoilean"
+categorized_as part_of_speech = "a."
+_has definition = "Having the characteristic of Zoilus, a bitter, envious, unjust critic, who lived about 270 years before Christ."
+
+>> "OPTED:Zoilism:0" defined_in OPTED:Z
+represents word = "Zoilism"
+categorized_as part_of_speech = "n."
+_has definition = "Resemblance to Zoilus in style or manner; carping criticism; detraction."
+
+>> "OPTED:Zoisite:0" defined_in OPTED:Z
+represents word = "Zoisite"
+categorized_as part_of_speech = "n."
+_has definition = "A grayish or whitish mineral occurring in orthorhombic, prismatic crystals, also in columnar masses. It is a silicate of alumina and lime, and is allied to epidote."
+
+>> "OPTED:Zokor:0" defined_in OPTED:Z
+represents word = "Zokor"
+categorized_as part_of_speech = "n."
+_has definition = "An Asiatic burrowing rodent (Siphneus aspalax) resembling the mole rat. It is native of the Altai Mountains."
+
+>> "OPTED:Zollverein:0" defined_in OPTED:Z
+represents word = "Zollverein"
+categorized_as part_of_speech = "n."
+_has definition = "Literally, a customs union; specifically, applied to the several customs unions successively formed under the leadership of Prussia among certain German states for establishing liberty of commerce among themselves and common tariff on imports, exports, and transit."
+
+>> "OPTED:Zomboruk:0" defined_in OPTED:Z
+represents word = "Zomboruk"
+categorized_as part_of_speech = "n."
+_has definition = "See Zumbooruk."
+
+>> "OPTED:Zonae:0" defined_in OPTED:Z
+represents word = "Zonae"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zona"
+
+>> "OPTED:Zona:0" defined_in OPTED:Z
+represents word = "Zona"
+categorized_as part_of_speech = "n."
+_has definition = "A zone or band; a layer."
+
+>> "OPTED:Zonal:0" defined_in OPTED:Z
+represents word = "Zonal"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to a zone; having the form of a zone or zones."
+
+>> "OPTED:Zonar:0" defined_in OPTED:Z
+represents word = "Zonar"
+categorized_as part_of_speech = "n."
+_has definition = "A belt or girdle which the Christians and Jews of the Levant were obliged to wear to distinguish them from Mohammedans."
+
+>> "OPTED:Zonaria:0" defined_in OPTED:Z
+represents word = "Zonaria"
+categorized_as part_of_speech = "n. pl."
+_has definition = "A division of Mammalia in which the placenta is zonelike."
+
+>> "OPTED:Zonate:0" defined_in OPTED:Z
+represents word = "Zonate"
+categorized_as part_of_speech = "a."
+_has definition = "Divided by parallel planes; as, zonate tetraspores, found in certain red algae."
+
+>> "OPTED:Zone:0" defined_in OPTED:Z
+represents word = "Zone"
+categorized_as part_of_speech = "n."
+_has definition = "A girdle; a cincture."
+
+>> "OPTED:Zone:1" defined_in OPTED:Z
+represents word = "Zone"
+categorized_as part_of_speech = "n."
+_has definition = "One of the five great divisions of the earth, with respect to latitude and temperature."
+
+>> "OPTED:Zone:2" defined_in OPTED:Z
+represents word = "Zone"
+categorized_as part_of_speech = "n."
+_has definition = "The portion of the surface of a sphere included between two parallel planes; the portion of a surface of revolution included between two planes perpendicular to the axis."
+
+>> "OPTED:Zone:3" defined_in OPTED:Z
+represents word = "Zone"
+categorized_as part_of_speech = "n."
+_has definition = "A band or stripe extending around a body."
+
+>> "OPTED:Zone:4" defined_in OPTED:Z
+represents word = "Zone"
+categorized_as part_of_speech = "n."
+_has definition = "A band or area of growth encircling anything; as, a zone of evergreens on a mountain; the zone of animal or vegetable life in the ocean around an island or a continent; the Alpine zone, that part of mountains which is above the limit of tree growth."
+
+>> "OPTED:Zone:5" defined_in OPTED:Z
+represents word = "Zone"
+categorized_as part_of_speech = "n."
+_has definition = "A series of planes having mutually parallel intersections."
+
+>> "OPTED:Zone:6" defined_in OPTED:Z
+represents word = "Zone"
+categorized_as part_of_speech = "n."
+_has definition = "Circuit; circumference."
+
+>> "OPTED:Zone:7" defined_in OPTED:Z
+represents word = "Zone"
+categorized_as part_of_speech = "v. t."
+_has definition = "To girdle; to encircle."
+
+>> "OPTED:Zoned:0" defined_in OPTED:Z
+represents word = "Zoned"
+categorized_as part_of_speech = "a."
+_has definition = "Wearing a zone, or girdle."
+
+>> "OPTED:Zoned:1" defined_in OPTED:Z
+represents word = "Zoned"
+categorized_as part_of_speech = "a."
+_has definition = "Having zones, or concentric bands; striped."
+
+>> "OPTED:Zoned:2" defined_in OPTED:Z
+represents word = "Zoned"
+categorized_as part_of_speech = "a."
+_has definition = "Zonate."
+
+>> "OPTED:Zoneless:0" defined_in OPTED:Z
+represents word = "Zoneless"
+categorized_as part_of_speech = "a."
+_has definition = "Not having a zone; ungirded."
+
+>> "OPTED:Zonnar:0" defined_in OPTED:Z
+represents word = "Zonnar"
+categorized_as part_of_speech = "n."
+_has definition = "See Zonar."
+
+>> "OPTED:Zonular:0" defined_in OPTED:Z
+represents word = "Zonular"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to a zone; zone-shaped."
+
+>> "OPTED:Zonule:0" defined_in OPTED:Z
+represents word = "Zonule"
+categorized_as part_of_speech = "n."
+_has definition = "A little zone, or girdle."
+
+>> "OPTED:Zonulet:0" defined_in OPTED:Z
+represents word = "Zonulet"
+categorized_as part_of_speech = "n."
+_has definition = "A zonule."
+
+>> "OPTED:Zonure:0" defined_in OPTED:Z
+represents word = "Zonure"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of several of South African lizards of the genus Zonura, common in rocky situations."
+
+>> "OPTED:Zoo-:0" defined_in OPTED:Z
+represents word = "Zoo-"
+_has definition = "A combining form from Gr. zwo^,n an animal, as in zoogenic, zoology, etc."
+
+>> "OPTED:Zoochemical:0" defined_in OPTED:Z
+represents word = "Zoochemical"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to zoochemistry."
+
+>> "OPTED:Zoochemistry:0" defined_in OPTED:Z
+represents word = "Zoochemistry"
+categorized_as part_of_speech = "n."
+_has definition = "Animal chemistry; particularly, the description of the chemical compounds entering into the composition of the animal body, in distinction from biochemistry."
+
+>> "OPTED:Zoochemy:0" defined_in OPTED:Z
+represents word = "Zoochemy"
+categorized_as part_of_speech = "n."
+_has definition = "Animal chemistry; zoochemistry."
+
+>> "OPTED:Zoochlorella:0" defined_in OPTED:Z
+represents word = "Zoochlorella"
+categorized_as part_of_speech = "n."
+_has definition = "One of the small green granulelike bodies found in the interior of certain stentors, hydras, and other invertebrates."
+
+>> "OPTED:Zoocyst:0" defined_in OPTED:Z
+represents word = "Zoocyst"
+categorized_as part_of_speech = "n."
+_has definition = "A cyst formed by certain Protozoa and unicellular plants which the contents divide into a large number of granules, each of which becomes a germ."
+
+>> "OPTED:Zoocytia:0" defined_in OPTED:Z
+represents word = "Zoocytia"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zoocytium"
+
+>> "OPTED:Zoocytium:0" defined_in OPTED:Z
+represents word = "Zoocytium"
+categorized_as part_of_speech = "n."
+_has definition = "The common support, often branched, of certain species of social Infusoria."
+
+>> "OPTED:Zoodendria:0" defined_in OPTED:Z
+represents word = "Zoodendria"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zoodendrium"
+
+>> "OPTED:Zoodendrium:0" defined_in OPTED:Z
+represents word = "Zoodendrium"
+categorized_as part_of_speech = "n."
+_has definition = "The branched, and often treelike, support of the colonies of certain Infusoria."
+
+>> "OPTED:Zooecia:0" defined_in OPTED:Z
+represents word = "Zooecia"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zooecium"
+
+>> "OPTED:Zooecium:0" defined_in OPTED:Z
+represents word = "Zooecium"
+categorized_as part_of_speech = "n."
+_has definition = "One of the cells or tubes which inclose the feeling zooids of Bryozoa.  See Illust. of Sea Moss."
+
+>> "OPTED:Zooerythrine:0" defined_in OPTED:Z
+represents word = "Zooerythrine"
+categorized_as part_of_speech = "n."
+_has definition = "A peculiar organic red coloring matter found in the feathers of various birds."
+
+>> "OPTED:Zoogamous:0" defined_in OPTED:Z
+represents word = "Zoogamous"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining zoogamy."
+
+>> "OPTED:Zoogamy:0" defined_in OPTED:Z
+represents word = "Zoogamy"
+categorized_as part_of_speech = "n."
+_has definition = "The sexual reproduction of animals."
+
+>> "OPTED:Zoogenic:0" defined_in OPTED:Z
+represents word = "Zoogenic"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to zoogeny, animal production."
+
+>> "OPTED:Zoogeny:0" defined_in OPTED:Z
+represents word = "Zoogeny"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zoogony"
+
+>> "OPTED:Zoogony:0" defined_in OPTED:Z
+represents word = "Zoogony"
+categorized_as part_of_speech = "n."
+_has definition = "The doctrine of the formation of living beings."
+
+>> "OPTED:Zoogeography:0" defined_in OPTED:Z
+represents word = "Zoogeography"
+categorized_as part_of_speech = "n."
+_has definition = "The study or description of the geographical distribution of animals."
+
+>> "OPTED:Zoogeographical:0" defined_in OPTED:Z
+represents word = "Zoogeographical"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to zoography."
+
+>> "OPTED:Zoogloea:0" defined_in OPTED:Z
+represents word = "Zoogloea"
+categorized_as part_of_speech = "n."
+_has definition = "A colony or mass of bacteria imbedded in a viscous gelatinous substance. The zoogloea is characteristic of a transitory stage through which rapidly multiplying bacteria pass in the course of their evolution. Also used adjectively."
+
+>> "OPTED:Zoographer:0" defined_in OPTED:Z
+represents word = "Zoographer"
+categorized_as part_of_speech = "n."
+_has definition = "One who describes animals, their forms and habits."
+
+>> "OPTED:Zoographic:0" defined_in OPTED:Z
+represents word = "Zoographic"
+categorized_as part_of_speech = "a."
+_has definition = "Alt. of Zoographical"
+
+>> "OPTED:Zoographical:0" defined_in OPTED:Z
+represents word = "Zoographical"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the description of animals."
+
+>> "OPTED:Zoographist:0" defined_in OPTED:Z
+represents word = "Zoographist"
+categorized_as part_of_speech = "n."
+_has definition = "A zoographer."
+
+>> "OPTED:Zoography:0" defined_in OPTED:Z
+represents word = "Zoography"
+categorized_as part_of_speech = "n."
+_has definition = "A description of animals, their forms and habits."
+
+>> "OPTED:Zooid:0" defined_in OPTED:Z
+represents word = "Zooid"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or resembling, an animal."
+
+>> "OPTED:Zooid:1" defined_in OPTED:Z
+represents word = "Zooid"
+categorized_as part_of_speech = "n."
+_has definition = "An organic body or cell having locomotion, as a spermatic cell or spermatozooid."
+
+>> "OPTED:Zooid:2" defined_in OPTED:Z
+represents word = "Zooid"
+categorized_as part_of_speech = "n."
+_has definition = "An animal in one of its inferior stages of development, as one of the intermediate forms in alternate generation."
+
+>> "OPTED:Zooid:3" defined_in OPTED:Z
+represents word = "Zooid"
+categorized_as part_of_speech = "n."
+_has definition = "One of the individual animals in a composite group, as of Anthozoa, Hydroidea, and Bryozoa;"
+_has example = "sometimes restricted to those individuals in which the mouth and digestive organs are not developed"
+
+>> "OPTED:Zooidal:0" defined_in OPTED:Z
+represents word = "Zooidal"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to a zooid; as, a zooidal form."
+
+>> "OPTED:Zoolatry:0" defined_in OPTED:Z
+represents word = "Zoolatry"
+categorized_as part_of_speech = "n."
+_has definition = "The worship of animals."
+
+>> "OPTED:Zoologer:0" defined_in OPTED:Z
+represents word = "Zoologer"
+categorized_as part_of_speech = "n."
+_has definition = "A zoologist."
+
+>> "OPTED:Zoological:0" defined_in OPTED:Z
+represents word = "Zoological"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to zoology, or the science of animals."
+
+>> "OPTED:Zoologically:0" defined_in OPTED:Z
+represents word = "Zoologically"
+categorized_as part_of_speech = "adv."
+_has definition = "In a zoological manner; according to the principles of zoology."
+
+>> "OPTED:Zoologist:0" defined_in OPTED:Z
+represents word = "Zoologist"
+categorized_as part_of_speech = "n."
+_has definition = "One who is well versed in zoology."
+
+>> "OPTED:Zoologies:0" defined_in OPTED:Z
+represents word = "Zoologies"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zoology"
+
+>> "OPTED:Zoology:0" defined_in OPTED:Z
+represents word = "Zoology"
+categorized_as part_of_speech = "n."
+_has definition = "That part of biology which relates to the animal kingdom, including the structure, embryology, evolution, classification, habits, and distribution of all animals, both living and extinct."
+
+>> "OPTED:Zoology:1" defined_in OPTED:Z
+represents word = "Zoology"
+categorized_as part_of_speech = "n."
+_has definition = "A treatise on this science."
+
+>> "OPTED:Zoomelanin:0" defined_in OPTED:Z
+represents word = "Zoomelanin"
+categorized_as part_of_speech = "n."
+_has definition = "A pigment giving the black color to the feathers of many birds."
+
+>> "OPTED:Zoomorphic:0" defined_in OPTED:Z
+represents word = "Zoomorphic"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to zoomorphism."
+
+>> "OPTED:Zoomorphism:0" defined_in OPTED:Z
+represents word = "Zoomorphism"
+categorized_as part_of_speech = "n."
+_has definition = "The transformation of men into beasts."
+
+>> "OPTED:Zoomorphism:1" defined_in OPTED:Z
+represents word = "Zoomorphism"
+categorized_as part_of_speech = "n."
+_has definition = "The quality of representing or using animal forms; as, zoomorphism in ornament."
+
+>> "OPTED:Zoomorphism:2" defined_in OPTED:Z
+represents word = "Zoomorphism"
+categorized_as part_of_speech = "n."
+_has definition = "The representation of God, or of gods, in the form, or with the attributes, of the lower animals."
+
+>> "OPTED:Zoa:0" defined_in OPTED:Z
+represents word = "Zoa"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zoon"
+
+>> "OPTED:Zoon:0" defined_in OPTED:Z
+represents word = "Zoon"
+categorized_as part_of_speech = "n."
+_has definition = "An animal which is the sole product of a single egg;"
+_has example = "opposed to zooid"
+
+>> "OPTED:Zoon:1" defined_in OPTED:Z
+represents word = "Zoon"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of the perfectly developed individuals of a compound animal."
+
+>> "OPTED:Zoonic:0" defined_in OPTED:Z
+represents word = "Zoonic"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to animals; obtained from animal substances."
+
+>> "OPTED:Zoonite:0" defined_in OPTED:Z
+represents word = "Zoonite"
+categorized_as part_of_speech = "n."
+_has definition = "One of the segments of the body of an articulate animal."
+
+>> "OPTED:Zoonite:1" defined_in OPTED:Z
+represents word = "Zoonite"
+categorized_as part_of_speech = "n."
+_has definition = "One of the theoretic transverse divisions of any segmented animal."
+
+>> "OPTED:Zoonomy:0" defined_in OPTED:Z
+represents word = "Zoonomy"
+categorized_as part_of_speech = "n."
+_has definition = "The laws of animal life, or the science which treats of the phenomena of animal life, their causes and relations."
+
+>> "OPTED:Zoonule:0" defined_in OPTED:Z
+represents word = "Zoonule"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Zoonite."
+
+>> "OPTED:Zoopathology:0" defined_in OPTED:Z
+represents word = "Zoopathology"
+categorized_as part_of_speech = "n."
+_has definition = "Animal pathology."
+
+>> "OPTED:Zoophaga:0" defined_in OPTED:Z
+represents word = "Zoophaga"
+categorized_as part_of_speech = "n. pl."
+_has definition = "An artificial group comprising various carnivorous and insectivorous animals."
+
+>> "OPTED:Zoophagan:0" defined_in OPTED:Z
+represents word = "Zoophagan"
+categorized_as part_of_speech = "n."
+_has definition = "A animal that feeds on animal food."
+
+>> "OPTED:Zoophagous:0" defined_in OPTED:Z
+represents word = "Zoophagous"
+categorized_as part_of_speech = "a."
+_has definition = "Feeding on animals."
+
+>> "OPTED:Zoophilist:0" defined_in OPTED:Z
+represents word = "Zoophilist"
+categorized_as part_of_speech = "n."
+_has definition = "A lover of animals."
+
+>> "OPTED:Zoophily:0" defined_in OPTED:Z
+represents word = "Zoophily"
+categorized_as part_of_speech = "n."
+_has definition = "Love of animals."
+
+>> "OPTED:Zoophite:0" defined_in OPTED:Z
+represents word = "Zoophite"
+categorized_as part_of_speech = "n."
+_has definition = "A zoophyte."
+
+>> "OPTED:Zoophoric:0" defined_in OPTED:Z
+represents word = "Zoophoric"
+categorized_as part_of_speech = "a."
+_has definition = "Bearing or supporting the figure of an animal; as, a zoophoric column."
+
+>> "OPTED:Zoophorous:0" defined_in OPTED:Z
+represents word = "Zoophorous"
+categorized_as part_of_speech = "n."
+_has definition = "The part between the architrave and cornice; the frieze;"
+_has example = "so called from the figures of animals carved upon it"
+
+>> "OPTED:Zoophyta:0" defined_in OPTED:Z
+represents word = "Zoophyta"
+categorized_as part_of_speech = "n. pl."
+_has definition = "An extensive artificial and heterogeneous group of animals, formerly adopted by many zoologists. It included the c/lenterates, echinoderms, sponges, Bryozoa, Protozoa, etc."
+
+>> "OPTED:Zoophyte:0" defined_in OPTED:Z
+represents word = "Zoophyte"
+categorized_as part_of_speech = "v. i."
+_has definition = "Any one of numerous species of invertebrate animals which more or less resemble plants in appearance, or mode of growth, as the corals, gorgonians, sea anemones, hydroids, bryozoans, sponges, etc., especially any of those that form compound colonies having a branched or treelike form, as many corals and hydroids."
+
+>> "OPTED:Zoophyte:1" defined_in OPTED:Z
+represents word = "Zoophyte"
+categorized_as part_of_speech = "v. i."
+_has definition = "Any one of the Zoophyta."
+
+>> "OPTED:Zoophytic:0" defined_in OPTED:Z
+represents word = "Zoophytic"
+categorized_as part_of_speech = "a."
+_has definition = "Alt. of Zoophytical"
+
+>> "OPTED:Zoophytical:0" defined_in OPTED:Z
+represents word = "Zoophytical"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to zoophytes."
+
+>> "OPTED:Zoophytoid:0" defined_in OPTED:Z
+represents word = "Zoophytoid"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or resembling, a zoophyte."
+
+>> "OPTED:Zoophytological:0" defined_in OPTED:Z
+represents word = "Zoophytological"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to zoophytology; as, zoophytological observations."
+
+>> "OPTED:Zoophytology:0" defined_in OPTED:Z
+represents word = "Zoophytology"
+categorized_as part_of_speech = "n."
+_has definition = "The natural history zoophytes."
+
+>> "OPTED:Zoopraxiscope:0" defined_in OPTED:Z
+represents word = "Zoopraxiscope"
+categorized_as part_of_speech = "n."
+_has definition = "An instrument similar to, or the same as, the, the phenakistoscope, by means of which pictures projected upon a screen are made to exhibit the natural movements of animals, and the like."
+
+>> "OPTED:Zoopsychology:0" defined_in OPTED:Z
+represents word = "Zoopsychology"
+categorized_as part_of_speech = "n."
+_has definition = "Animal psychology."
+
+>> "OPTED:Zoosperm:0" defined_in OPTED:Z
+represents word = "Zoosperm"
+categorized_as part_of_speech = "n."
+_has definition = "One of the spermatic particles; spermatozoid."
+
+>> "OPTED:-sporangia:0" defined_in OPTED:Z
+represents word = "-sporangia"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zoosporangium"
+
+>> "OPTED:Zoosporangium:0" defined_in OPTED:Z
+represents word = "Zoosporangium"
+categorized_as part_of_speech = "n."
+_has definition = "A spore, or conceptacle containing zoospores."
+
+>> "OPTED:Zoospore:0" defined_in OPTED:Z
+represents word = "Zoospore"
+categorized_as part_of_speech = "n."
+_has definition = "A spore provided with one or more slender cilia, by the vibration of which it swims in the water. Zoospores are produced by many green, and by some olive-brown, algae. In certain species they are divided into the larger macrozoospores and the smaller microzoospores. Called also sporozoid, and swarmspore."
+
+>> "OPTED:Zoospore:1" defined_in OPTED:Z
+represents word = "Zoospore"
+categorized_as part_of_speech = "n."
+_has definition = "See Swarmspore."
+
+>> "OPTED:Zoosporic:0" defined_in OPTED:Z
+represents word = "Zoosporic"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to zoospores; of the nature of zoospores."
+
+>> "OPTED:Zootic:0" defined_in OPTED:Z
+represents word = "Zootic"
+categorized_as part_of_speech = "a."
+_has definition = "Containing the remains of organized bodies;"
+_has example = "said of rock or soil"
+
+>> "OPTED:Zootomical:0" defined_in OPTED:Z
+represents word = "Zootomical"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to zootomy."
+
+>> "OPTED:Zootomist:0" defined_in OPTED:Z
+represents word = "Zootomist"
+categorized_as part_of_speech = "n."
+_has definition = "One who dissects animals, or is skilled in zootomy."
+
+>> "OPTED:Zootomy:0" defined_in OPTED:Z
+represents word = "Zootomy"
+categorized_as part_of_speech = "n."
+_has definition = "The dissection or the anatomy of animals;"
+_has example = "distinguished from androtomy"
+
+>> "OPTED:Zootrophic:0" defined_in OPTED:Z
+represents word = "Zootrophic"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the nourishment of animals."
+
+>> "OPTED:Zoozoo:0" defined_in OPTED:Z
+represents word = "Zoozoo"
+categorized_as part_of_speech = "n."
+_has definition = "The wood pigeon."
+
+>> "OPTED:Zope:0" defined_in OPTED:Z
+represents word = "Zope"
+categorized_as part_of_speech = "n."
+_has definition = "A European fresh-water bream (Abramis ballerus)."
+
+>> "OPTED:Zopilote:0" defined_in OPTED:Z
+represents word = "Zopilote"
+categorized_as part_of_speech = "n."
+_has definition = "The urubu, or American black vulture."
+
+>> "OPTED:Zoril:0" defined_in OPTED:Z
+represents word = "Zoril"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Zorilla."
+
+>> "OPTED:Zorilla:0" defined_in OPTED:Z
+represents word = "Zorilla"
+categorized_as part_of_speech = "n."
+_has definition = "Either one of two species of small African carnivores of the genus Ictonyx allied to the weasels and skunks."
+
+>> "OPTED:Zoroastrian:0" defined_in OPTED:Z
+represents word = "Zoroastrian"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to Zoroaster, or his religious system."
+
+>> "OPTED:Zoroastrian:1" defined_in OPTED:Z
+represents word = "Zoroastrian"
+categorized_as part_of_speech = "n."
+_has definition = "A follower of Zoroaster; one who accepts Zoroastrianism."
+
+>> "OPTED:Zoroastrianism:0" defined_in OPTED:Z
+represents word = "Zoroastrianism"
+categorized_as part_of_speech = "n."
+_has definition = "The religious system of Zoroaster, the legislator and prophet of the ancient Persians, which was the national faith of Persia; mazdeism. The system presupposes a good spirit (Ormuzd) and an opposing evil spirit (Ahriman).  Cf. Fire worship, under Fire, and Parsee."
+
+>> "OPTED:Zoroastrism:0" defined_in OPTED:Z
+represents word = "Zoroastrism"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Zoroastrianism."
+
+>> "OPTED:Zoster:0" defined_in OPTED:Z
+represents word = "Zoster"
+categorized_as part_of_speech = "n."
+_has definition = "Shingles."
+
+>> "OPTED:Zostera:0" defined_in OPTED:Z
+represents word = "Zostera"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of plants of the Naiadaceae, or Pondweed family. Zostera marina is commonly known as sea wrack, and eelgrass."
+
+>> "OPTED:Zosterops:0" defined_in OPTED:Z
+represents word = "Zosterops"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of birds that comprises the white-eyes.  See White-eye."
+
+>> "OPTED:Zouave:0" defined_in OPTED:Z
+represents word = "Zouave"
+categorized_as part_of_speech = "n."
+_has definition = "One of an active and hardy body of soldiers in the French service, originally Arabs, but now composed of Frenchmen who wear the Arab dress."
+
+>> "OPTED:Zouave:1" defined_in OPTED:Z
+represents word = "Zouave"
+categorized_as part_of_speech = "n."
+_has definition = "Hence, one of a body of soldiers who adopt the dress and drill of the Zouaves, as was done by a number of volunteer regiments in the army of the United States in the Civil War, 1861-65."
+
+>> "OPTED:Zounds:0" defined_in OPTED:Z
+represents word = "Zounds"
+categorized_as part_of_speech = "interj."
+_has definition = "An exclamation formerly used as an oath, and an expression of anger or wonder."
+
+>> "OPTED:Zoutch:0" defined_in OPTED:Z
+represents word = "Zoutch"
+categorized_as part_of_speech = "v. t."
+_has definition = "To stew, as flounders, eels, etc., with just enough or liquid to cover them."
+
+>> "OPTED:Zubr:0" defined_in OPTED:Z
+represents word = "Zubr"
+categorized_as part_of_speech = "n."
+_has definition = "The aurochs."
+
+>> "OPTED:Zuche:0" defined_in OPTED:Z
+represents word = "Zuche"
+categorized_as part_of_speech = "n."
+_has definition = "A stump of a tree."
+
+>> "OPTED:Zuchetto:0" defined_in OPTED:Z
+represents word = "Zuchetto"
+categorized_as part_of_speech = "n."
+_has definition = "A skullcap covering the tonsure, worn under the berretta. The pope's is white; a cardinal's red; a bishop's purple; a priest's black."
+
+>> "OPTED:Zufolo:0" defined_in OPTED:Z
+represents word = "Zufolo"
+categorized_as part_of_speech = "n."
+_has definition = "A little flute or flageolet, especially that which is used to teach birds."
+
+>> "OPTED:Zuisin:0" defined_in OPTED:Z
+represents word = "Zuisin"
+categorized_as part_of_speech = "n."
+_has definition = "The American widgeon."
+
+>> "OPTED:Zulus:0" defined_in OPTED:Z
+represents word = "Zulus"
+categorized_as part_of_speech = "n. pl."
+_has definition = "The most important tribe belonging to the Kaffir race. They inhabit a region on the southeast coast of Africa, but formerly occupied a much more extensive country. They are noted for their warlike disposition, courage, and military skill."
+
+>> "OPTED:Zumbooruk:0" defined_in OPTED:Z
+represents word = "Zumbooruk"
+categorized_as part_of_speech = "n."
+_has definition = "A small cannon supported by a swiveled rest on the back of a camel, whence it is fired,"
+_has example = "used in the East"
+
+>> "OPTED:Zumic:0" defined_in OPTED:Z
+represents word = "Zumic"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zumometer"
+
+>> "OPTED:Zumological:0" defined_in OPTED:Z
+represents word = "Zumological"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zumometer"
+
+>> "OPTED:Zumology:0" defined_in OPTED:Z
+represents word = "Zumology"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zumometer"
+
+>> "OPTED:Zumometer:0" defined_in OPTED:Z
+represents word = "Zumometer"
+categorized_as part_of_speech = "n."
+_has definition = "See Zymic, Zymological, etc."
+
+>> "OPTED:Zu/is:0" defined_in OPTED:Z
+represents word = "Zu/is"
+categorized_as part_of_speech = "n. pl."
+_has definition = "A tribe of Pueblo Indians occupying a village in New Mexico, on the Zu/i River."
+
+>> "OPTED:Zunyite:0" defined_in OPTED:Z
+represents word = "Zunyite"
+categorized_as part_of_speech = "n."
+_has definition = "A fluosilicate of alumina occurring in tetrahedral crystals at the Zu/i mine in Colorado."
+
+>> "OPTED:Zwanziger:0" defined_in OPTED:Z
+represents word = "Zwanziger"
+categorized_as part_of_speech = "n."
+_has definition = "An Austrian silver coin equivalent to 20 kreutzers, or about 10 cents."
+
+>> "OPTED:Zygantra:0" defined_in OPTED:Z
+represents word = "Zygantra"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zygantrum"
+
+>> "OPTED:Zygantrum:0" defined_in OPTED:Z
+represents word = "Zygantrum"
+categorized_as part_of_speech = "n."
+_has definition = "See under Zygosphene."
+
+>> "OPTED:Zygapophyses:0" defined_in OPTED:Z
+represents word = "Zygapophyses"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Zygapophysis"
+
+>> "OPTED:Zygapophysis:0" defined_in OPTED:Z
+represents word = "Zygapophysis"
+categorized_as part_of_speech = "n."
+_has definition = "One of the articular processes of a vertebra, of which there are usually four, two anterior and two posterior.  See under Vertebra."
+
+>> "OPTED:Zygenid:0" defined_in OPTED:Z
+represents word = "Zygenid"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of numerous species of moths of the family Zygaenidae, most of which are bright colored. The wood nymph and the vine forester are examples. Also used adjectively."
+
+>> "OPTED:Zygobranchia:0" defined_in OPTED:Z
+represents word = "Zygobranchia"
+categorized_as part_of_speech = "n. pl."
+_has definition = "A division of marine gastropods in which the gills are developed on both sides of the body and the renal organs are also paired. The abalone (Haliotis) and the keyhole limpet (Fissurella) are examples."
+
+>> "OPTED:Zygobranchiate:0" defined_in OPTED:Z
+represents word = "Zygobranchiate"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the Zygobranchia."
+
+>> "OPTED:Zygodactyl:0" defined_in OPTED:Z
+represents word = "Zygodactyl"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zygodactyle"
+
+>> "OPTED:Zygodactyle:0" defined_in OPTED:Z
+represents word = "Zygodactyle"
+categorized_as part_of_speech = "n."
+_has definition = "Any zygodactylous bird."
+
+>> "OPTED:Zygodactylae:0" defined_in OPTED:Z
+represents word = "Zygodactylae"
+categorized_as part_of_speech = "n. pl."
+_has definition = "The zygodactylous birds. In a restricted sense applied to a division of birds which includes the barbets, toucans, honey guides, and other related birds."
+
+>> "OPTED:Zygodactyli:0" defined_in OPTED:Z
+represents word = "Zygodactyli"
+categorized_as part_of_speech = "n. pl."
+_has definition = "Same as Scansores."
+
+>> "OPTED:Zygodactylic:0" defined_in OPTED:Z
+represents word = "Zygodactylic"
+categorized_as part_of_speech = "a."
+_has definition = "Alt. of Zygodactylous"
+
+>> "OPTED:Zygodactylous:0" defined_in OPTED:Z
+represents word = "Zygodactylous"
+categorized_as part_of_speech = "a."
+_has definition = "Yoke-footed; having the toes disposed in pairs;"
+_has example = "applied to birds which have two toes before and two behind, as the parrot, cuckoo, woodpecker, etc"
+
+>> "OPTED:Zygoma:0" defined_in OPTED:Z
+represents word = "Zygoma"
+categorized_as part_of_speech = "n."
+_has definition = "The jugal, malar, or cheek bone."
+
+>> "OPTED:Zygoma:1" defined_in OPTED:Z
+represents word = "Zygoma"
+categorized_as part_of_speech = "n."
+_has definition = "The zygomatic process of the temporal bone."
+
+>> "OPTED:Zygoma:2" defined_in OPTED:Z
+represents word = "Zygoma"
+categorized_as part_of_speech = "n."
+_has definition = "The whole zygomatic arch."
+
+>> "OPTED:Zygomatic:0" defined_in OPTED:Z
+represents word = "Zygomatic"
+categorized_as part_of_speech = "a."
+_has definition = "Of, pertaining to, or in the region of, the zygoma."
+
+>> "OPTED:Zygomorphic:0" defined_in OPTED:Z
+represents word = "Zygomorphic"
+categorized_as part_of_speech = "a."
+_has definition = "Alt. of Zygomorphous"
+
+>> "OPTED:Zygomorphous:0" defined_in OPTED:Z
+represents word = "Zygomorphous"
+categorized_as part_of_speech = "a."
+_has definition = "Symmetrical bilaterally;"
+_has example = "said of organisms, or parts of organisms, capable of division into two symmetrical halves only in a single plane"
+
+>> "OPTED:Zyophyte:0" defined_in OPTED:Z
+represents word = "Zyophyte"
+categorized_as part_of_speech = "n."
+_has definition = "Any plant of a proposed class or grand division (Zygophytes, Zygophyta, or Zygosporeae), in which reproduction consists in the union of two similar cells.  Cf. Oophyte."
+
+>> "OPTED:Zygosis:0" defined_in OPTED:Z
+represents word = "Zygosis"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Conjugation."
+
+>> "OPTED:Zygosperm:0" defined_in OPTED:Z
+represents word = "Zygosperm"
+categorized_as part_of_speech = "n."
+_has definition = "A spore formed by the union of the contents of two similar cells, either of the same or of distinct individual plants. Zygosperms are found in certain orders of algae and fungi."
+
+>> "OPTED:Zygosphene:0" defined_in OPTED:Z
+represents word = "Zygosphene"
+categorized_as part_of_speech = "n."
+_has definition = "A median process on the front part of the neural arch of the vertebrae of most snakes and some lizards, which fits into a fossa, called the zygantrum, on the back part of the arch in front."
+
+>> "OPTED:Zygospore:0" defined_in OPTED:Z
+represents word = "Zygospore"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Zygosperm."
+
+>> "OPTED:Zygospore:1" defined_in OPTED:Z
+represents word = "Zygospore"
+categorized_as part_of_speech = "n."
+_has definition = "A spore formed by the union of several zoospores;"
+_has example = "called also zygozoospore"
+
+>> "OPTED:Zylonite:0" defined_in OPTED:Z
+represents word = "Zylonite"
+categorized_as part_of_speech = "n."
+_has definition = "Celluloid."
+
+>> "OPTED:Zymase:0" defined_in OPTED:Z
+represents word = "Zymase"
+categorized_as part_of_speech = "n."
+_has definition = "A soluble ferment, or enzyme.  See Enzyme."
+
+>> "OPTED:Zyme:0" defined_in OPTED:Z
+represents word = "Zyme"
+categorized_as part_of_speech = "n."
+_has definition = "A ferment."
+
+>> "OPTED:Zyme:1" defined_in OPTED:Z
+represents word = "Zyme"
+categorized_as part_of_speech = "n."
+_has definition = "The morbific principle of a zymotic disease."
+
+>> "OPTED:Zymic:0" defined_in OPTED:Z
+represents word = "Zymic"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or produced by, fermentation;"
+_has example = "formerly, by confusion, used to designate lactic acid"
+
+>> "OPTED:Zymogen:0" defined_in OPTED:Z
+represents word = "Zymogen"
+categorized_as part_of_speech = "n."
+_has definition = "A mother substance, or antecedent, of an enzyme or chemical ferment;"
+_has example = "applied to such substances as, not being themselves actual ferments, may by internal changes give rise to a ferment"
+
+>> "OPTED:Zymogene:0" defined_in OPTED:Z
+represents word = "Zymogene"
+categorized_as part_of_speech = "n."
+_has definition = "One of a physiological group of globular bacteria which produces fermentations of diverse nature;"
+_has example = "distinguished from pathogene"
+
+>> "OPTED:Zymogenic:0" defined_in OPTED:Z
+represents word = "Zymogenic"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or formed by, a zymogene."
+
+>> "OPTED:Zymogenic:1" defined_in OPTED:Z
+represents word = "Zymogenic"
+categorized_as part_of_speech = "a."
+_has definition = "Capable of producing a definite zymogen or ferment."
+
+>> "OPTED:Zymologic:0" defined_in OPTED:Z
+represents word = "Zymologic"
+categorized_as part_of_speech = "a."
+_has definition = "Alt. of Zymological"
+
+>> "OPTED:Zymological:0" defined_in OPTED:Z
+represents word = "Zymological"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to zymology."
+
+>> "OPTED:Zymologist:0" defined_in OPTED:Z
+represents word = "Zymologist"
+categorized_as part_of_speech = "n."
+_has definition = "One who is skilled in zymology, or in the fermentation of liquors."
+
+>> "OPTED:Zymology:0" defined_in OPTED:Z
+represents word = "Zymology"
+categorized_as part_of_speech = "n."
+_has definition = "A treatise on the fermentation of liquors, or the doctrine of fermentation."
+
+>> "OPTED:Zymome:0" defined_in OPTED:Z
+represents word = "Zymome"
+categorized_as part_of_speech = "n."
+_has definition = "A glutinous substance, insoluble in alcohol, resembling legumin;"
+_has example = "now called vegetable fibrin, vegetable albumin, or gluten casein"
+
+>> "OPTED:Zymometer:0" defined_in OPTED:Z
+represents word = "Zymometer"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Zymosimeter"
+
+>> "OPTED:Zymosimeter:0" defined_in OPTED:Z
+represents word = "Zymosimeter"
+categorized_as part_of_speech = "n."
+_has definition = "An instrument for ascertaining the degree of fermentation occasioned by the mixture of different liquids, and the degree of heat which they acquire in fermentation."
+
+>> "OPTED:Zymophyte:0" defined_in OPTED:Z
+represents word = "Zymophyte"
+categorized_as part_of_speech = "n."
+_has definition = "A bacteroid ferment."
+
+>> "OPTED:Zymose:0" defined_in OPTED:Z
+represents word = "Zymose"
+categorized_as part_of_speech = "n."
+_has definition = "Invertin."
+
+>> "OPTED:Zymosis:0" defined_in OPTED:Z
+represents word = "Zymosis"
+categorized_as part_of_speech = "n."
+_has definition = "A fermentation; hence, an analogous process by which an infectious disease is believed to be developed."
+
+>> "OPTED:Zymosis:1" defined_in OPTED:Z
+represents word = "Zymosis"
+categorized_as part_of_speech = "n."
+_has definition = "A zymotic disease."
+
+>> "OPTED:Zymotic:0" defined_in OPTED:Z
+represents word = "Zymotic"
+categorized_as part_of_speech = "a."
+_has definition = "Of, pertaining to, or caused by, fermentation."
+
+>> "OPTED:Zymotic:1" defined_in OPTED:Z
+represents word = "Zymotic"
+categorized_as part_of_speech = "a."
+_has definition = "Designating, or pertaining to, a certain class of diseases.  See Zymotic disease, below."
+
+>> "OPTED:Zythem:0" defined_in OPTED:Z
+represents word = "Zythem"
+categorized_as part_of_speech = "n."
+_has definition = "See Zythum."
+
+>> "OPTED:Zythepsary:0" defined_in OPTED:Z
+represents word = "Zythepsary"
+categorized_as part_of_speech = "n."
+_has definition = "A brewery."
+
+>> "OPTED:Zythum:0" defined_in OPTED:Z
+represents word = "Zythum"
+categorized_as part_of_speech = "n."
+_has definition = "A kind of ancient malt beverage; a liquor made from malt and wheat."
+

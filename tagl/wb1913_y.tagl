@@ -1,0 +1,2443 @@
+%% _ignore_duplicates 1;
+%% _context OPTED;
+
+-*** letter Y ***-
+
+>> OPTED:Y contained_in OPTED represents letter = "Y"
+
+>> "OPTED:Y:0" defined_in OPTED:Y
+represents word = "Y"
+_has definition = "Y, the twenty-fifth letter of the English alphabet, at the beginning of a word or syllable, except when a prefix (see Y-), is usually a fricative vocal consonant; as a prefix, and usually in the middle or at the end of a syllable, it is a vowel.  See Guide to Pronunciation, // 145, 178-9, 272."
+
+>> "OPTED:Y's:0" defined_in OPTED:Y
+represents word = "Y's"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Y"
+
+>> "OPTED:Ys:0" defined_in OPTED:Y
+represents word = "Ys"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Y"
+
+>> "OPTED:Y:1" defined_in OPTED:Y
+represents word = "Y"
+categorized_as part_of_speech = "n."
+_has definition = "Something shaped like the letter Y; a forked piece resembling in form the letter Y."
+
+>> "OPTED:Y:2" defined_in OPTED:Y
+represents word = "Y"
+categorized_as part_of_speech = "n."
+_has definition = "One of the forked holders for supporting the telescope of a leveling instrument, or the axis of a theodolite; a wye."
+
+>> "OPTED:Y:3" defined_in OPTED:Y
+represents word = "Y"
+categorized_as part_of_speech = "n."
+_has definition = "A forked or bifurcated pipe fitting."
+
+>> "OPTED:Y:4" defined_in OPTED:Y
+represents word = "Y"
+categorized_as part_of_speech = "n."
+_has definition = "A portion of track consisting of two diverging tracks connected by a cross track."
+
+>> "OPTED:Y:5" defined_in OPTED:Y
+represents word = "Y"
+categorized_as part_of_speech = "pron."
+_has definition = "I."
+
+>> "OPTED:Y-:0" defined_in OPTED:Y
+represents word = "Y-"
+_has definition = "Alt. of I-"
+
+>> "OPTED:Y-:1" defined_in OPTED:Y
+represents word = "Y-"
+_has definition = "A prefix of obscure meaning, originally used with verbs, adverbs, adjectives, nouns, and pronouns. In the Middle English period, it was little employed except with verbs, being chiefly used with past participles, though occasionally with the infinitive Ycleped, or yclept, is perhaps the only word not entirely obsolete which shows this use."
+
+>> "OPTED:Ya:0" defined_in OPTED:Y
+represents word = "Ya"
+categorized_as part_of_speech = "adv."
+_has definition = "Yea."
+
+>> "OPTED:Yacare:0" defined_in OPTED:Y
+represents word = "Yacare"
+categorized_as part_of_speech = "n."
+_has definition = "A South American crocodilian (Jacare sclerops) resembling the alligator in size and habits. The eye orbits are connected together, and surrounded by prominent bony ridges. Called also spectacled alligator, and spectacled cayman."
+
+>> "OPTED:Yacca:0" defined_in OPTED:Y
+represents word = "Yacca"
+categorized_as part_of_speech = "n."
+_has definition = "A West Indian name for two large timber trees (Podocarpus coriaceus, and P. Purdicanus) of the Yew family. The wood, which is much used, is pale brownish with darker streaks."
+
+>> "OPTED:Yacht:0" defined_in OPTED:Y
+represents word = "Yacht"
+categorized_as part_of_speech = "n."
+_has definition = "A light and elegantly furnished vessel, used either for private parties of pleasure, or as a vessel of state to convey distinguished persons from one place to another; a seagoing vessel used only for pleasure trips, racing, etc."
+
+>> "OPTED:Yacht:1" defined_in OPTED:Y
+represents word = "Yacht"
+categorized_as part_of_speech = "v. i."
+_has definition = "To manage a yacht; to voyage in a yacht."
+
+>> "OPTED:Yachter:0" defined_in OPTED:Y
+represents word = "Yachter"
+categorized_as part_of_speech = "n."
+_has definition = "One engaged in sailing a jacht."
+
+>> "OPTED:Yachting:0" defined_in OPTED:Y
+represents word = "Yachting"
+categorized_as part_of_speech = "n."
+_has definition = "Sailing for pleasure in a yacht."
+
+>> "OPTED:Yachtman:0" defined_in OPTED:Y
+represents word = "Yachtman"
+categorized_as part_of_speech = "n."
+_has definition = "See Yachtsman."
+
+>> "OPTED:Yachtsmen:0" defined_in OPTED:Y
+represents word = "Yachtsmen"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Yachtsman"
+
+>> "OPTED:Yachtsman:0" defined_in OPTED:Y
+represents word = "Yachtsman"
+categorized_as part_of_speech = "n."
+_has definition = "One who owns or sails a yacht; a yachter."
+
+>> "OPTED:Yaf:0" defined_in OPTED:Y
+represents word = "Yaf"
+categorized_as part_of_speech = "imp."
+_has definition = "Gave.  See Give."
+
+>> "OPTED:Yaffingale:0" defined_in OPTED:Y
+represents word = "Yaffingale"
+categorized_as part_of_speech = "n."
+_has definition = "The yaffle."
+
+>> "OPTED:Yaffle:0" defined_in OPTED:Y
+represents word = "Yaffle"
+categorized_as part_of_speech = "n."
+_has definition = "The European green woodpecker (Picus, / Genius, viridis). It is noted for its loud laughlike note. Called also eccle, hewhole, highhoe, laughing bird, popinjay, rain bird, yaffil, yaffler, yaffingale, yappingale, yackel, and woodhack."
+
+>> "OPTED:Yager:0" defined_in OPTED:Y
+represents word = "Yager"
+categorized_as part_of_speech = "n."
+_has definition = "In the German army, one belonging to a body of light infantry armed with rifles, resembling the chasseur of the French army."
+
+>> "OPTED:Yaguarundi:0" defined_in OPTED:Y
+represents word = "Yaguarundi"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Jaguarondi."
+
+>> "OPTED:Yajur-Veda:0" defined_in OPTED:Y
+represents word = "Yajur-Veda"
+categorized_as part_of_speech = "n."
+_has definition = "See Veda."
+
+>> "OPTED:Yak:0" defined_in OPTED:Y
+represents word = "Yak"
+categorized_as part_of_speech = "n."
+_has definition = "A bovine mammal (Poephagus grunnies) native of the high plains of Central Asia. Its neck, the outer side of its legs, and its flanks, are covered with long, flowing, fine hair. Its tail is long and bushy, often white, and is valued as an ornament and for other purposes in India and China. There are several domesticated varieties, some of which lack the mane and the long hair on the flanks. Called also chauri gua, grunting cow, grunting ox, sarlac, sarlik, and sarluc."
+
+>> "OPTED:Yakamilk:0" defined_in OPTED:Y
+represents word = "Yakamilk"
+categorized_as part_of_speech = "n."
+_has definition = "See Trumpeter, 3 (a)."
+
+>> "OPTED:Yakare:0" defined_in OPTED:Y
+represents word = "Yakare"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Yacare."
+
+>> "OPTED:Yakin:0" defined_in OPTED:Y
+represents word = "Yakin"
+categorized_as part_of_speech = "n."
+_has definition = "A large Asiatic antelope (Budorcas taxicolor) native of the higher parts of the Himalayas and other lofty mountains. Its head and neck resemble those of the ox, and its tail is like that of the goat. Called also budorcas."
+
+>> "OPTED:Yakoots:0" defined_in OPTED:Y
+represents word = "Yakoots"
+categorized_as part_of_speech = "n. pl."
+_has definition = " (Ethnol.) A nomadic Mongolian tribe native of Northern Siberia, and supposed to be of Turkish stock. They are mainly pastoral in their habits."
+
+>> "OPTED:Yaksha:0" defined_in OPTED:Y
+represents word = "Yaksha"
+categorized_as part_of_speech = "n."
+_has definition = "A kind of demigod attendant on Kuvera, the god of wealth."
+
+>> "OPTED:Yalah:0" defined_in OPTED:Y
+represents word = "Yalah"
+categorized_as part_of_speech = "n."
+_has definition = "The oil of the mahwa tree."
+
+>> "OPTED:Yam:0" defined_in OPTED:Y
+represents word = "Yam"
+categorized_as part_of_speech = "n."
+_has definition = "A large, esculent, farinaceous tuber of various climbing plants of the genus Dioscorea; also, the plants themselves. Mostly natives of warm climates. The plants have netted-veined, petioled leaves, and pods with three broad wings. The commonest species is D. sativa, but several others are cultivated."
+
+>> "OPTED:Yama:0" defined_in OPTED:Y
+represents word = "Yama"
+categorized_as part_of_speech = "n."
+_has definition = "The king of the infernal regions, corresponding to the Greek Pluto, and also the judge of departed souls. In later times he is more exclusively considered the dire judge of all, and the tormentor of the wicked. He is represented as of a green color, with red garments, having a crown on his head, his eyes inflamed, and sitting on a buffalo, with a club and noose in his hands."
+
+>> "OPTED:Yamma:0" defined_in OPTED:Y
+represents word = "Yamma"
+categorized_as part_of_speech = "n."
+_has definition = "The llama."
+
+>> "OPTED:Yamp:0" defined_in OPTED:Y
+represents word = "Yamp"
+categorized_as part_of_speech = "n."
+_has definition = "An umbelliferous plant (Carum Gairdneri); also, its small fleshy roots, which are eaten by the Indians from Idaho to California."
+
+>> "OPTED:Yang:0" defined_in OPTED:Y
+represents word = "Yang"
+categorized_as part_of_speech = "n."
+_has definition = "The cry of the wild goose; a honk."
+
+>> "OPTED:Yang:1" defined_in OPTED:Y
+represents word = "Yang"
+categorized_as part_of_speech = "v. i."
+_has definition = "To make the cry of the wild goose."
+
+>> "OPTED:Yank:0" defined_in OPTED:Y
+represents word = "Yank"
+categorized_as part_of_speech = "n."
+_has definition = "A jerk or twitch."
+
+>> "OPTED:Yanked:0" defined_in OPTED:Y
+represents word = "Yanked"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yank"
+
+>> "OPTED:Yanking:0" defined_in OPTED:Y
+represents word = "Yanking"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yank"
+
+>> "OPTED:Yank:1" defined_in OPTED:Y
+represents word = "Yank"
+categorized_as part_of_speech = "v. t."
+_has definition = "To twitch; to jerk."
+
+>> "OPTED:Yank:2" defined_in OPTED:Y
+represents word = "Yank"
+categorized_as part_of_speech = "n."
+_has definition = "An abbreviation of Yankee."
+
+>> "OPTED:Yankee:0" defined_in OPTED:Y
+represents word = "Yankee"
+categorized_as part_of_speech = "n."
+_has definition = "A nickname for a native or citizen of New England, especially one descended from old New England stock; by extension, an inhabitant of the Northern States as distinguished from a Southerner; also, applied sometimes by foreigners to any inhabitant of the United States."
+
+>> "OPTED:Yankee:1" defined_in OPTED:Y
+represents word = "Yankee"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to a Yankee; characteristic of the Yankees."
+
+>> "OPTED:Yankee-Doodle:0" defined_in OPTED:Y
+represents word = "Yankee-Doodle"
+categorized_as part_of_speech = "n."
+_has definition = "The name of a tune adopted popularly as one of the national airs of the United States."
+
+>> "OPTED:Yankee-Doodle:1" defined_in OPTED:Y
+represents word = "Yankee-Doodle"
+categorized_as part_of_speech = "n."
+_has definition = "Humorously, a Yankee."
+
+>> "OPTED:Yankeeism:0" defined_in OPTED:Y
+represents word = "Yankeeism"
+categorized_as part_of_speech = "n."
+_has definition = "A Yankee idiom, word, custom, or the like."
+
+>> "OPTED:Yaourt:0" defined_in OPTED:Y
+represents word = "Yaourt"
+categorized_as part_of_speech = "n."
+_has definition = "A fermented drink, or milk beer, made by the Turks."
+
+>> "OPTED:Yap:0" defined_in OPTED:Y
+represents word = "Yap"
+categorized_as part_of_speech = "v. i."
+_has definition = "To bark; to yelp."
+
+>> "OPTED:Yap:1" defined_in OPTED:Y
+represents word = "Yap"
+categorized_as part_of_speech = "n."
+_has definition = "A bark; a yelp."
+
+>> "OPTED:Yapock:0" defined_in OPTED:Y
+represents word = "Yapock"
+categorized_as part_of_speech = "n."
+_has definition = "A South American aquatic opossum (Chironectes variegatus) found in Guiana and Brazil. Its hind feet are webbed, and its fore feet do not have an opposable thumb for climbing. Called also water opossum."
+
+>> "OPTED:Yapon:0" defined_in OPTED:Y
+represents word = "Yapon"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Yaupon."
+
+>> "OPTED:Yarage:0" defined_in OPTED:Y
+represents word = "Yarage"
+categorized_as part_of_speech = "a."
+_has definition = "The power of moving, or being managed, at sea;"
+_has example = "said with reference to a ship"
+
+>> "OPTED:Yard:0" defined_in OPTED:Y
+represents word = "Yard"
+categorized_as part_of_speech = "v. i."
+_has definition = "A rod; a stick; a staff."
+
+>> "OPTED:Yard:1" defined_in OPTED:Y
+represents word = "Yard"
+categorized_as part_of_speech = "v. i."
+_has definition = "A branch; a twig."
+
+>> "OPTED:Yard:2" defined_in OPTED:Y
+represents word = "Yard"
+categorized_as part_of_speech = "v. i."
+_has definition = "A long piece of timber, as a rafter, etc."
+
+>> "OPTED:Yard:3" defined_in OPTED:Y
+represents word = "Yard"
+categorized_as part_of_speech = "v. i."
+_has definition = "A measure of length, equaling three feet, or thirty-six inches, being the standard of English and American measure."
+
+>> "OPTED:Yard:4" defined_in OPTED:Y
+represents word = "Yard"
+categorized_as part_of_speech = "v. i."
+_has definition = "The penis."
+
+>> "OPTED:Yard:5" defined_in OPTED:Y
+represents word = "Yard"
+categorized_as part_of_speech = "v. i."
+_has definition = "A long piece of timber, nearly cylindrical, tapering toward the ends, and designed to support and extend a square sail. A yard is usually hung by the center to the mast.  See Illust. of Ship."
+
+>> "OPTED:Yard:6" defined_in OPTED:Y
+represents word = "Yard"
+categorized_as part_of_speech = "n."
+_has definition = "An inclosure; usually, a small inclosed place in front of, or around, a house or barn; as, a courtyard; a cowyard; a barnyard."
+
+>> "OPTED:Yard:7" defined_in OPTED:Y
+represents word = "Yard"
+categorized_as part_of_speech = "n."
+_has definition = "An inclosure within which any work or business is carried on; as, a dockyard; a shipyard."
+
+>> "OPTED:Yard:8" defined_in OPTED:Y
+represents word = "Yard"
+categorized_as part_of_speech = "v. t."
+_has definition = "To confine (cattle) to the yard; to shut up, or keep, in a yard; as, to yard cows."
+
+>> "OPTED:Yardarm:0" defined_in OPTED:Y
+represents word = "Yardarm"
+categorized_as part_of_speech = "n."
+_has definition = "Either half of a square-rigged vessel's yard, from the center or mast to the end."
+
+>> "OPTED:Yardfuls:0" defined_in OPTED:Y
+represents word = "Yardfuls"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Yardful"
+
+>> "OPTED:Yardful:0" defined_in OPTED:Y
+represents word = "Yardful"
+categorized_as part_of_speech = "n."
+_has definition = "As much as a yard will contain; enough to fill a yard."
+
+>> "OPTED:Yardland:0" defined_in OPTED:Y
+represents word = "Yardland"
+categorized_as part_of_speech = "n."
+_has definition = "A measure of land of uncertain quantity, varying from fifteen to forty acres; a virgate."
+
+>> "OPTED:Yardstick:0" defined_in OPTED:Y
+represents word = "Yardstick"
+categorized_as part_of_speech = "n."
+_has definition = "A stick three feet, or a yard, in length, used as a measure of cloth, etc."
+
+>> "OPTED:Yardwand:0" defined_in OPTED:Y
+represents word = "Yardwand"
+categorized_as part_of_speech = "n."
+_has definition = "A yardstick."
+
+>> "OPTED:Yare:0" defined_in OPTED:Y
+represents word = "Yare"
+categorized_as part_of_speech = "n."
+_has definition = "Ready; dexterous; eager; lively; quick to move."
+
+>> "OPTED:Yare:1" defined_in OPTED:Y
+represents word = "Yare"
+categorized_as part_of_speech = "adv."
+_has definition = "Soon."
+
+>> "OPTED:Yarely:0" defined_in OPTED:Y
+represents word = "Yarely"
+categorized_as part_of_speech = "adv."
+_has definition = "In a yare manner."
+
+>> "OPTED:Yark:0" defined_in OPTED:Y
+represents word = "Yark"
+categorized_as part_of_speech = "v. t. & i."
+_has definition = "To yerk."
+
+>> "OPTED:Yarke:0" defined_in OPTED:Y
+represents word = "Yarke"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Saki."
+
+>> "OPTED:Yarn:0" defined_in OPTED:Y
+represents word = "Yarn"
+categorized_as part_of_speech = "n."
+_has definition = "Spun wool; woolen thread; also, thread of other material, as of cotton, flax, hemp, or silk; material spun and prepared for use in weaving, knitting, manufacturing sewing thread, or the like."
+
+>> "OPTED:Yarn:1" defined_in OPTED:Y
+represents word = "Yarn"
+categorized_as part_of_speech = "n."
+_has definition = "One of the threads of which the strands of a rope are composed."
+
+>> "OPTED:Yarn:2" defined_in OPTED:Y
+represents word = "Yarn"
+categorized_as part_of_speech = "n."
+_has definition = "A story told by a sailor for the amusement of his companions; a story or tale; as, to spin a yarn."
+
+>> "OPTED:Yarnen:0" defined_in OPTED:Y
+represents word = "Yarnen"
+categorized_as part_of_speech = "a."
+_has definition = "Made of yarn; consisting of yarn."
+
+>> "OPTED:Yarnut:0" defined_in OPTED:Y
+represents word = "Yarnut"
+categorized_as part_of_speech = "n."
+_has definition = "See Yernut."
+
+>> "OPTED:Yarr:0" defined_in OPTED:Y
+represents word = "Yarr"
+categorized_as part_of_speech = "v. i."
+_has definition = "To growl or snarl as a dog."
+
+>> "OPTED:Yarrish:0" defined_in OPTED:Y
+represents word = "Yarrish"
+categorized_as part_of_speech = "a."
+_has definition = "Having a rough, dry taste."
+
+>> "OPTED:Yarrow:0" defined_in OPTED:Y
+represents word = "Yarrow"
+categorized_as part_of_speech = "n."
+_has definition = "An American and European composite plant (Achillea Millefolium) with very finely dissected leaves and small white corymbed flowers. It has a strong, and somewhat aromatic, odor and taste, and is sometimes used in making beer, or is dried for smoking. Called also milfoil, and nosebleed."
+
+>> "OPTED:Yarwhip:0" defined_in OPTED:Y
+represents word = "Yarwhip"
+categorized_as part_of_speech = "n."
+_has definition = "The European bar-tailed godwit;"
+_has example = "called also yardkeep, and yarwhelp.  See Godwit"
+
+>> "OPTED:Yataghan:0" defined_in OPTED:Y
+represents word = "Yataghan"
+categorized_as part_of_speech = "n."
+_has definition = "A long knife, or short saber, common among Mohammedan nations, usually having a double curve, sometimes nearly straight."
+
+>> "OPTED:Yate:0" defined_in OPTED:Y
+represents word = "Yate"
+categorized_as part_of_speech = "n."
+_has definition = "A gate.  See 1st Gate."
+
+>> "OPTED:Yaud:0" defined_in OPTED:Y
+represents word = "Yaud"
+categorized_as part_of_speech = "n."
+_has definition = "See Yawd."
+
+>> "OPTED:Yaul:0" defined_in OPTED:Y
+represents word = "Yaul"
+categorized_as part_of_speech = "n."
+_has definition = "See Yawl."
+
+>> "OPTED:Yaulp:0" defined_in OPTED:Y
+represents word = "Yaulp"
+categorized_as part_of_speech = "v. i."
+_has definition = "To yaup."
+
+>> "OPTED:Yaup:0" defined_in OPTED:Y
+represents word = "Yaup"
+categorized_as part_of_speech = "v. i."
+_has definition = "To cry out like a child; to yelp."
+
+>> "OPTED:Yaup:1" defined_in OPTED:Y
+represents word = "Yaup"
+categorized_as part_of_speech = "n."
+_has definition = "A cry of distress, rage, or the like, as the cry of a sickly bird, or of a child in pain."
+
+>> "OPTED:Yaup:2" defined_in OPTED:Y
+represents word = "Yaup"
+categorized_as part_of_speech = "n."
+_has definition = "The blue titmouse."
+
+>> "OPTED:Yauper:0" defined_in OPTED:Y
+represents word = "Yauper"
+categorized_as part_of_speech = "n."
+_has definition = "One who, or that which, yaups."
+
+>> "OPTED:Yaupon:0" defined_in OPTED:Y
+represents word = "Yaupon"
+categorized_as part_of_speech = "n."
+_has definition = "A shrub (Ilex Cassine) of the Holly family, native from Virginia to Florida. The smooth elliptical leaves are used as a substitute for tea, and were formerly used in preparing the black drink of the Indians of North Carolina. Called also South-Sea tea."
+
+>> "OPTED:Yawed:0" defined_in OPTED:Y
+represents word = "Yawed"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yaw"
+
+>> "OPTED:Yawing:0" defined_in OPTED:Y
+represents word = "Yawing"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yaw"
+
+>> "OPTED:Yaw:0" defined_in OPTED:Y
+represents word = "Yaw"
+categorized_as part_of_speech = "v. i."
+_has definition = "To rise in blisters, breaking in white froth, as cane juice in the clarifiers in sugar works."
+
+>> "OPTED:Yaw:1" defined_in OPTED:Y
+represents word = "Yaw"
+categorized_as part_of_speech = "v. i. & t."
+_has definition = "To steer wild, or out of the line of her course; to deviate from her course, as when struck by a heavy sea;"
+_has example = "said of a ship"
+
+>> "OPTED:Yaw:2" defined_in OPTED:Y
+represents word = "Yaw"
+categorized_as part_of_speech = "n."
+_has definition = "A movement of a vessel by which she temporarily alters her course; a deviation from a straight course in steering."
+
+>> "OPTED:Yawd:0" defined_in OPTED:Y
+represents word = "Yawd"
+categorized_as part_of_speech = "n."
+_has definition = "A jade; an old horse or mare."
+
+>> "OPTED:Yawl:0" defined_in OPTED:Y
+represents word = "Yawl"
+categorized_as part_of_speech = "n."
+_has definition = "A small ship's boat, usually rowed by four or six oars."
+
+>> "OPTED:Yawl:1" defined_in OPTED:Y
+represents word = "Yawl"
+categorized_as part_of_speech = "v. i."
+_has definition = "To cry out like a dog or cat; to howl; to yell."
+
+>> "OPTED:Yawl-rigged:0" defined_in OPTED:Y
+represents word = "Yawl-rigged"
+categorized_as part_of_speech = "a."
+_has definition = "Having two masts with fore-and-aft sails, but differing from a schooner in that the after mast is very small, and stepped as far aft as possible.  See Illustration in Appendix."
+
+>> "OPTED:Yawned:0" defined_in OPTED:Y
+represents word = "Yawned"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yawn"
+
+>> "OPTED:Yawning:0" defined_in OPTED:Y
+represents word = "Yawning"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yawn"
+
+>> "OPTED:Yawn:0" defined_in OPTED:Y
+represents word = "Yawn"
+categorized_as part_of_speech = "v. i."
+_has definition = "To open the mouth involuntarily through drowsiness, dullness, or fatigue; to gape; to oscitate."
+
+>> "OPTED:Yawn:1" defined_in OPTED:Y
+represents word = "Yawn"
+categorized_as part_of_speech = "v. i."
+_has definition = "To open wide; to gape, as if to allow the entrance or exit of anything."
+
+>> "OPTED:Yawn:2" defined_in OPTED:Y
+represents word = "Yawn"
+categorized_as part_of_speech = "v. i."
+_has definition = "To open the mouth, or to gape, through surprise or bewilderment."
+
+>> "OPTED:Yawn:3" defined_in OPTED:Y
+represents word = "Yawn"
+categorized_as part_of_speech = "v. i."
+_has definition = "To be eager; to desire to swallow anything; to express desire by yawning; as, to yawn for fat livings."
+
+>> "OPTED:Yawn:4" defined_in OPTED:Y
+represents word = "Yawn"
+categorized_as part_of_speech = "n."
+_has definition = "An involuntary act, excited by drowsiness, etc., consisting of a deep and long inspiration following several successive attempts at inspiration, the mouth, fauces, etc., being wide open."
+
+>> "OPTED:Yawn:5" defined_in OPTED:Y
+represents word = "Yawn"
+categorized_as part_of_speech = "n."
+_has definition = "The act of opening wide, or of gaping."
+
+>> "OPTED:Yawn:6" defined_in OPTED:Y
+represents word = "Yawn"
+categorized_as part_of_speech = "n."
+_has definition = "A chasm, mouth, or passageway."
+
+>> "OPTED:Yawningly:0" defined_in OPTED:Y
+represents word = "Yawningly"
+categorized_as part_of_speech = "adv."
+_has definition = "In a yawning manner."
+
+>> "OPTED:Yawp:0" defined_in OPTED:Y
+represents word = "Yawp"
+categorized_as part_of_speech = "v. & n."
+_has definition = "See Yaup."
+
+>> "OPTED:Yaws:0" defined_in OPTED:Y
+represents word = "Yaws"
+categorized_as part_of_speech = "n."
+_has definition = "A disease, occurring in the Antilles and in Africa, characterized by yellowish or reddish tumors, of a contagious character, which, in shape and appearance, often resemble currants, strawberries, or raspberries. There are several varieties of this disease, variously known as framboesia, pian, verrugas, and crab-yaws."
+
+>> "OPTED:Yaw-weed:0" defined_in OPTED:Y
+represents word = "Yaw-weed"
+categorized_as part_of_speech = "n."
+_has definition = "A low, shrubby, rubiaceous plant (Morinda Royoc) growing along the seacoast of the West Indies. It has small, white, odorous flowers."
+
+>> "OPTED:Ybe:0" defined_in OPTED:Y
+represents word = "Ybe"
+categorized_as part_of_speech = "p. p."
+_has definition = "Been."
+
+>> "OPTED:Ycleped:0" defined_in OPTED:Y
+represents word = "Ycleped"
+categorized_as part_of_speech = "p. p."
+_has definition = "Called; named;"
+_has example = "obsolete, except in archaic or humorous writings"
+
+>> "OPTED:Ydo:0" defined_in OPTED:Y
+represents word = "Ydo"
+categorized_as part_of_speech = "p. p."
+_has definition = "Done."
+
+>> "OPTED:Ydrad:0" defined_in OPTED:Y
+represents word = "Ydrad"
+categorized_as part_of_speech = "p. p."
+_has definition = "Dreaded."
+
+>> "OPTED:Ye:0" defined_in OPTED:Y
+represents word = "Ye"
+_has definition = "Alt. of Ye"
+
+>> "OPTED:Ye:1" defined_in OPTED:Y
+represents word = "Ye"
+_has definition = "an old method of printing the article the (AS.  /e), the \"y\" being used in place of the Anglo-Saxon thorn (/). It is sometimes incorrectly pronounced ye.  See The, and Thorn, n., 4."
+
+>> "OPTED:Yen:0" defined_in OPTED:Y
+represents word = "Yen"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Ye"
+
+>> "OPTED:Ye:2" defined_in OPTED:Y
+represents word = "Ye"
+categorized_as part_of_speech = "n."
+_has definition = "An eye."
+
+>> "OPTED:Ye:3" defined_in OPTED:Y
+represents word = "Ye"
+categorized_as part_of_speech = "pron."
+_has definition = "The plural of the pronoun of the second person in the nominative case."
+
+>> "OPTED:Ye:4" defined_in OPTED:Y
+represents word = "Ye"
+categorized_as part_of_speech = "adv."
+_has definition = "Yea; yes."
+
+>> "OPTED:Yea:0" defined_in OPTED:Y
+represents word = "Yea"
+categorized_as part_of_speech = "adv."
+_has definition = "Yes; ay; a word expressing assent, or an affirmative, or an affirmative answer to a question, now superseded by yes.  See Yes."
+
+>> "OPTED:Yea:1" defined_in OPTED:Y
+represents word = "Yea"
+categorized_as part_of_speech = "adv."
+_has definition = "More than this; not only so, but;"
+_has example = "used to mark the addition of a more specific or more emphatic clause.  Cf. Nay, adv., 2"
+
+>> "OPTED:Yea:2" defined_in OPTED:Y
+represents word = "Yea"
+categorized_as part_of_speech = "n."
+_has definition = "An affirmative vote; one who votes in the affirmative; as, a vote by yeas and nays."
+
+>> "OPTED:Yead:0" defined_in OPTED:Y
+represents word = "Yead"
+categorized_as part_of_speech = "v. i."
+_has definition = "Properly, a variant of the defective imperfect yode, but sometimes mistaken for a present.  See the Note under Yede."
+
+>> "OPTED:Yeaned:0" defined_in OPTED:Y
+represents word = "Yeaned"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yean"
+
+>> "OPTED:Yeaning:0" defined_in OPTED:Y
+represents word = "Yeaning"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yean"
+
+>> "OPTED:Yean:0" defined_in OPTED:Y
+represents word = "Yean"
+categorized_as part_of_speech = "v. t. & i."
+_has definition = "To bring forth young, as a goat or a sheep; to ean."
+
+>> "OPTED:Yeanling:0" defined_in OPTED:Y
+represents word = "Yeanling"
+categorized_as part_of_speech = "n."
+_has definition = "A lamb or a kid; an eanling."
+
+>> "OPTED:Year:0" defined_in OPTED:Y
+represents word = "Year"
+categorized_as part_of_speech = "n."
+_has definition = "The time of the apparent revolution of the sun trough the ecliptic; the period occupied by the earth in making its revolution around the sun, called the astronomical year; also, a period more or less nearly agreeing with this, adopted by various nations as a measure of time, and called the civil year; as, the common lunar year of 354 days, still in use among the Mohammedans; the year of 360 days, etc. In common usage, the year consists of 365 days, and every fourth year (called bissextile, or leap year) of 366 days, a day being added to February on that year, on account of the excess above 365 days (see Bissextile)."
+
+>> "OPTED:Year:1" defined_in OPTED:Y
+represents word = "Year"
+categorized_as part_of_speech = "n."
+_has definition = "The time in which any planet completes a revolution about the sun; as, the year of Jupiter or of Saturn."
+
+>> "OPTED:Year:2" defined_in OPTED:Y
+represents word = "Year"
+categorized_as part_of_speech = "n."
+_has definition = "Age, or old age; as, a man in years."
+
+>> "OPTED:Yeara:0" defined_in OPTED:Y
+represents word = "Yeara"
+categorized_as part_of_speech = "n."
+_has definition = "The California poison oak (Rhus diversiloba).  See under Poison, a."
+
+>> "OPTED:Yearbook:0" defined_in OPTED:Y
+represents word = "Yearbook"
+categorized_as part_of_speech = "n."
+_has definition = "A book published yearly; any annual report or summary of the statistics or facts of a year, designed to be used as a reference book; as, the Congregational Yearbook."
+
+>> "OPTED:Yearbook:1" defined_in OPTED:Y
+represents word = "Yearbook"
+categorized_as part_of_speech = "n."
+_has definition = "A book containing annual reports of cases adjudged in the courts of England."
+
+>> "OPTED:Yeared:0" defined_in OPTED:Y
+represents word = "Yeared"
+categorized_as part_of_speech = "a."
+_has definition = "Containing years; having existed or continued many years; aged."
+
+>> "OPTED:Yearling:0" defined_in OPTED:Y
+represents word = "Yearling"
+categorized_as part_of_speech = "n."
+_has definition = "An animal one year old, or in the second year of its age;"
+_has example = "applied chiefly to cattle, sheep, and horses"
+
+>> "OPTED:Yearling:1" defined_in OPTED:Y
+represents word = "Yearling"
+categorized_as part_of_speech = "a."
+_has definition = "Being a year old."
+
+>> "OPTED:Yearly:0" defined_in OPTED:Y
+represents word = "Yearly"
+categorized_as part_of_speech = "a."
+_has definition = "Happening, accruing, or coming every year; annual; as, a yearly income; a yearly feast."
+
+>> "OPTED:Yearly:1" defined_in OPTED:Y
+represents word = "Yearly"
+categorized_as part_of_speech = "a."
+_has definition = "Lasting a year; as, a yearly plant."
+
+>> "OPTED:Yearly:2" defined_in OPTED:Y
+represents word = "Yearly"
+categorized_as part_of_speech = "a."
+_has definition = "Accomplished in a year; as, the yearly circuit, or revolution, of the earth."
+
+>> "OPTED:Yearly:3" defined_in OPTED:Y
+represents word = "Yearly"
+categorized_as part_of_speech = "adv."
+_has definition = "Annually; once a year to year; as, blessings yearly bestowed."
+
+>> "OPTED:Yearned:0" defined_in OPTED:Y
+represents word = "Yearned"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yearn"
+
+>> "OPTED:Yearning:0" defined_in OPTED:Y
+represents word = "Yearning"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yearn"
+
+>> "OPTED:Yearn:0" defined_in OPTED:Y
+represents word = "Yearn"
+categorized_as part_of_speech = "v. t."
+_has definition = "To pain; to grieve; to vex."
+
+>> "OPTED:Yearn:1" defined_in OPTED:Y
+represents word = "Yearn"
+categorized_as part_of_speech = "v. i."
+_has definition = "To be pained or distressed; to grieve; to mourn."
+
+>> "OPTED:Yearn:2" defined_in OPTED:Y
+represents word = "Yearn"
+categorized_as part_of_speech = "v. i. & t."
+_has definition = "To curdle, as milk."
+
+>> "OPTED:Yearn:3" defined_in OPTED:Y
+represents word = "Yearn"
+categorized_as part_of_speech = "v. i."
+_has definition = "To be filled with longing desire; to be harassed or rendered uneasy with longing, or feeling the want of a thing; to strain with emotions of affection or tenderness; to long; to be eager."
+
+>> "OPTED:Yearnful:0" defined_in OPTED:Y
+represents word = "Yearnful"
+categorized_as part_of_speech = "a."
+_has definition = "Desirous."
+
+>> "OPTED:Yearningly:0" defined_in OPTED:Y
+represents word = "Yearningly"
+categorized_as part_of_speech = "adv."
+_has definition = "With yearning."
+
+>> "OPTED:Yearnings:0" defined_in OPTED:Y
+represents word = "Yearnings"
+categorized_as part_of_speech = "n. pl."
+_has definition = "The maws, or stomachs, of young calves, used as a rennet for curdling milk."
+
+>> "OPTED:Yearth:0" defined_in OPTED:Y
+represents word = "Yearth"
+categorized_as part_of_speech = "n."
+_has definition = "The earth."
+
+>> "OPTED:Yeast:0" defined_in OPTED:Y
+represents word = "Yeast"
+categorized_as part_of_speech = "n."
+_has definition = "The foam, or troth (top yeast), or the sediment (bottom yeast), of beer or other in fermentation, which contains the yeast plant or its spores, and under certain conditions produces fermentation in saccharine or farinaceous substances; a preparation used for raising dough for bread or cakes, and making it light and puffy; barm; ferment."
+
+>> "OPTED:Yeast:1" defined_in OPTED:Y
+represents word = "Yeast"
+categorized_as part_of_speech = "n."
+_has definition = "Spume, or foam, of water."
+
+>> "OPTED:Yeast:2" defined_in OPTED:Y
+represents word = "Yeast"
+categorized_as part_of_speech = "n."
+_has definition = "A form of fungus which grows as indvidual rounded cells, rather than in a mycelium, and reproduces by budding; esp. members of the orders Endomycetales and Moniliales.  Some fungi may grow both as a yeast or as a mycelium, depending on the conditions of growth."
+
+>> "OPTED:Yeast-bitten:0" defined_in OPTED:Y
+represents word = "Yeast-bitten"
+categorized_as part_of_speech = "a."
+_has definition = "A term used of beer when the froth of the yeast has reentered the body of the beer."
+
+>> "OPTED:Yeastiness:0" defined_in OPTED:Y
+represents word = "Yeastiness"
+categorized_as part_of_speech = "n."
+_has definition = "The quality or state of being yeasty, or frothy."
+
+>> "OPTED:Yeasty:0" defined_in OPTED:Y
+represents word = "Yeasty"
+categorized_as part_of_speech = "a."
+_has definition = "Frothy; foamy; spumy, like yeast."
+
+>> "OPTED:Yedding:0" defined_in OPTED:Y
+represents word = "Yedding"
+categorized_as part_of_speech = "n."
+_has definition = "The song of a minstrel; hence, any song."
+
+>> "OPTED:Yede:0" defined_in OPTED:Y
+represents word = "Yede"
+categorized_as part_of_speech = "imp."
+_has definition = "Went.  See Yode."
+
+>> "OPTED:Yeel:0" defined_in OPTED:Y
+represents word = "Yeel"
+categorized_as part_of_speech = "n."
+_has definition = "An eel."
+
+>> "OPTED:Yeldhall:0" defined_in OPTED:Y
+represents word = "Yeldhall"
+categorized_as part_of_speech = "n."
+_has definition = "Guildhall."
+
+>> "OPTED:Yeldrin:0" defined_in OPTED:Y
+represents word = "Yeldrin"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Yeldrine"
+
+>> "OPTED:Yeldrine:0" defined_in OPTED:Y
+represents word = "Yeldrine"
+categorized_as part_of_speech = "n."
+_has definition = "The yellow-hammer;"
+_has example = "called also yeldrock, and yoldrin"
+
+>> "OPTED:Yelk:0" defined_in OPTED:Y
+represents word = "Yelk"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Yolk."
+
+>> "OPTED:Yelled:0" defined_in OPTED:Y
+represents word = "Yelled"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yell"
+
+>> "OPTED:Yelling:0" defined_in OPTED:Y
+represents word = "Yelling"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yell"
+
+>> "OPTED:Yell:0" defined_in OPTED:Y
+represents word = "Yell"
+categorized_as part_of_speech = "v. i."
+_has definition = "To cry out, or shriek, with a hideous noise; to cry or scream as with agony or horror."
+
+>> "OPTED:Yell:1" defined_in OPTED:Y
+represents word = "Yell"
+categorized_as part_of_speech = "v. t."
+_has definition = "To utter or declare with a yell; to proclaim in a loud tone."
+
+>> "OPTED:Yell:2" defined_in OPTED:Y
+represents word = "Yell"
+categorized_as part_of_speech = "n."
+_has definition = "A sharp, loud, hideous outcry."
+
+>> "OPTED:Yellow:0" defined_in OPTED:Y
+represents word = "Yellow"
+categorized_as part_of_speech = "superl."
+_has definition = "Being of a bright saffronlike color; of the color of gold or brass; having the hue of that part of the rainbow, or of the solar spectrum, which is between the orange and the green."
+
+>> "OPTED:Yellow:1" defined_in OPTED:Y
+represents word = "Yellow"
+categorized_as part_of_speech = "n."
+_has definition = "A bright golden color, reflecting more light than any other except white; the color of that part of the spectrum which is between the orange and green."
+
+>> "OPTED:Yellow:2" defined_in OPTED:Y
+represents word = "Yellow"
+categorized_as part_of_speech = "n."
+_has definition = "A yellow pigment."
+
+>> "OPTED:Yellowed:0" defined_in OPTED:Y
+represents word = "Yellowed"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yellow"
+
+>> "OPTED:Yellowing:0" defined_in OPTED:Y
+represents word = "Yellowing"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yellow"
+
+>> "OPTED:Yellow:3" defined_in OPTED:Y
+represents word = "Yellow"
+categorized_as part_of_speech = "v. t."
+_has definition = "To make yellow; to cause to have a yellow tinge or color; to dye yellow."
+
+>> "OPTED:Yellow:4" defined_in OPTED:Y
+represents word = "Yellow"
+categorized_as part_of_speech = "v. i."
+_has definition = "To become yellow or yellower."
+
+>> "OPTED:Yellowammer:0" defined_in OPTED:Y
+represents word = "Yellowammer"
+categorized_as part_of_speech = "n."
+_has definition = "See Yellow-hammer."
+
+>> "OPTED:Yellowbill:0" defined_in OPTED:Y
+represents word = "Yellowbill"
+categorized_as part_of_speech = "n."
+_has definition = "The American scoter."
+
+>> "OPTED:Yellowbird:0" defined_in OPTED:Y
+represents word = "Yellowbird"
+categorized_as part_of_speech = "n."
+_has definition = "The American goldfinch, or thistle bird.  See Goldfinch."
+
+>> "OPTED:Yellowbird:1" defined_in OPTED:Y
+represents word = "Yellowbird"
+categorized_as part_of_speech = "n."
+_has definition = "The common yellow warbler;"
+_has example = "called also summer yellowbird.  See Illust. of Yellow warbler, under Yellow, a"
+
+>> "OPTED:Yellow-covered:0" defined_in OPTED:Y
+represents word = "Yellow-covered"
+categorized_as part_of_speech = "a."
+_has definition = "Covered or bound in yellow paper."
+
+>> "OPTED:Yellow-eyed:0" defined_in OPTED:Y
+represents word = "Yellow-eyed"
+categorized_as part_of_speech = "a."
+_has definition = "Having yellow eyes."
+
+>> "OPTED:Yellowfin:0" defined_in OPTED:Y
+represents word = "Yellowfin"
+categorized_as part_of_speech = "n."
+_has definition = "A large squeteague."
+
+>> "OPTED:Yellowfish:0" defined_in OPTED:Y
+represents word = "Yellowfish"
+categorized_as part_of_speech = "n."
+_has definition = "A rock trout (Pleurogrammus monopterygius) found on the coast of Alaska;"
+_has example = "called also striped fish, and Atka mackerel"
+
+>> "OPTED:Yellow-golds:0" defined_in OPTED:Y
+represents word = "Yellow-golds"
+categorized_as part_of_speech = "n."
+_has definition = "A certain plant, probably the yellow oxeye."
+
+>> "OPTED:Yellowhammer:0" defined_in OPTED:Y
+represents word = "Yellowhammer"
+categorized_as part_of_speech = "n."
+_has definition = "A common European finch (Emberiza citrinella). The color of the male is bright yellow on the breast, neck, and sides of the head, with the back yellow and brown, and the top of the head and the tail quills blackish. Called also yellow bunting, scribbling lark, and writing lark."
+
+>> "OPTED:Yellowhammer:1" defined_in OPTED:Y
+represents word = "Yellowhammer"
+categorized_as part_of_speech = "n."
+_has definition = "The flicker."
+
+>> "OPTED:Yellowing:1" defined_in OPTED:Y
+represents word = "Yellowing"
+categorized_as part_of_speech = "n."
+_has definition = "The act or process of making yellow."
+
+>> "OPTED:Yellowish:0" defined_in OPTED:Y
+represents word = "Yellowish"
+categorized_as part_of_speech = "a."
+_has definition = "Somewhat yellow; as, amber is of a yellowish color."
+
+>> "OPTED:Yellowlegs:0" defined_in OPTED:Y
+represents word = "Yellowlegs"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of several species of long-legged sandpipers of the genus Totanus, in which the legs are bright yellow;"
+_has example = "called also stone snipe, tattler, telltale, yellowshanks; and yellowshins.  See Tattler, 2"
+
+>> "OPTED:Yellowness:0" defined_in OPTED:Y
+represents word = "Yellowness"
+categorized_as part_of_speech = "n."
+_has definition = "The quality or state of being yellow; as, the yellowness of an orange."
+
+>> "OPTED:Yellowness:1" defined_in OPTED:Y
+represents word = "Yellowness"
+categorized_as part_of_speech = "n."
+_has definition = "Jealousy."
+
+>> "OPTED:Yellowroot:0" defined_in OPTED:Y
+represents word = "Yellowroot"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of several plants with yellow roots."
+
+>> "OPTED:Yellowroot:1" defined_in OPTED:Y
+represents word = "Yellowroot"
+categorized_as part_of_speech = "n."
+_has definition = "See Xanthorhiza."
+
+>> "OPTED:Yellowroot:2" defined_in OPTED:Y
+represents word = "Yellowroot"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Orangeroot."
+
+>> "OPTED:Yellows:0" defined_in OPTED:Y
+represents word = "Yellows"
+categorized_as part_of_speech = "n."
+_has definition = "A disease of the bile in horses, cattle, and sheep, causing yellowness of the eyes; jaundice."
+
+>> "OPTED:Yellows:1" defined_in OPTED:Y
+represents word = "Yellows"
+categorized_as part_of_speech = "n."
+_has definition = "A disease of plants, esp. of peach trees, in which the leaves turn to a yellowish color; jeterus."
+
+>> "OPTED:Yellows:2" defined_in OPTED:Y
+represents word = "Yellows"
+categorized_as part_of_speech = "n."
+_has definition = "A group of butterflies in which the predominating color is yellow. It includes the common small yellow butterflies.  Called also redhorns, and sulphurs.  See Sulphur."
+
+>> "OPTED:Yellowseed:0" defined_in OPTED:Y
+represents word = "Yellowseed"
+categorized_as part_of_speech = "n."
+_has definition = "A kind of pepper grass (Lepidium campestre)."
+
+>> "OPTED:Yellowshanks:0" defined_in OPTED:Y
+represents word = "Yellowshanks"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Yellowshins"
+
+>> "OPTED:Yellowshins:0" defined_in OPTED:Y
+represents word = "Yellowshins"
+categorized_as part_of_speech = "n."
+_has definition = "See Yellolegs."
+
+>> "OPTED:Yellowtail:0" defined_in OPTED:Y
+represents word = "Yellowtail"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of several species of marine carangoid fishes of the genus Seriola; especially, the large California species (S. dorsalis) which sometimes weighs thirty or forty pounds, and is highly esteemed as a food fish;"
+_has example = "called also cavasina, and white salmon"
+
+>> "OPTED:Yellowtail:1" defined_in OPTED:Y
+represents word = "Yellowtail"
+categorized_as part_of_speech = "n."
+_has definition = "The mademoiselle, or silver perch."
+
+>> "OPTED:Yellowtail:2" defined_in OPTED:Y
+represents word = "Yellowtail"
+categorized_as part_of_speech = "n."
+_has definition = "The menhaden."
+
+>> "OPTED:Yellowtail:3" defined_in OPTED:Y
+represents word = "Yellowtail"
+categorized_as part_of_speech = "n."
+_has definition = "The runner, 12."
+
+>> "OPTED:Yellowtail:4" defined_in OPTED:Y
+represents word = "Yellowtail"
+categorized_as part_of_speech = "n."
+_has definition = "A California rockfish (Sebastodes flavidus)."
+
+>> "OPTED:Yellowtail:5" defined_in OPTED:Y
+represents word = "Yellowtail"
+categorized_as part_of_speech = "n."
+_has definition = "The sailor's choice (Diplodus rhomboides)."
+
+>> "OPTED:Yellowthroat:0" defined_in OPTED:Y
+represents word = "Yellowthroat"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of several species of American ground warblers of the genus Geothlypis, esp. the Maryland yellowthroat (G. trichas), which is a very common species."
+
+>> "OPTED:Yellowtop:0" defined_in OPTED:Y
+represents word = "Yellowtop"
+categorized_as part_of_speech = "n."
+_has definition = "A kind of grass, perhaps a species of Agrostis."
+
+>> "OPTED:Yellowwood:0" defined_in OPTED:Y
+represents word = "Yellowwood"
+categorized_as part_of_speech = "n."
+_has definition = "The wood of any one of several different kinds of trees; also, any one of the trees themselves. Among the trees so called are the Cladrastis tinctoria, an American leguminous tree; the several species of prickly ash (Xanthoxylum); the Australian Flindersia Oxleyana, a tree related to the mahogany; certain South African species of Podocarpus, trees related to the yew; the East Indian Podocarpus latifolia; and the true satinwood (Chloroxylon Swietenia). All these Old World trees furnish valuable timber."
+
+>> "OPTED:Yellowwort:0" defined_in OPTED:Y
+represents word = "Yellowwort"
+categorized_as part_of_speech = "n."
+_has definition = "A European yellow-flowered, gentianaceous (Chlora perfoliata). The whole plant is intensely bitter, and is sometimes used as a tonic, and also in dyeing yellow."
+
+>> "OPTED:Yelped:0" defined_in OPTED:Y
+represents word = "Yelped"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yelp"
+
+>> "OPTED:Yelping:0" defined_in OPTED:Y
+represents word = "Yelping"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yelp"
+
+>> "OPTED:Yelp:0" defined_in OPTED:Y
+represents word = "Yelp"
+categorized_as part_of_speech = "v. i."
+_has definition = "To boast."
+
+>> "OPTED:Yelp:1" defined_in OPTED:Y
+represents word = "Yelp"
+categorized_as part_of_speech = "v. i."
+_has definition = "To utter a sharp, quick cry, as a hound; to bark shrilly with eagerness, pain, or fear; to yaup."
+
+>> "OPTED:Yelp:2" defined_in OPTED:Y
+represents word = "Yelp"
+categorized_as part_of_speech = "n."
+_has definition = "A sharp, quick cry; a bark."
+
+>> "OPTED:Yelper:0" defined_in OPTED:Y
+represents word = "Yelper"
+categorized_as part_of_speech = "n."
+_has definition = "An animal that yelps, or makes a yelping noise."
+
+>> "OPTED:Yelper:1" defined_in OPTED:Y
+represents word = "Yelper"
+categorized_as part_of_speech = "n."
+_has definition = "The avocet;"
+_has example = "so called from its sharp, shrill cry"
+
+>> "OPTED:Yelper:2" defined_in OPTED:Y
+represents word = "Yelper"
+categorized_as part_of_speech = "n."
+_has definition = "The tattler."
+
+>> "OPTED:Yeman:0" defined_in OPTED:Y
+represents word = "Yeman"
+categorized_as part_of_speech = "n."
+_has definition = "A yeoman."
+
+>> "OPTED:Yen:1" defined_in OPTED:Y
+represents word = "Yen"
+categorized_as part_of_speech = "n."
+_has definition = "The unit of value and account in Japan. Since Japan's adoption of the gold standard, in 1897, the value of the yen has been about 50 cents. The yen is equal to 100 sen."
+
+>> "OPTED:Yend:0" defined_in OPTED:Y
+represents word = "Yend"
+categorized_as part_of_speech = "v. t."
+_has definition = "To throw; to cast."
+
+>> "OPTED:Yenite:0" defined_in OPTED:Y
+represents word = "Yenite"
+categorized_as part_of_speech = "n."
+_has definition = "A silicate of iron and lime occurring in black prismatic crystals;"
+_has example = "also called ilvaite"
+
+>> "OPTED:Yeomen:0" defined_in OPTED:Y
+represents word = "Yeomen"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Yeoman"
+
+>> "OPTED:Yeoman:0" defined_in OPTED:Y
+represents word = "Yeoman"
+categorized_as part_of_speech = "n."
+_has definition = "A common man, or one of the commonly of the first or most respectable class; a freeholder; a man free born."
+
+>> "OPTED:Yeoman:1" defined_in OPTED:Y
+represents word = "Yeoman"
+categorized_as part_of_speech = "n."
+_has definition = "A servant; a retainer."
+
+>> "OPTED:Yeoman:2" defined_in OPTED:Y
+represents word = "Yeoman"
+categorized_as part_of_speech = "n."
+_has definition = "A yeoman of the guard; also, a member of the yeomanry cavalry."
+
+>> "OPTED:Yeoman:3" defined_in OPTED:Y
+represents word = "Yeoman"
+categorized_as part_of_speech = "n."
+_has definition = "An interior officer under the boatswain, gunner, or carpenters, charged with the stowage, account, and distribution of the stores."
+
+>> "OPTED:Yeomanlike:0" defined_in OPTED:Y
+represents word = "Yeomanlike"
+categorized_as part_of_speech = "a."
+_has definition = "Resembling, or suitable to, a yeoman; yeomanly."
+
+>> "OPTED:Yeomanly:0" defined_in OPTED:Y
+represents word = "Yeomanly"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to a yeoman; becoming or suitable to, a yeoman; yeomanlike."
+
+>> "OPTED:Yeomanry:0" defined_in OPTED:Y
+represents word = "Yeomanry"
+categorized_as part_of_speech = "n."
+_has definition = "The position or rank of a yeoman."
+
+>> "OPTED:Yeomanry:1" defined_in OPTED:Y
+represents word = "Yeomanry"
+categorized_as part_of_speech = "n."
+_has definition = "The collective body of yeomen, or freeholders."
+
+>> "OPTED:Yeomanry:2" defined_in OPTED:Y
+represents word = "Yeomanry"
+categorized_as part_of_speech = "n."
+_has definition = "The yeomanry cavalry."
+
+>> "OPTED:Yeorling:0" defined_in OPTED:Y
+represents word = "Yeorling"
+categorized_as part_of_speech = "n."
+_has definition = "The European yellow-hammer."
+
+>> "OPTED:Yer:0" defined_in OPTED:Y
+represents word = "Yer"
+categorized_as part_of_speech = "prep."
+_has definition = "Ere; before."
+
+>> "OPTED:Yerba:0" defined_in OPTED:Y
+represents word = "Yerba"
+categorized_as part_of_speech = "n."
+_has definition = "An herb; a plant."
+
+>> "OPTED:Yerd:0" defined_in OPTED:Y
+represents word = "Yerd"
+categorized_as part_of_speech = "n."
+_has definition = "See 1st & 2d Yard."
+
+>> "OPTED:Yerked:0" defined_in OPTED:Y
+represents word = "Yerked"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yerk"
+
+>> "OPTED:Yerking:0" defined_in OPTED:Y
+represents word = "Yerking"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yerk"
+
+>> "OPTED:Yerk:0" defined_in OPTED:Y
+represents word = "Yerk"
+categorized_as part_of_speech = "v. t."
+_has definition = "To throw or thrust with a sudden, smart movement; to kick or strike suddenly; to jerk."
+
+>> "OPTED:Yerk:1" defined_in OPTED:Y
+represents word = "Yerk"
+categorized_as part_of_speech = "v. t."
+_has definition = "To strike or lash with a whip."
+
+>> "OPTED:Yerk:2" defined_in OPTED:Y
+represents word = "Yerk"
+categorized_as part_of_speech = "v. i."
+_has definition = "To throw out the heels; to kick; to jerk."
+
+>> "OPTED:Yerk:3" defined_in OPTED:Y
+represents word = "Yerk"
+categorized_as part_of_speech = "v. i."
+_has definition = "To move a quick, jerking motion."
+
+>> "OPTED:Yerk:4" defined_in OPTED:Y
+represents word = "Yerk"
+categorized_as part_of_speech = "n."
+_has definition = "A sudden or quick thrust or motion; a jerk."
+
+>> "OPTED:Yern:0" defined_in OPTED:Y
+represents word = "Yern"
+categorized_as part_of_speech = "v. i."
+_has definition = "See 3d Yearn."
+
+>> "OPTED:Yern:1" defined_in OPTED:Y
+represents word = "Yern"
+categorized_as part_of_speech = "a."
+_has definition = "Eager; brisk; quick; active."
+
+>> "OPTED:Yerne:0" defined_in OPTED:Y
+represents word = "Yerne"
+categorized_as part_of_speech = "a."
+_has definition = "Eagerly; briskly; quickly."
+
+>> "OPTED:Yernut:0" defined_in OPTED:Y
+represents word = "Yernut"
+categorized_as part_of_speech = "n."
+_has definition = "An earthnut, or groundnut.  See Groundnut (d)."
+
+>> "OPTED:Yerst:0" defined_in OPTED:Y
+represents word = "Yerst"
+categorized_as part_of_speech = "adv."
+_has definition = "See Erst."
+
+>> "OPTED:Yes:0" defined_in OPTED:Y
+represents word = "Yes"
+categorized_as part_of_speech = "adv."
+_has definition = "Ay; yea; -- a word which expresses affirmation or consent;"
+_has example = "opposed to no"
+
+>> "OPTED:Yest:0" defined_in OPTED:Y
+represents word = "Yest"
+categorized_as part_of_speech = "n."
+_has definition = "See Yeast."
+
+>> "OPTED:Yester:0" defined_in OPTED:Y
+represents word = "Yester"
+categorized_as part_of_speech = "a."
+_has definition = "Last; last past; next before; of or pertaining to yesterday."
+
+>> "OPTED:Yesterday:0" defined_in OPTED:Y
+represents word = "Yesterday"
+categorized_as part_of_speech = "n."
+_has definition = "The day last past; the day next before the present."
+
+>> "OPTED:Yesterday:1" defined_in OPTED:Y
+represents word = "Yesterday"
+categorized_as part_of_speech = "n."
+_has definition = "Fig.: A recent time; time not long past."
+
+>> "OPTED:Yesterday:2" defined_in OPTED:Y
+represents word = "Yesterday"
+categorized_as part_of_speech = "adv."
+_has definition = "On the day last past; on the day preceding to-day; as, the affair took place yesterday."
+
+>> "OPTED:Yestereve:0" defined_in OPTED:Y
+represents word = "Yestereve"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Yester-evening"
+
+>> "OPTED:Yester-evening:0" defined_in OPTED:Y
+represents word = "Yester-evening"
+categorized_as part_of_speech = "n."
+_has definition = "The evening of yesterday; the evening last past."
+
+>> "OPTED:Yestermorn:0" defined_in OPTED:Y
+represents word = "Yestermorn"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Yester-morning"
+
+>> "OPTED:Yester-morning:0" defined_in OPTED:Y
+represents word = "Yester-morning"
+categorized_as part_of_speech = "n."
+_has definition = "The morning of yesterday."
+
+>> "OPTED:Yestern:0" defined_in OPTED:Y
+represents word = "Yestern"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to yesterday; relating to the day last past."
+
+>> "OPTED:Yesternight:0" defined_in OPTED:Y
+represents word = "Yesternight"
+categorized_as part_of_speech = "n."
+_has definition = "The last night; the night last past."
+
+>> "OPTED:Yesternight:1" defined_in OPTED:Y
+represents word = "Yesternight"
+categorized_as part_of_speech = "adv."
+_has definition = "On the last night."
+
+>> "OPTED:Yesternoon:0" defined_in OPTED:Y
+represents word = "Yesternoon"
+categorized_as part_of_speech = "n."
+_has definition = "The noon of yesterday; the noon last past."
+
+>> "OPTED:Yesterweek:0" defined_in OPTED:Y
+represents word = "Yesterweek"
+categorized_as part_of_speech = "n."
+_has definition = "The week last past; last week."
+
+>> "OPTED:Yesteryear:0" defined_in OPTED:Y
+represents word = "Yesteryear"
+categorized_as part_of_speech = "n."
+_has definition = "The year last past; last year."
+
+>> "OPTED:Yestreen:0" defined_in OPTED:Y
+represents word = "Yestreen"
+categorized_as part_of_speech = "n."
+_has definition = "Yester-evening; yesternight; last night."
+
+>> "OPTED:Yesty:0" defined_in OPTED:Y
+represents word = "Yesty"
+categorized_as part_of_speech = "a."
+_has definition = "See Yeasty."
+
+>> "OPTED:Yet:0" defined_in OPTED:Y
+represents word = "Yet"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of several species of large marine gastropods belonging to the genus Yetus, or Cymba; a boat shell."
+
+>> "OPTED:Yet:1" defined_in OPTED:Y
+represents word = "Yet"
+categorized_as part_of_speech = "adv."
+_has definition = "In addition; further; besides; over and above; still."
+
+>> "OPTED:Yet:2" defined_in OPTED:Y
+represents word = "Yet"
+categorized_as part_of_speech = "adv."
+_has definition = "At the same time; by continuance from a former state; still."
+
+>> "OPTED:Yet:3" defined_in OPTED:Y
+represents word = "Yet"
+categorized_as part_of_speech = "adv."
+_has definition = "Up to the present time; thus far; hitherto; until now;"
+_has example = "and with the negative, not yet, not up to the present time; not as soon as now; as, Is it time to go? Not yet.  See As yet, under As, conj"
+
+>> "OPTED:Yet:4" defined_in OPTED:Y
+represents word = "Yet"
+categorized_as part_of_speech = "conj."
+_has definition = "Before some future time; before the end; eventually; in time."
+
+>> "OPTED:Yet:5" defined_in OPTED:Y
+represents word = "Yet"
+categorized_as part_of_speech = "conj."
+_has definition = "Even;"
+_has example = "used emphatically"
+
+>> "OPTED:Yet:6" defined_in OPTED:Y
+represents word = "Yet"
+categorized_as part_of_speech = "conj."
+_has definition = "Nevertheless; notwithstanding; however."
+
+>> "OPTED:Yeve:0" defined_in OPTED:Y
+represents word = "Yeve"
+categorized_as part_of_speech = "v. i."
+_has definition = "To give."
+
+>> "OPTED:Yeven:0" defined_in OPTED:Y
+represents word = "Yeven"
+categorized_as part_of_speech = "p. p."
+_has definition = "Given."
+
+>> "OPTED:Yew:0" defined_in OPTED:Y
+represents word = "Yew"
+categorized_as part_of_speech = "v. i."
+_has definition = "See Yaw."
+
+>> "OPTED:Yew:1" defined_in OPTED:Y
+represents word = "Yew"
+categorized_as part_of_speech = "n."
+_has definition = "An evergreen tree (Taxus baccata) of Europe, allied to the pines, but having a peculiar berrylike fruit instead of a cone. It frequently grows in British churchyards."
+
+>> "OPTED:Yew:2" defined_in OPTED:Y
+represents word = "Yew"
+categorized_as part_of_speech = "n."
+_has definition = "The wood of the yew. It is light red in color, compact, fine-grained, and very elastic. It is preferred to all other kinds of wood for bows and whipstocks, the best for these purposes coming from Spain."
+
+>> "OPTED:Yew:3" defined_in OPTED:Y
+represents word = "Yew"
+categorized_as part_of_speech = "n."
+_has definition = "A bow for shooting, made of the yew."
+
+>> "OPTED:Yew:4" defined_in OPTED:Y
+represents word = "Yew"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to yew trees; made of the wood of a yew tree; as, a yew whipstock."
+
+>> "OPTED:Yewen:0" defined_in OPTED:Y
+represents word = "Yewen"
+categorized_as part_of_speech = "a."
+_has definition = "Made of yew; as, yewen bows."
+
+>> "OPTED:Yex:0" defined_in OPTED:Y
+represents word = "Yex"
+categorized_as part_of_speech = "v. i."
+_has definition = "To hiccough."
+
+>> "OPTED:Yex:1" defined_in OPTED:Y
+represents word = "Yex"
+categorized_as part_of_speech = "v. i."
+_has definition = "A hiccough."
+
+>> "OPTED:Yezdegerdian:0" defined_in OPTED:Y
+represents word = "Yezdegerdian"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to Yezdegerd, the last Sassanian monarch of Persia, who was overthrown by the Mohammedans; as, the Yezdegerdian era, which began on the 16th of June, a. d. 632. The era is still used by the Parsees."
+
+>> "OPTED:Yezdi:0" defined_in OPTED:Y
+represents word = "Yezdi"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Izedi."
+
+>> "OPTED:Yezidee:0" defined_in OPTED:Y
+represents word = "Yezidee"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Yezidi"
+
+>> "OPTED:Yezidi:0" defined_in OPTED:Y
+represents word = "Yezidi"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Izedi."
+
+>> "OPTED:Yfere:0" defined_in OPTED:Y
+represents word = "Yfere"
+categorized_as part_of_speech = "adv."
+_has definition = "Together.  See Ifere."
+
+>> "OPTED:Ygdrasyl:0" defined_in OPTED:Y
+represents word = "Ygdrasyl"
+categorized_as part_of_speech = "n."
+_has definition = "See in the Dictionary of Noted Names in Fiction."
+
+>> "OPTED:Yghe:0" defined_in OPTED:Y
+represents word = "Yghe"
+categorized_as part_of_speech = "n."
+_has definition = "Eye."
+
+>> "OPTED:Ygo:0" defined_in OPTED:Y
+represents word = "Ygo"
+categorized_as part_of_speech = "p. p."
+_has definition = "Gone."
+
+>> "OPTED:Yground:0" defined_in OPTED:Y
+represents word = "Yground"
+_has definition = "p. p. of Grind."
+
+>> "OPTED:Yholde:0" defined_in OPTED:Y
+represents word = "Yholde"
+_has definition = "p. p. of Hold."
+
+>> "OPTED:Yielded:0" defined_in OPTED:Y
+represents word = "Yielded"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yield"
+
+>> "OPTED:Yold:0" defined_in OPTED:Y
+represents word = "Yold"
+categorized_as part_of_speech = "obs. p. p."
+_has definition = "of Yield"
+
+>> "OPTED:Yielding:0" defined_in OPTED:Y
+represents word = "Yielding"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yield"
+
+>> "OPTED:Yield:0" defined_in OPTED:Y
+represents word = "Yield"
+categorized_as part_of_speech = "v. t."
+_has definition = "To give in return for labor expended; to produce, as payment or interest on what is expended or invested; to pay; as, money at interest yields six or seven per cent."
+
+>> "OPTED:Yield:1" defined_in OPTED:Y
+represents word = "Yield"
+categorized_as part_of_speech = "v. t."
+_has definition = "To furnish; to afford; to render; to give forth."
+
+>> "OPTED:Yield:2" defined_in OPTED:Y
+represents word = "Yield"
+categorized_as part_of_speech = "v. t."
+_has definition = "To give up, as something that is claimed or demanded; to make over to one who has a claim or right; to resign; to surrender; to relinquish; as a city, an opinion, etc."
+
+>> "OPTED:Yield:3" defined_in OPTED:Y
+represents word = "Yield"
+categorized_as part_of_speech = "v. t."
+_has definition = "To admit to be true; to concede; to allow."
+
+>> "OPTED:Yield:4" defined_in OPTED:Y
+represents word = "Yield"
+categorized_as part_of_speech = "v. t."
+_has definition = "To permit; to grant; as, to yield passage."
+
+>> "OPTED:Yield:5" defined_in OPTED:Y
+represents word = "Yield"
+categorized_as part_of_speech = "v. t."
+_has definition = "To give a reward to; to bless."
+
+>> "OPTED:Yield:6" defined_in OPTED:Y
+represents word = "Yield"
+categorized_as part_of_speech = "v. i."
+_has definition = "To give up the contest; to submit; to surrender; to succumb."
+
+>> "OPTED:Yield:7" defined_in OPTED:Y
+represents word = "Yield"
+categorized_as part_of_speech = "v. i."
+_has definition = "To comply with; to assent; as, I yielded to his request."
+
+>> "OPTED:Yield:8" defined_in OPTED:Y
+represents word = "Yield"
+categorized_as part_of_speech = "v. i."
+_has definition = "To give way; to cease opposition; to be no longer a hindrance or an obstacle; as, men readily yield to the current of opinion, or to customs; the door yielded."
+
+>> "OPTED:Yield:9" defined_in OPTED:Y
+represents word = "Yield"
+categorized_as part_of_speech = "v. i."
+_has definition = "To give place, as inferior in rank or excellence; as, they will yield to us in nothing."
+
+>> "OPTED:Yield:10" defined_in OPTED:Y
+represents word = "Yield"
+categorized_as part_of_speech = "n."
+_has definition = "Amount yielded; product;"
+_has example = "applied especially to products resulting from growth or cultivation"
+
+>> "OPTED:Yieldable:0" defined_in OPTED:Y
+represents word = "Yieldable"
+categorized_as part_of_speech = "a."
+_has definition = "Disposed to yield or comply."
+
+>> "OPTED:Yieldance:0" defined_in OPTED:Y
+represents word = "Yieldance"
+categorized_as part_of_speech = "n."
+_has definition = "The act of producing; yield; as, the yieldance of the earth."
+
+>> "OPTED:Yieldance:1" defined_in OPTED:Y
+represents word = "Yieldance"
+categorized_as part_of_speech = "n."
+_has definition = "The act of yielding; concession."
+
+>> "OPTED:Yielder:0" defined_in OPTED:Y
+represents word = "Yielder"
+categorized_as part_of_speech = "n."
+_has definition = "One who yields."
+
+>> "OPTED:Yielding:1" defined_in OPTED:Y
+represents word = "Yielding"
+categorized_as part_of_speech = "a."
+_has definition = "Inclined to give way, or comply; flexible; compliant; accommodating; as, a yielding temper."
+
+>> "OPTED:Yieldless:0" defined_in OPTED:Y
+represents word = "Yieldless"
+categorized_as part_of_speech = "a."
+_has definition = "Without yielding; unyielding."
+
+>> "OPTED:Yift:0" defined_in OPTED:Y
+represents word = "Yift"
+categorized_as part_of_speech = "n."
+_has definition = "Gift."
+
+>> "OPTED:Yin:0" defined_in OPTED:Y
+represents word = "Yin"
+categorized_as part_of_speech = "n."
+_has definition = "A Chinese weight of 2/ pounds."
+
+>> "OPTED:Yis:0" defined_in OPTED:Y
+represents word = "Yis"
+categorized_as part_of_speech = "adv."
+_has definition = "Yes."
+
+>> "OPTED:Yit:0" defined_in OPTED:Y
+represents word = "Yit"
+categorized_as part_of_speech = "conj."
+_has definition = "Yet."
+
+>> "OPTED:Yite:0" defined_in OPTED:Y
+represents word = "Yite"
+categorized_as part_of_speech = "n."
+_has definition = "The European yellow-hammer."
+
+>> "OPTED:Yive:0" defined_in OPTED:Y
+represents word = "Yive"
+categorized_as part_of_speech = "v. t. & i."
+_has definition = "To give."
+
+>> "OPTED:-yl:0" defined_in OPTED:Y
+represents word = "-yl"
+_has definition = "A suffix used as a characteristic termination of chemical radicals; as in ethyl, carbonyl, hydroxyl, etc."
+
+>> "OPTED:Yle:0" defined_in OPTED:Y
+represents word = "Yle"
+categorized_as part_of_speech = "n."
+_has definition = "Isle."
+
+>> "OPTED:Y_level:0" defined_in OPTED:Y
+represents word = "Y_level"
+_has definition = "See under Y, n."
+
+>> "OPTED:Yliche:0" defined_in OPTED:Y
+represents word = "Yliche"
+categorized_as part_of_speech = "a. & adv."
+_has definition = "Alt. of Ylike"
+
+>> "OPTED:Ylike:0" defined_in OPTED:Y
+represents word = "Ylike"
+categorized_as part_of_speech = "a. & adv."
+_has definition = "Like; alike."
+
+>> "OPTED:Yllanraton:0" defined_in OPTED:Y
+represents word = "Yllanraton"
+categorized_as part_of_speech = "n."
+_has definition = "The agouara."
+
+>> "OPTED:Ymaked:0" defined_in OPTED:Y
+represents word = "Ymaked"
+categorized_as part_of_speech = "p. p."
+_has definition = "Made."
+
+>> "OPTED:Ymel:0" defined_in OPTED:Y
+represents word = "Ymel"
+categorized_as part_of_speech = "prep."
+_has definition = "Among."
+
+>> "OPTED:Ynambu:0" defined_in OPTED:Y
+represents word = "Ynambu"
+categorized_as part_of_speech = "n."
+_has definition = "A South American tinamou (Rhynchotus rufescens);"
+_has example = "called also perdiz grande, and rufous tinamou.  See Illust. of Tinamou"
+
+>> "OPTED:Ynough:0" defined_in OPTED:Y
+represents word = "Ynough"
+categorized_as part_of_speech = "a."
+_has definition = "Alt. of Ynow"
+
+>> "OPTED:Ynow:0" defined_in OPTED:Y
+represents word = "Ynow"
+categorized_as part_of_speech = "a."
+_has definition = "Enough."
+
+>> "OPTED:Yockel:0" defined_in OPTED:Y
+represents word = "Yockel"
+categorized_as part_of_speech = "n."
+_has definition = "The yaffle."
+
+>> "OPTED:Yode:0" defined_in OPTED:Y
+represents word = "Yode"
+categorized_as part_of_speech = "imp."
+_has definition = "Went; walked; proceeded."
+
+>> "OPTED:Yodeled:0" defined_in OPTED:Y
+represents word = "Yodeled"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yodle"
+
+>> "OPTED:Yodled:0" defined_in OPTED:Y
+represents word = "Yodled"
+_has definition = "of Yodle"
+
+>> "OPTED:Yodeling:0" defined_in OPTED:Y
+represents word = "Yodeling"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yodle"
+
+>> "OPTED:Yodling:0" defined_in OPTED:Y
+represents word = "Yodling"
+_has definition = "of Yodle"
+
+>> "OPTED:Yodel:0" defined_in OPTED:Y
+represents word = "Yodel"
+categorized_as part_of_speech = "v. t. & i."
+_has definition = "Alt. of Yodle"
+
+>> "OPTED:Yodle:0" defined_in OPTED:Y
+represents word = "Yodle"
+categorized_as part_of_speech = "v. t. & i."
+_has definition = "To sing in a manner common among the Swiss and Tyrolese mountaineers, by suddenly changing from the head voice, or falsetto, to the chest voice, and the contrary; to warble."
+
+>> "OPTED:Yodel:1" defined_in OPTED:Y
+represents word = "Yodel"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Yodle"
+
+>> "OPTED:Yodle:1" defined_in OPTED:Y
+represents word = "Yodle"
+categorized_as part_of_speech = "n."
+_has definition = "A song sung by yodeling, as by the Swiss mountaineers."
+
+>> "OPTED:Yodler:0" defined_in OPTED:Y
+represents word = "Yodler"
+categorized_as part_of_speech = "n."
+_has definition = "One who yodels."
+
+>> "OPTED:Yoga:0" defined_in OPTED:Y
+represents word = "Yoga"
+categorized_as part_of_speech = "n."
+_has definition = "A species of asceticism among the Hindoos, which consists in a complete abstraction from all worldly objects, by which the votary expects to obtain union with the universal spirit, and to acquire superhuman faculties."
+
+>> "OPTED:Yogi:0" defined_in OPTED:Y
+represents word = "Yogi"
+categorized_as part_of_speech = "n."
+_has definition = "A follower of the yoga philosophy; an ascetic."
+
+>> "OPTED:Yoicks:0" defined_in OPTED:Y
+represents word = "Yoicks"
+categorized_as part_of_speech = "interj."
+_has definition = "A cry of encouragement to foxhounds."
+
+>> "OPTED:Yoit:0" defined_in OPTED:Y
+represents word = "Yoit"
+categorized_as part_of_speech = "n."
+_has definition = "The European yellow-hammer."
+
+>> "OPTED:Yojan:0" defined_in OPTED:Y
+represents word = "Yojan"
+categorized_as part_of_speech = "n."
+_has definition = "A measure of distance, varying from four to ten miles, but usually about five."
+
+>> "OPTED:Yoke:0" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "A bar or frame of wood by which two oxen are joined at the heads or necks for working together."
+
+>> "OPTED:Yoke:1" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "A frame or piece resembling a yoke, as in use or shape."
+
+>> "OPTED:Yoke:2" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "A frame of wood fitted to a person's shoulders for carrying pails, etc., suspended on each side; as, a milkmaid's yoke."
+
+>> "OPTED:Yoke:3" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "A frame worn on the neck of an animal, as a cow, a pig, a goose, to prevent passage through a fence."
+
+>> "OPTED:Yoke:4" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "A frame or convex piece by which a bell is hung for ringing it.  See Illust. of Bell."
+
+>> "OPTED:Yoke:5" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "A crosspiece upon the head of a boat's rudder.  To its ends lines are attached which lead forward so that the boat can be steered from amidships."
+
+>> "OPTED:Yoke:6" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "A bent crosspiece connecting two other parts."
+
+>> "OPTED:Yoke:7" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "A tie securing two timbers together, not used for part of a regular truss, but serving a temporary purpose, as to provide against unusual strain."
+
+>> "OPTED:Yoke:8" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "A band shaped to fit the shoulders or the hips, and joined to the upper full edge of the waist or the skirt."
+
+>> "OPTED:Yoke:9" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "Fig.: That which connects or binds; a chain; a link; a bond connection."
+
+>> "OPTED:Yoke:10" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "A mark of servitude; hence, servitude; slavery; bondage; service."
+
+>> "OPTED:Yoke:11" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "Two animals yoked together; a couple; a pair that work together."
+
+>> "OPTED:Yoke:12" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "The quantity of land plowed in a day by a yoke of oxen."
+
+>> "OPTED:Yoke:13" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "n."
+_has definition = "A portion of the working day; as, to work two yokes, that is, to work both portions of the day, or morning and afternoon."
+
+>> "OPTED:Yoked:0" defined_in OPTED:Y
+represents word = "Yoked"
+categorized_as part_of_speech = "imp. & p. p."
+_has definition = "of Yoke"
+
+>> "OPTED:Yoking:0" defined_in OPTED:Y
+represents word = "Yoking"
+categorized_as part_of_speech = "p. pr. & vb. n."
+_has definition = "of Yoke"
+
+>> "OPTED:Yoke:14" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "v. t."
+_has definition = "To put a yoke on; to join in or with a yoke; as, to yoke oxen, or pair of oxen."
+
+>> "OPTED:Yoke:15" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "v. t."
+_has definition = "To couple; to join with another."
+
+>> "OPTED:Yoke:16" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "v. t."
+_has definition = "To enslave; to bring into bondage; to restrain; to confine."
+
+>> "OPTED:Yoke:17" defined_in OPTED:Y
+represents word = "Yoke"
+categorized_as part_of_speech = "v. i."
+_has definition = "To be joined or associated; to be intimately connected; to consort closely; to mate."
+
+>> "OPTED:Yokeage:0" defined_in OPTED:Y
+represents word = "Yokeage"
+categorized_as part_of_speech = "n."
+_has definition = "See Rokeage."
+
+>> "OPTED:Yokefellow:0" defined_in OPTED:Y
+represents word = "Yokefellow"
+categorized_as part_of_speech = "n."
+_has definition = "An associate or companion in, or as in; a mate; a fellow; especially, a partner in marriage."
+
+>> "OPTED:Yokel:0" defined_in OPTED:Y
+represents word = "Yokel"
+categorized_as part_of_speech = "n."
+_has definition = "A country bumpkin."
+
+>> "OPTED:Yokelet:0" defined_in OPTED:Y
+represents word = "Yokelet"
+categorized_as part_of_speech = "n."
+_has definition = "A small farm;"
+_has example = "so called as requiring but one yoke of oxen to till it"
+
+>> "OPTED:Yokemate:0" defined_in OPTED:Y
+represents word = "Yokemate"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Yokefellow."
+
+>> "OPTED:Yoke-toed:0" defined_in OPTED:Y
+represents word = "Yoke-toed"
+categorized_as part_of_speech = "a."
+_has definition = "Having two toes in front and two behind, as the trogons and woodpeckers."
+
+>> "OPTED:Yold:1" defined_in OPTED:Y
+represents word = "Yold"
+categorized_as part_of_speech = "p. p."
+_has definition = "Yielded."
+
+>> "OPTED:Yolden:0" defined_in OPTED:Y
+represents word = "Yolden"
+categorized_as part_of_speech = "p. p."
+_has definition = "Yielded."
+
+>> "OPTED:Yolk:0" defined_in OPTED:Y
+represents word = "Yolk"
+categorized_as part_of_speech = "n."
+_has definition = "The yellow part of an egg; the vitellus."
+
+>> "OPTED:Yolk:1" defined_in OPTED:Y
+represents word = "Yolk"
+categorized_as part_of_speech = "n."
+_has definition = "An oily secretion which naturally covers the wool of sheep."
+
+>> "OPTED:Yoll:0" defined_in OPTED:Y
+represents word = "Yoll"
+categorized_as part_of_speech = "v. i."
+_has definition = "To yell."
+
+>> "OPTED:Yon:0" defined_in OPTED:Y
+represents word = "Yon"
+categorized_as part_of_speech = "a."
+_has definition = "At a distance, but within view; yonder."
+
+>> "OPTED:Yon:1" defined_in OPTED:Y
+represents word = "Yon"
+categorized_as part_of_speech = "adv."
+_has definition = "Yonder."
+
+>> "OPTED:Yoncopin:0" defined_in OPTED:Y
+represents word = "Yoncopin"
+categorized_as part_of_speech = "n."
+_has definition = "A local name in parts of the Mississippi Valley for the American lotus (Nelumbo lutea)."
+
+>> "OPTED:Yond:0" defined_in OPTED:Y
+represents word = "Yond"
+categorized_as part_of_speech = "a."
+_has definition = "Furious; mad; angry; fierce."
+
+>> "OPTED:Yond:1" defined_in OPTED:Y
+represents word = "Yond"
+categorized_as part_of_speech = "a."
+_has definition = "Yonder."
+
+>> "OPTED:Yonder:0" defined_in OPTED:Y
+represents word = "Yonder"
+categorized_as part_of_speech = "adv."
+_has definition = "At a distance, but within view."
+
+>> "OPTED:Yonder:1" defined_in OPTED:Y
+represents word = "Yonder"
+categorized_as part_of_speech = "a."
+_has definition = "Being at a distance within view, or conceived of as within view; that or those there; yon."
+
+>> "OPTED:Yoni:0" defined_in OPTED:Y
+represents word = "Yoni"
+categorized_as part_of_speech = "n."
+_has definition = "The symbol under which Sakti, or the personification of the female power in nature, is worshiped.  Cf. Lingam."
+
+>> "OPTED:Yonker:0" defined_in OPTED:Y
+represents word = "Yonker"
+categorized_as part_of_speech = "n."
+_has definition = "A young fellow; a younker."
+
+>> "OPTED:Yore:0" defined_in OPTED:Y
+represents word = "Yore"
+categorized_as part_of_speech = "adv."
+_has definition = "In time long past; in old time; long since."
+
+>> "OPTED:Yorker:0" defined_in OPTED:Y
+represents word = "Yorker"
+categorized_as part_of_speech = "n."
+_has definition = "A tice."
+
+>> "OPTED:Yorkshire:0" defined_in OPTED:Y
+represents word = "Yorkshire"
+categorized_as part_of_speech = "n."
+_has definition = "A county in the north of England."
+
+>> "OPTED:York_use:0" defined_in OPTED:Y
+represents word = "York_use"
+_has definition = "The one of the three printed uses of England which was followed in the north. It was based on the Sarum use.  See Use, n., 6."
+
+>> "OPTED:Yot:0" defined_in OPTED:Y
+represents word = "Yot"
+categorized_as part_of_speech = "v. t."
+_has definition = "To unite closely."
+
+>> "OPTED:Yote:0" defined_in OPTED:Y
+represents word = "Yote"
+categorized_as part_of_speech = "v. t."
+_has definition = "To pour water on; to soak in, or mix with, water."
+
+>> "OPTED:You:0" defined_in OPTED:Y
+represents word = "You"
+categorized_as part_of_speech = "dat. & obj."
+_has definition = "The pronoun of the second person, in the nominative, dative, and objective case, indicating the person or persons addressed.  See the Note under Ye."
+
+>> "OPTED:Youl:0" defined_in OPTED:Y
+represents word = "Youl"
+categorized_as part_of_speech = "v. i."
+_has definition = "To yell; to yowl."
+
+>> "OPTED:Young:0" defined_in OPTED:Y
+represents word = "Young"
+categorized_as part_of_speech = "superl."
+_has definition = "Not long born; still in the first part of life; not yet arrived at adolescence, maturity, or age; not old; juvenile;"
+_has example = "said of animals; as, a young child; a young man; a young fawn"
+
+>> "OPTED:Young:1" defined_in OPTED:Y
+represents word = "Young"
+categorized_as part_of_speech = "superl."
+_has definition = "Being in the first part, pr period, of growth; as, a young plant; a young tree."
+
+>> "OPTED:Young:2" defined_in OPTED:Y
+represents word = "Young"
+categorized_as part_of_speech = "superl."
+_has definition = "Having little experience; inexperienced; unpracticed; ignorant; weak."
+
+>> "OPTED:Young:3" defined_in OPTED:Y
+represents word = "Young"
+categorized_as part_of_speech = "n."
+_has definition = "The offspring of animals, either a single animal or offspring collectively."
+
+>> "OPTED:Youngger:0" defined_in OPTED:Y
+represents word = "Youngger"
+categorized_as part_of_speech = "n."
+_has definition = "One who is younger; an inferior in age; a junior."
+
+>> "OPTED:Youngish:0" defined_in OPTED:Y
+represents word = "Youngish"
+categorized_as part_of_speech = "a."
+_has definition = "Somewhat young."
+
+>> "OPTED:Youngling:0" defined_in OPTED:Y
+represents word = "Youngling"
+categorized_as part_of_speech = "n."
+_has definition = "A young person; a youth; also, any animal in its early life."
+
+>> "OPTED:Youngling:1" defined_in OPTED:Y
+represents word = "Youngling"
+categorized_as part_of_speech = "a."
+_has definition = "Young; youthful."
+
+>> "OPTED:Youngly:0" defined_in OPTED:Y
+represents word = "Youngly"
+categorized_as part_of_speech = "a."
+_has definition = "Like a young person or thing; young; youthful."
+
+>> "OPTED:Youngly:1" defined_in OPTED:Y
+represents word = "Youngly"
+categorized_as part_of_speech = "adv."
+_has definition = "In a young manner; in the period of youth; early in life."
+
+>> "OPTED:Youngly:2" defined_in OPTED:Y
+represents word = "Youngly"
+categorized_as part_of_speech = "adv."
+_has definition = "Ignorantly; weakly."
+
+>> "OPTED:Youngness:0" defined_in OPTED:Y
+represents word = "Youngness"
+categorized_as part_of_speech = "n."
+_has definition = "The quality or state of being young."
+
+>> "OPTED:Youngster:0" defined_in OPTED:Y
+represents word = "Youngster"
+categorized_as part_of_speech = "n."
+_has definition = "A young person; a youngling; a lad."
+
+>> "OPTED:Youngth:0" defined_in OPTED:Y
+represents word = "Youngth"
+categorized_as part_of_speech = "n."
+_has definition = "Youth."
+
+>> "OPTED:Youngthly:0" defined_in OPTED:Y
+represents word = "Youngthly"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or resembling, youth; youthful."
+
+>> "OPTED:Younker:0" defined_in OPTED:Y
+represents word = "Younker"
+categorized_as part_of_speech = "a."
+_has definition = "A young person; a stripling; a yonker."
+
+>> "OPTED:Youpon:0" defined_in OPTED:Y
+represents word = "Youpon"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Yaupon."
+
+>> "OPTED:Your:0" defined_in OPTED:Y
+represents word = "Your"
+categorized_as part_of_speech = "pron. & a."
+_has definition = "The form of the possessive case of the personal pronoun you."
+
+>> "OPTED:Yours:0" defined_in OPTED:Y
+represents word = "Yours"
+categorized_as part_of_speech = "pron."
+_has definition = "See the Note under Your."
+
+>> "OPTED:Yourselves:0" defined_in OPTED:Y
+represents word = "Yourselves"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Yourself"
+
+>> "OPTED:Yourself:0" defined_in OPTED:Y
+represents word = "Yourself"
+categorized_as part_of_speech = "pron."
+_has definition = "An emphasized or reflexive form of the pronoun of the second person;"
+_has example = "used as a subject commonly with you; as, you yourself shall see it; also, alone in the predicate, either in the nominative or objective case; as, you have injured yourself"
+
+>> "OPTED:Youths:0" defined_in OPTED:Y
+represents word = "Youths"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Youth"
+
+>> "OPTED:Youth:0" defined_in OPTED:Y
+represents word = "Youth"
+categorized_as part_of_speech = "pl. "
+_has definition = "of Youth"
+
+>> "OPTED:Youth:1" defined_in OPTED:Y
+represents word = "Youth"
+categorized_as part_of_speech = "n."
+_has definition = "The quality or state of being young; youthfulness; juvenility."
+
+>> "OPTED:Youth:2" defined_in OPTED:Y
+represents word = "Youth"
+categorized_as part_of_speech = "n."
+_has definition = "The part of life that succeeds to childhood; the period of existence preceding maturity or age; the whole early part of life, from childhood, or, sometimes, from infancy, to manhood."
+
+>> "OPTED:Youth:3" defined_in OPTED:Y
+represents word = "Youth"
+categorized_as part_of_speech = "n."
+_has definition = "A young person; especially, a young man."
+
+>> "OPTED:Youth:4" defined_in OPTED:Y
+represents word = "Youth"
+categorized_as part_of_speech = "n."
+_has definition = "Young persons, collectively."
+
+>> "OPTED:Youthful:0" defined_in OPTED:Y
+represents word = "Youthful"
+categorized_as part_of_speech = "a."
+_has definition = "Not yet mature or aged; young."
+
+>> "OPTED:Youthful:1" defined_in OPTED:Y
+represents word = "Youthful"
+categorized_as part_of_speech = "a."
+_has definition = "Also used figuratively."
+
+>> "OPTED:Youthful:2" defined_in OPTED:Y
+represents word = "Youthful"
+categorized_as part_of_speech = "a."
+_has definition = "Of or pertaining to the early part of life; suitable to early life; as, youthful days; youthful sports."
+
+>> "OPTED:Youthful:3" defined_in OPTED:Y
+represents word = "Youthful"
+categorized_as part_of_speech = "a."
+_has definition = "Fresh; vigorous, as in youth."
+
+>> "OPTED:Youthhood:0" defined_in OPTED:Y
+represents word = "Youthhood"
+categorized_as part_of_speech = "n."
+_has definition = "The quality or state of being a youth; the period of youth."
+
+>> "OPTED:Youthly:0" defined_in OPTED:Y
+represents word = "Youthly"
+categorized_as part_of_speech = "a."
+_has definition = "Young; youthful."
+
+>> "OPTED:Youthsome:0" defined_in OPTED:Y
+represents word = "Youthsome"
+categorized_as part_of_speech = "a."
+_has definition = "Youthful."
+
+>> "OPTED:Youthy:0" defined_in OPTED:Y
+represents word = "Youthy"
+categorized_as part_of_speech = "a."
+_has definition = "Young."
+
+>> "OPTED:Youze:0" defined_in OPTED:Y
+represents word = "Youze"
+categorized_as part_of_speech = "n."
+_has definition = "The cheetah."
+
+>> "OPTED:Yow:0" defined_in OPTED:Y
+represents word = "Yow"
+categorized_as part_of_speech = "pron."
+_has definition = "You."
+
+>> "OPTED:Yowe:0" defined_in OPTED:Y
+represents word = "Yowe"
+categorized_as part_of_speech = "n."
+_has definition = "A ewe."
+
+>> "OPTED:Yowl:0" defined_in OPTED:Y
+represents word = "Yowl"
+categorized_as part_of_speech = "v. i."
+_has definition = "To utter a loud, long, and mournful cry, as a dog; to howl; to yell."
+
+>> "OPTED:Yowl:1" defined_in OPTED:Y
+represents word = "Yowl"
+categorized_as part_of_speech = "n."
+_has definition = "A loud, protracted, and mournful cry, as that of a dog; a howl."
+
+>> "OPTED:Yowley:0" defined_in OPTED:Y
+represents word = "Yowley"
+categorized_as part_of_speech = "n."
+_has definition = "The European yellow-hammer."
+
+>> "OPTED:Yox:0" defined_in OPTED:Y
+represents word = "Yox"
+categorized_as part_of_speech = "v. i."
+_has definition = "See Yex."
+
+>> "OPTED:Ypight:0" defined_in OPTED:Y
+represents word = "Ypight"
+categorized_as part_of_speech = "p. p."
+_has definition = "See Pight."
+
+>> "OPTED:Ypocras:0" defined_in OPTED:Y
+represents word = "Ypocras"
+categorized_as part_of_speech = "n."
+_has definition = "Hippocras."
+
+>> "OPTED:Ypres_lace:0" defined_in OPTED:Y
+represents word = "Ypres_lace"
+_has definition = "Fine bobbin lace made at Ypres in Belgium, usually exactly like Valenciennes lace."
+
+>> "OPTED:Ypsiliform:0" defined_in OPTED:Y
+represents word = "Ypsiliform"
+categorized_as part_of_speech = "a."
+_has definition = "Resembling the / in appearance;"
+_has example = "said of the germinal spot in the ripe egg at one of the stages of fecundation"
+
+>> "OPTED:Ypsiloid:0" defined_in OPTED:Y
+represents word = "Ypsiloid"
+categorized_as part_of_speech = "a."
+_has definition = "In the form of the letter Y; Y-shaped."
+
+>> "OPTED:Yraft:0" defined_in OPTED:Y
+represents word = "Yraft"
+categorized_as part_of_speech = "p. p."
+_has definition = "Bereft."
+
+>> "OPTED:Yren:0" defined_in OPTED:Y
+represents word = "Yren"
+categorized_as part_of_speech = "n."
+_has definition = "Iron."
+
+>> "OPTED:Yronne:0" defined_in OPTED:Y
+represents word = "Yronne"
+categorized_as part_of_speech = "p. p."
+_has definition = "Run."
+
+>> "OPTED:Ysame:0" defined_in OPTED:Y
+represents word = "Ysame"
+categorized_as part_of_speech = "adv."
+_has definition = "Together."
+
+>> "OPTED:Yt:0" defined_in OPTED:Y
+represents word = "Yt"
+_has definition = "Alt. of Yt"
+
+>> "OPTED:Yt:1" defined_in OPTED:Y
+represents word = "Yt"
+_has definition = "an old method of printing that (AS. /aet, /aet) the \"y\" taking the place of the old letter \"thorn\" (/).  Cf. Ye, the."
+
+>> "OPTED:Ythrowe:0" defined_in OPTED:Y
+represents word = "Ythrowe"
+_has definition = "p. p. of Throw."
+
+>> "OPTED:Ytterbic:0" defined_in OPTED:Y
+represents word = "Ytterbic"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, or derived from, ytterbium; containing ytterbium."
+
+>> "OPTED:Ytterbium:0" defined_in OPTED:Y
+represents word = "Ytterbium"
+categorized_as part_of_speech = "n."
+_has definition = "A rare element of the boron group, sometimes associated with yttrium or other related elements, as in euxenite and gadolinite. Symbol Yb; provisional atomic weight 173.2.  Cf. Yttrium."
+
+>> "OPTED:Yttria:0" defined_in OPTED:Y
+represents word = "Yttria"
+categorized_as part_of_speech = "n."
+_has definition = "The oxide, Y2O3, or earth, of yttrium."
+
+>> "OPTED:Yttric:0" defined_in OPTED:Y
+represents word = "Yttric"
+categorized_as part_of_speech = "a."
+_has definition = "Pertaining to, derived from, or containing, yttrium."
+
+>> "OPTED:Yttriferous:0" defined_in OPTED:Y
+represents word = "Yttriferous"
+categorized_as part_of_speech = "a."
+_has definition = "Bearing or containing yttrium or the allied elements; as, gadolinite is one of the yttriferous minerals."
+
+>> "OPTED:Yttrious:0" defined_in OPTED:Y
+represents word = "Yttrious"
+categorized_as part_of_speech = "a."
+_has definition = "Same as Yttric."
+
+>> "OPTED:Yttrium:0" defined_in OPTED:Y
+represents word = "Yttrium"
+categorized_as part_of_speech = "n."
+_has definition = "A rare metallic element of the boron-aluminium group, found in gadolinite and other rare minerals, and extracted as a dark gray powder.  Symbol Y.  Atomic weight, 89."
+
+>> "OPTED:Yttro-cerite:0" defined_in OPTED:Y
+represents word = "Yttro-cerite"
+categorized_as part_of_speech = "n."
+_has definition = "A mineral of a violet-blue color, inclining to gray and white. It is a hydrous fluoride of cerium, yttrium, and calcium."
+
+>> "OPTED:Yttro-columbite:0" defined_in OPTED:Y
+represents word = "Yttro-columbite"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Yttro-tantalite"
+
+>> "OPTED:Yttro-tantalite:0" defined_in OPTED:Y
+represents word = "Yttro-tantalite"
+categorized_as part_of_speech = "n."
+_has definition = "A tantalate of uranium, yttrium, and calcium, of a brown or black color."
+
+>> "OPTED:Yu:0" defined_in OPTED:Y
+represents word = "Yu"
+categorized_as part_of_speech = "n."
+_has definition = "Jade."
+
+>> "OPTED:Yucca:0" defined_in OPTED:Y
+represents word = "Yucca"
+categorized_as part_of_speech = "n."
+_has definition = "See Flicker, n., 2."
+
+>> "OPTED:Yucca:1" defined_in OPTED:Y
+represents word = "Yucca"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of American liliaceous, sometimes arborescent, plants having long, pointed, and often rigid, leaves at the top of a more or less woody stem, and bearing a large panicle of showy white blossoms."
+
+>> "OPTED:Yuck:0" defined_in OPTED:Y
+represents word = "Yuck"
+categorized_as part_of_speech = "v. i."
+_has definition = "To itch."
+
+>> "OPTED:Yuck:1" defined_in OPTED:Y
+represents word = "Yuck"
+categorized_as part_of_speech = "v. t."
+_has definition = "To scratch."
+
+>> "OPTED:Yuckel:0" defined_in OPTED:Y
+represents word = "Yuckel"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Yockel."
+
+>> "OPTED:Yuen:0" defined_in OPTED:Y
+represents word = "Yuen"
+categorized_as part_of_speech = "n."
+_has definition = "The crowned gibbon (Hylobates pileatus), native of Siam, Southern China, and the Island of Hainan. It is entirely arboreal in its habits, and has very long arms. the males are dark brown or blackish, with a caplike mass of long dark hair, and usually with a white band around the face. The females are yellowish white, with a dark spot on the breast and another on the crown. Called also wooyen, and wooyen ape."
+
+>> "OPTED:Yufts:0" defined_in OPTED:Y
+represents word = "Yufts"
+categorized_as part_of_speech = "n."
+_has definition = "Russia leather."
+
+>> "OPTED:Yug:0" defined_in OPTED:Y
+represents word = "Yug"
+categorized_as part_of_speech = "n."
+_has definition = "Alt. of Yuga"
+
+>> "OPTED:Yuga:0" defined_in OPTED:Y
+represents word = "Yuga"
+categorized_as part_of_speech = "n."
+_has definition = "Any one of the four ages, Krita, or Satya, Treta, Dwapara, and Kali, into which the Hindoos divide the duration or existence of the world."
+
+>> "OPTED:Yuke:0" defined_in OPTED:Y
+represents word = "Yuke"
+categorized_as part_of_speech = "v. i. & t."
+_has definition = "Same as Yuck."
+
+>> "OPTED:Yulan:0" defined_in OPTED:Y
+represents word = "Yulan"
+categorized_as part_of_speech = "n."
+_has definition = "A species of Magnolia (M. conspicua) with large white blossoms that open before the leaves.  See the Note under Magnolia."
+
+>> "OPTED:Yule:0" defined_in OPTED:Y
+represents word = "Yule"
+categorized_as part_of_speech = "n."
+_has definition = "Christmas or Christmastide; the feast of the Nativity of our Savior."
+
+>> "OPTED:Yuletide:0" defined_in OPTED:Y
+represents word = "Yuletide"
+categorized_as part_of_speech = "n."
+_has definition = "Christmas time; Christmastide; the season of Christmas."
+
+>> "OPTED:Yumas:0" defined_in OPTED:Y
+represents word = "Yumas"
+categorized_as part_of_speech = "n. pl."
+_has definition = "A tribe of Indians native of Arizona and the adjacent parts of Mexico and California. They are agricultural, and cultivate corn, wheat, barley, melons, etc."
+
+>> "OPTED:Yunx:0" defined_in OPTED:Y
+represents word = "Yunx"
+categorized_as part_of_speech = "n."
+_has definition = "A genus of birds comprising the wrynecks."
+
+>> "OPTED:Yupon:0" defined_in OPTED:Y
+represents word = "Yupon"
+categorized_as part_of_speech = "n."
+_has definition = "Same as Yaupon."
+
+>> "OPTED:Yux:0" defined_in OPTED:Y
+represents word = "Yux"
+categorized_as part_of_speech = "n. & v."
+_has definition = "See Yex, n."
+
+>> "OPTED:Yvel:0" defined_in OPTED:Y
+represents word = "Yvel"
+categorized_as part_of_speech = "a. & adv."
+_has definition = "Evil; ill."
+
+>> "OPTED:Ywar:0" defined_in OPTED:Y
+represents word = "Ywar"
+categorized_as part_of_speech = "a."
+_has definition = "Aware; wary."
+
+>> "OPTED:Ywis:0" defined_in OPTED:Y
+represents word = "Ywis"
+categorized_as part_of_speech = "adv."
+_has definition = "Certainly; most likely; truly; probably."
+

@@ -1,0 +1,12 @@
+From http://www.mso.anu.edu.au/~ralph%20/OPTED/
+
+The Online Plain Text English Dictionary
+
+OPTED is a public domain English word list dictionary, based on the public domain portion of "The Project Gutenberg Etext of Webster's Unabridged Dictionary" which is in turn based on the 1913 US Webster's Unabridged Dictionary. (See Project Gutenburg)
+
+==================================================
+
+This script converts OPTED entries to TAGL statements.
+
+usage: ./opted-to-tagl.pl [<opted-html-file> ...]
+

@@ -1,0 +1,69 @@
+>> event _is_a _entity;
+>> contained_in _sub _sub;
+>> concept _is_a _entity;
+>> category _is_a concept;
+>> indicates _type_of _rel;
+>> action _type_of event;
+>> expression _is_a action;
+>> communication _type_of expression;
+>> symbol _type_of communication;
+>> letter _type_of symbol;
+>> contains _type_of _rel;
+>> plural_of _type_of _sub;
+>> word _sub letter;
+>> words plural_of word;
+
+>> part_of_speech _type_of symbol;
+>> preposition _type_of part_of_speech;
+>> noun _type_of part_of_speech;
+>> adjective _type_of part_of_speech;
+>> verb _type_of part_of_speech;
+
+>> book _type_of communication;
+>> reference_book _type_of book;
+>> dictionary _is_a reference_book;
+>> definition _is_a _message;
+>> definitions plural_of definition;
+>> defined_in _sub _sub indicates definition;
+>> example _is_a _message;
+>> categorized_as _type_of _rel indicates category;
+>> title _is_a _message;
+>> description _is_a _message;
+>> represents _is_a _rel;
+
+>> OPTED _is_a dictionary
+_has title = "The Online Plain Text English Dictionary"
+_has description = "OPTED is a public domain English word list dictionary, based on the public domain portion of \"The Project Gutenberg Etext of Webster's Unabridged Dictionary\" which is in turn based on the 1913 US Webster's Unabridged Dictionary."
+contains words, definitions;
+
+>> locator _is_a _rel;
+>> locates_resource _is_a locator;
+>> http://www.mso.anu.edu.au/~ralph%20/OPTED/
+locates_resource OPTED;
+
+>> OPTED:A contained_in OPTED represents letter = "A";
+>> OPTED:B contained_in OPTED represents letter = "B";
+>> OPTED:C contained_in OPTED represents letter = "C";
+>> OPTED:D contained_in OPTED represents letter = "D";
+>> OPTED:E contained_in OPTED represents letter = "E";
+>> OPTED:F contained_in OPTED represents letter = "F";
+>> OPTED:G contained_in OPTED represents letter = "G";
+>> OPTED:H contained_in OPTED represents letter = "H";
+>> OPTED:I contained_in OPTED represents letter = "I";
+>> OPTED:J contained_in OPTED represents letter = "J";
+>> OPTED:K contained_in OPTED represents letter = "K";
+>> OPTED:L contained_in OPTED represents letter = "L";
+>> OPTED:M contained_in OPTED represents letter = "M";
+>> OPTED:N contained_in OPTED represents letter = "N";
+>> OPTED:O contained_in OPTED represents letter = "O";
+>> OPTED:P contained_in OPTED represents letter = "P";
+>> OPTED:Q contained_in OPTED represents letter = "Q";
+>> OPTED:R contained_in OPTED represents letter = "R";
+>> OPTED:S contained_in OPTED represents letter = "S";
+>> OPTED:T contained_in OPTED represents letter = "T";
+>> OPTED:U contained_in OPTED represents letter = "U";
+>> OPTED:V contained_in OPTED represents letter = "V";
+>> OPTED:W contained_in OPTED represents letter = "W";
+>> OPTED:X contained_in OPTED represents letter = "X";
+>> OPTED:Y contained_in OPTED represents letter = "Y";
+>> OPTED:Z contained_in OPTED represents letter = "Z";
