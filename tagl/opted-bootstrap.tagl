@@ -38,7 +38,7 @@ contains words, definitions;
 
 >> locator _is_a _rel;
 >> locates_resource _is_a locator;
->> http://www.mso.anu.edu.au/~ralph%20/OPTED/
+>> http://www.mso.anu.edu.au/~ralph/OPTED/
 locates_resource OPTED;
 
 >> OPTED:A contained_in OPTED represents letter = "A";

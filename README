@@ -8,5 +8,5 @@ OPTED is a public domain English word list dictionary, based on the public domai
 
 This script converts OPTED entries to TAGL statements.
 
-usage: ./opted-to-tagl.pl [<opted-html-file> ...]
+usage: bin/opted-to-tagl.pl [<opted-html-file> ...]
 
